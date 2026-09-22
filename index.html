@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="JUIT Student Hub — your single central place for Timetable, Campus Lynx, Mess Schedule, and Moodle." />
+  <meta name="theme-color" content="#000000" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="JUIT Student Hub" />
+  <link rel="icon" type="image/png" href="/favicon/student_hub.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="/favicon/student_hub.png?v=2" />
+  <link rel="apple-touch-icon" href="/favicon/student_hub.png?v=2" />
+  <title>JUIT Student Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet" />
+
+</head>
+
+<body>
+  <div id="app">
+
+    <!-- ── Header ─────────────────────────────────────────────── -->
+    <header class="hub-header">
+      <div class="header-inner">
+        <div class="header-logo">
+          <img src="/icons/Student Hub.png" alt="JUIT Student Hub" class="logo-icon" />
+          <div class="header-titles">
+            <h1 class="header-title">JUIT Student Hub</h1>
+            <p class="header-subtitle">All of JUIT</p>
+          </div>
+        </div>
+        <div class="header-meta" id="header-meta">
+          <!-- Populated by JS: current time + day -->
+        </div>
+      </div>
+    </header>
+
+    <!-- ── Main Dashboard ──────────────────────────────────────── -->
+    <main class="hub-main">
+      <section class="welcome-section">
+        <p class="welcome-text font-bold">Welcome</p>
+      </section>
+
+      <!-- Platform Cards Grid -->
+      <section class="cards-grid" aria-label="University platforms">
+
+        <!-- Timetable -->
+        <article class="platform-card card-timetable" id="card-timetable">
+          <div class="card-icon">📅</div>
+          <div class="card-content">
+            <h2 class="card-title">Timetable</h2>
+            <p class="card-description">View your class schedule, active sessions, rooms, and faculty.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-badge">Coming soon</span>
+          </div>
+        </article>
+
+        <!-- Campus Lynx -->
+        <article class="platform-card card-lynx" id="card-campus-lynx">
+          <div class="card-icon">🏛️</div>
+          <div class="card-content">
+            <h2 class="card-title">Campus Lynx</h2>
+            <p class="card-description">Check your attendance, results, fees, and other university information.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-badge">Coming soon</span>
+          </div>
+        </article>
+
+        <!-- Mess Schedule -->
+        <article class="platform-card card-mess" id="card-mess">
+          <div class="card-icon">🍽️</div>
+          <div class="card-content">
+            <h2 class="card-title">Mess Schedule</h2>
+            <p class="card-description">See today's breakfast, lunch, and dinner menu at a glance.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-badge">Coming soon</span>
+          </div>
+        </article>
+
+        <!-- Moodle -->
+        <article class="platform-card card-moodle" id="card-moodle">
+          <div class="card-icon">📚</div>
+          <div class="card-content">
+            <h2 class="card-title">Moodle</h2>
+            <p class="card-description">Access assignments, course notes, materials, and submit homework.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-badge">Coming soon</span>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- ── Footer ──────────────────────────────────────────────── -->
+    <footer class="hub-footer">
+      <p>JUIT Student Hub &copy; 2026</p>
+    </footer>
+
+  </div>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

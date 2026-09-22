@@ -1,0 +1,4682 @@
+[
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11CI412",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "GVN, NKR",
+    "room": "CABIN",
+    "raw": "L-18B11CI412 SUM_CSE_DAA (GVN, NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17BT371",
+    "batches": [
+      "SUM_BIO_GP"
+    ],
+    "faculty": "TYN, RST",
+    "room": "UG-1",
+    "raw": "P-18B17BT371 SUM_BIO_GP (TYN, RST) UG-1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI412",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "GVN, NKR",
+    "room": "CABIN",
+    "raw": "L-18B11CI412 SUM_CSE_DAA (GVN, NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "20B1WHS631",
+    "batches": [
+      "SUM_HSS_SDM"
+    ],
+    "faculty": "TNS,ANU",
+    "room": "CR16",
+    "raw": "L-20B1WHS631 SUM_HSS_SDM (TNS,ANU) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI372",
+    "batches": [
+      "SUM_CSE_ITW"
+    ],
+    "faculty": "NSA, ARV",
+    "room": "CL6",
+    "raw": "P-18B17CI372 SUM_CSE_ITW (NSA, ARV) CL6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI372",
+    "batches": [
+      "SUM_CSE_ITW"
+    ],
+    "faculty": "NSA, ARV",
+    "room": "CL6",
+    "raw": "P-18B17CI372 SUM_CSE_ITW (NSA, ARV) CL6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS311",
+    "batches": [
+      "SUM_CSE_ECO"
+    ],
+    "faculty": "TGM, VDN",
+    "room": "TR1",
+    "raw": "L-25B11HS311 SUM_CSE_ECO (TGM, VDN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH111 / 18B11PH111",
+    "batches": [
+      "SUM_PMS_PHY1"
+    ],
+    "faculty": "RRS",
+    "room": "TR5",
+    "raw": "L-25B11PH111 / 18B11PH111 SUM_PMS_PHY1 (RRS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI612",
+    "batches": [
+      "SUM_CSE_CD"
+    ],
+    "faculty": "PKR",
+    "room": "CR12",
+    "raw": "L-18B11CI612 SUM_CSE_CD (PKR) CR12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11HS211",
+    "batches": [
+      "SUM_HSS_UHV"
+    ],
+    "faculty": "ASA,NJL",
+    "room": "TR5",
+    "raw": "L-25B11HS211 SUM_HSS_UHV (ASA,NJL) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BC1CI112",
+    "batches": [
+      "SUM_CSE_PSTC"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-24BC1CI112 SUM_CSE_PSTC (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25BC1CI213",
+    "batches": [
+      "SUM_MAT_PY"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-25BC1CI213 SUM_MAT_PY (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11MA212",
+    "batches": [
+      "SUM_MAT_BS2"
+    ],
+    "faculty": "RKB, SST",
+    "room": "CR11",
+    "raw": "L-18B11MA212 SUM_MAT_BS2 (RKB, SST) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "21B1WBT831",
+    "batches": [
+      "SUM_BIO_FPE"
+    ],
+    "faculty": "AKT",
+    "room": "CABIN",
+    "raw": "L-21B1WBT831 SUM_BIO_FPE (AKT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11PH112 / 18B11PH112",
+    "batches": [
+      "SUM_PMS_BEP"
+    ],
+    "faculty": "RRS",
+    "room": "TR6",
+    "raw": "L-25B11PH112 / 18B11PH112 SUM_PMS_BEP (RRS) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI111",
+    "batches": [
+      "SUM_CSE_FOCP"
+    ],
+    "faculty": "MGN",
+    "room": "CABIN",
+    "raw": "L-25B11CI111 SUM_CSE_FOCP (MGN) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25BC1MA111",
+    "batches": [
+      "SUM_CSE_DL"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-25BC1MA111 SUM_CSE_DL (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI411",
+    "batches": [
+      "SUM_CSE_OS"
+    ],
+    "faculty": "RMS",
+    "room": "CR11",
+    "raw": "L-18B11CI411 SUM_CSE_OS (RMS) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B1WPH532",
+    "batches": [
+      "SUM_PMS_AMS"
+    ],
+    "faculty": "HAZ",
+    "room": "CR17",
+    "raw": "L-18B1WPH532 SUM_PMS_AMS (HAZ) CR17"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI112",
+    "batches": [
+      "SUM_CSE_SDF-I"
+    ],
+    "faculty": "HST",
+    "room": "TR7",
+    "raw": "L-25B11CI112 SUM_CSE_SDF-I (HST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11HS612",
+    "batches": [
+      "SUM_HSS_LQT"
+    ],
+    "faculty": "RKB",
+    "room": "TR3",
+    "raw": "L-24B11HS612 SUM_HSS_LQT (RKB) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI513",
+    "batches": [
+      "SUM_CSE_FLA"
+    ],
+    "faculty": "MSI",
+    "room": "CABIN",
+    "raw": "L-18B11CI513 SUM_CSE_FLA (MSI) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11BT512",
+    "batches": [
+      "SUM_BIO_GE"
+    ],
+    "faculty": "AKT, RST",
+    "room": "CABIN",
+    "raw": "L-18B11BT512 SUM_BIO_GE (AKT, RST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "20B1WCI732",
+    "batches": [
+      "SUM_CSE_FGKG"
+    ],
+    "faculty": "PLK. NKR",
+    "room": "CABIN",
+    "raw": "L-20B1WCI732 SUM_CSE_FGKG (PLK. NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "18B17CI473",
+    "batches": [
+      "SUM_CSE_DSL"
+    ],
+    "faculty": "AKJ",
+    "room": "CL10",
+    "raw": "P-18B17CI473 SUM_CSE_DSL (AKJ) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11CI111",
+    "batches": [
+      "SUM_CSE_PSP"
+    ],
+    "faculty": "SSA",
+    "room": "TR7",
+    "raw": "L-24B11CI111 SUM_CSE_PSP (SSA) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI211",
+    "batches": [
+      "SUM_CSE_SDF2"
+    ],
+    "faculty": "SSA",
+    "room": "TR2",
+    "raw": "L-25B11CI211 SUM_CSE_SDF2 (SSA) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BB1HS411",
+    "batches": [
+      "SUM_HSS_BR"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "CR16",
+    "raw": "L-24BB1HS411 SUM_HSS_BR (ASA, VDN) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11MA211, 18B11MA211, 25B11MA211",
+    "batches": [
+      "SUM_MAT_MATH2"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "cr12",
+    "raw": "L-24B11MA211, 18B11MA211, 25B11MA211 SUM_MAT_MATH2 (NKT,MDS) cr12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CE671",
+    "batches": [
+      "SUM_CIV_CAPC"
+    ],
+    "faculty": "TNM",
+    "room": "CAD",
+    "raw": "P-18B17CE671 SUM_CIV_CAPC (TNM) CAD"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11MA213",
+    "batches": [
+      "SUM_MAT_DCM"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CABIN",
+    "raw": "L-25B11MA213 SUM_MAT_DCM (NKT,MDS) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CE313",
+    "batches": [
+      "SUM_CIV_FM"
+    ],
+    "faculty": "ASR",
+    "room": "CR15",
+    "raw": "L-25B11CE313 SUM_CIV_FM (ASR) CR15"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCI635",
+    "batches": [
+      "SUM_CSE_DMDW"
+    ],
+    "faculty": "AKJ",
+    "room": "TR1",
+    "raw": "L-18B1WCI635 SUM_CSE_DMDW (AKJ) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CE611",
+    "batches": [
+      "SUM_CIV_CT"
+    ],
+    "faculty": "SUV,TNM",
+    "room": "CR13",
+    "raw": "L-18B11CE611 SUM_CIV_CT (SUV,TNM) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI413",
+    "batches": [
+      "SUM_CSE_AIML"
+    ],
+    "faculty": "NSA, NKR",
+    "room": "CR19",
+    "raw": "L-25B11CI413 SUM_CSE_AIML (NSA, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH211 / 18B11PH211",
+    "batches": [
+      "SUM_PMS_PHY2"
+    ],
+    "faculty": "PBB",
+    "room": "TR7",
+    "raw": "L-25B11PH211 / 18B11PH211 SUM_PMS_PHY2 (PBB) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B1WCI634",
+    "batches": [
+      "SUM_CSE_ML"
+    ],
+    "faculty": "MGN,MGN",
+    "room": "TR4",
+    "raw": "L-18B1WCI634 SUM_CSE_ML (MGN,MGN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA111",
+    "batches": [
+      "SUM_MAT_FOM"
+    ],
+    "faculty": "PKP,RKB",
+    "room": "CABIN",
+    "raw": "L-25B11MA111 SUM_MAT_FOM (PKP,RKB) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25BC1CI111",
+    "batches": [
+      "SUM_CSE_WT"
+    ],
+    "faculty": "HST",
+    "room": "CABIN",
+    "raw": "L-25BC1CI111 SUM_CSE_WT (HST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11CI515",
+    "batches": [
+      "SUM_CSE_CG"
+    ],
+    "faculty": "AVA, RVS",
+    "room": "TR1",
+    "raw": "L-18B11CI515 SUM_CSE_CG (AVA, RVS) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WBI834",
+    "batches": [
+      "SUM_BIO_NGS"
+    ],
+    "faculty": "SML",
+    "room": "BIL",
+    "raw": "L-18B1WBI834 SUM_BIO_NGS (SML) BIL"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS511",
+    "batches": [
+      "SUM_HSS_PME"
+    ],
+    "faculty": "TNS, ANU",
+    "room": "TR2",
+    "raw": "L-18B11HS511 SUM_HSS_PME (TNS, ANU) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI313/ 25B11CI313",
+    "batches": [
+      "SUM_CSE_DBMS"
+    ],
+    "faculty": "MGN",
+    "room": "TR1",
+    "raw": "L-18B11CI313/ 25B11CI313 SUM_CSE_DBMS (MGN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "21B1WCE831",
+    "batches": [
+      "SUM_CE_DRAM"
+    ],
+    "faculty": "SUV, ASR",
+    "room": "CR13",
+    "raw": "L-21B1WCE831 SUM_CE_DRAM (SUV, ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17GE173/25B17GE172",
+    "batches": [
+      "SUM_CE_EGED"
+    ],
+    "faculty": "NJP, TNM",
+    "room": "CADLAB",
+    "raw": "P-18B17GE173/25B17GE172 SUM_CE_EGED (NJP, TNM) CADLAB"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCE639",
+    "batches": [
+      "SUM_CIV_OCF"
+    ],
+    "faculty": "ASR",
+    "room": "CR13",
+    "raw": "L-18B1WCE639 SUM_CIV_OCF (ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI413",
+    "batches": [
+      "SUM_CSE_MAS"
+    ],
+    "faculty": "SKP",
+    "room": "TR6",
+    "raw": "L-18B11CI413 SUM_CSE_MAS (SKP) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "19B1WCI635",
+    "batches": [
+      "SUM_CSE_ADCP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "TR2",
+    "raw": "L-19B1WCI635 SUM_CSE_ADCP (SKP,SKP) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11MA112",
+    "batches": [
+      "SUM_MAT_BS1"
+    ],
+    "faculty": "RKB, SST",
+    "room": "TR2",
+    "raw": "L-18B11MA112 SUM_MAT_BS1 (RKB, SST) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25M1WCE131",
+    "batches": [
+      "SUM_CIV_MSCA"
+    ],
+    "faculty": "TNM",
+    "room": "CR14",
+    "raw": "L-25M1WCE131 SUM_CIV_MSCA (TNM) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17GE171/25B17GE171",
+    "batches": [
+      "SUM_CE_WP"
+    ],
+    "faculty": "ASR",
+    "room": "WORKSHOP",
+    "raw": "P-18B17GE171/25B17GE171 SUM_CE_WP (ASR) WORKSHOP"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "25B17CI373/18B17CI373",
+    "batches": [
+      "SUM_CSE_DBMSP"
+    ],
+    "faculty": "PKR",
+    "room": "CL9_1",
+    "raw": "P-25B17CI373/18B17CI373 SUM_CSE_DBMSP (PKR) CL9_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "22B1WCE733",
+    "batches": [
+      "SUM_CIV_PPS"
+    ],
+    "faculty": "NJP, ASR",
+    "room": "CR14",
+    "raw": "L-22B1WCE733 SUM_CIV_PPS (NJP, ASR) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA314",
+    "batches": [
+      "SUM_MAT_MFA"
+    ],
+    "faculty": "PKP, SST",
+    "room": "TR7",
+    "raw": "L-25B11MA314 SUM_MAT_MFA (PKP, SST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS111",
+    "batches": [
+      "SUM_JBS_ENG"
+    ],
+    "faculty": "DLR,NJL",
+    "room": "TR5",
+    "raw": "L-25B11HS111 SUM_JBS_ENG (DLR,NJL) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CI315",
+    "batches": [
+      "SUM_CSE_TOC"
+    ],
+    "faculty": "RBT",
+    "room": "CR11",
+    "raw": "L-25B11CI315 SUM_CSE_TOC (RBT) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "20B1WCI571",
+    "batches": [
+      "SUM_CSE_DSV"
+    ],
+    "faculty": "DSA",
+    "room": "CL10",
+    "raw": "P-20B1WCI571 SUM_CSE_DSV (DSA) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI611",
+    "batches": [
+      "SUM_CSE_CN"
+    ],
+    "faculty": "RMS",
+    "room": "CR11",
+    "raw": "L-18B11CI611 SUM_CSE_CN (RMS) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS411/25B1WHS431",
+    "batches": [
+      "SUM_HSS_FAA"
+    ],
+    "faculty": "TGM",
+    "room": "TR3",
+    "raw": "L-18B11HS411/25B1WHS431 SUM_HSS_FAA (TGM) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI211/ 18B11CI211",
+    "batches": [
+      "SUM_CSE_DSA"
+    ],
+    "faculty": "SKP, PTK",
+    "room": "TR6",
+    "raw": "L-24B11CI211/ 18B11CI211 SUM_CSE_DSA (SKP, PTK) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24BB1HS413",
+    "batches": [
+      "SUM_HSS_FM"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "TR4",
+    "raw": "L-24BB1HS413 SUM_HSS_FM (ASA, VDN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI311",
+    "batches": [
+      "SUM_CSE_OOSP"
+    ],
+    "faculty": "AVA, MSI",
+    "room": "TR4",
+    "raw": "L-18B11CI311 SUM_CSE_OOSP (AVA, MSI) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11EC111",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "RKU",
+    "room": "CR8",
+    "raw": "L-25B11EC111 SUM_ECE_BELS (RKU) CR8"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11EC112",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "NTJ",
+    "room": "ECL3",
+    "raw": "L-25B11EC112 SUM_ECE_BELS (NTJ) ECL3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "MON",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11MA111, 18B11MA111, 25B11MA113",
+    "batches": [
+      "SUM_MAT_MATH1"
+    ],
+    "faculty": "RAD,RKB",
+    "room": "TR6",
+    "raw": "L-24B11MA111, 18B11MA111, 25B11MA113 SUM_MAT_MATH1 (RAD,RKB) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BB1HS411",
+    "batches": [
+      "SUM_HSS_BR"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "CR16",
+    "raw": "L-24BB1HS411 SUM_HSS_BR (ASA, VDN) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "20B1WHS631",
+    "batches": [
+      "SUM_HSS_SDM"
+    ],
+    "faculty": "TNS,ANU",
+    "room": "CR16",
+    "raw": "L-20B1WHS631 SUM_HSS_SDM (TNS,ANU) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B1WPH532",
+    "batches": [
+      "SUM_PMS_AMS"
+    ],
+    "faculty": "HAZ",
+    "room": "CR17",
+    "raw": "L-18B1WPH532 SUM_PMS_AMS (HAZ) CR17"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCE639",
+    "batches": [
+      "SUM_CIV_OCF"
+    ],
+    "faculty": "ASR",
+    "room": "CR13",
+    "raw": "L-18B1WCE639 SUM_CIV_OCF (ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CE611",
+    "batches": [
+      "SUM_CIV_CT"
+    ],
+    "faculty": "SUV,TNM",
+    "room": "CR13",
+    "raw": "L-18B11CE611 SUM_CIV_CT (SUV,TNM) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11HS612",
+    "batches": [
+      "SUM_HSS_LQT"
+    ],
+    "faculty": "RKB",
+    "room": "TR3",
+    "raw": "L-24B11HS612 SUM_HSS_LQT (RKB) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI612",
+    "batches": [
+      "SUM_CSE_CD"
+    ],
+    "faculty": "PKR",
+    "room": "CR12",
+    "raw": "L-18B11CI612 SUM_CSE_CD (PKR) CR12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH211 / 18B11PH211",
+    "batches": [
+      "SUM_PMS_PHY2"
+    ],
+    "faculty": "PBB",
+    "room": "TR7",
+    "raw": "L-25B11PH211 / 18B11PH211 SUM_PMS_PHY2 (PBB) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CE313",
+    "batches": [
+      "SUM_CIV_FM"
+    ],
+    "faculty": "ASR",
+    "room": "CR15",
+    "raw": "L-25B11CE313 SUM_CIV_FM (ASR) CR15"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "25B17CI373/18B17CI373",
+    "batches": [
+      "SUM_CSE_DBMSP"
+    ],
+    "faculty": "PKR",
+    "room": "CL9_1",
+    "raw": "P-25B17CI373/18B17CI373 SUM_CSE_DBMSP (PKR) CL9_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS311",
+    "batches": [
+      "SUM_CSE_ECO"
+    ],
+    "faculty": "TGM, VDN",
+    "room": "TR1",
+    "raw": "L-25B11HS311 SUM_CSE_ECO (TGM, VDN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "21B1WBT831",
+    "batches": [
+      "SUM_BIO_FPE"
+    ],
+    "faculty": "AKT",
+    "room": "CABIN",
+    "raw": "L-21B1WBT831 SUM_BIO_FPE (AKT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11CI111",
+    "batches": [
+      "SUM_CSE_PSP"
+    ],
+    "faculty": "SSA",
+    "room": "TR7",
+    "raw": "L-24B11CI111 SUM_CSE_PSP (SSA) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11BT512",
+    "batches": [
+      "SUM_BIO_GE"
+    ],
+    "faculty": "AKT, RST",
+    "room": "CABIN",
+    "raw": "L-18B11BT512 SUM_BIO_GE (AKT, RST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI111",
+    "batches": [
+      "SUM_CSE_FOCP"
+    ],
+    "faculty": "MGN",
+    "room": "CABIN",
+    "raw": "L-25B11CI111 SUM_CSE_FOCP (MGN) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11MA212",
+    "batches": [
+      "SUM_MAT_BS2"
+    ],
+    "faculty": "RKB, SST",
+    "room": "CR11",
+    "raw": "L-18B11MA212 SUM_MAT_BS2 (RKB, SST) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17GE171/25B17GE171",
+    "batches": [
+      "SUM_CE_WP"
+    ],
+    "faculty": "ASR",
+    "room": "WORKSHOP",
+    "raw": "P-18B17GE171/25B17GE171 SUM_CE_WP (ASR) WORKSHOP"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11MA213",
+    "batches": [
+      "SUM_MAT_DCM"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CABIN",
+    "raw": "L-25B11MA213 SUM_MAT_DCM (NKT,MDS) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11PH112 / 18B11PH112",
+    "batches": [
+      "SUM_PMS_BEP"
+    ],
+    "faculty": "RRS",
+    "room": "TR6",
+    "raw": "L-25B11PH112 / 18B11PH112 SUM_PMS_BEP (RRS) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA111",
+    "batches": [
+      "SUM_MAT_FOM"
+    ],
+    "faculty": "PKP,RKB",
+    "room": "CABIN",
+    "raw": "L-25B11MA111 SUM_MAT_FOM (PKP,RKB) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "18B17CI473",
+    "batches": [
+      "SUM_CSE_DSL"
+    ],
+    "faculty": "AKJ",
+    "room": "CL10",
+    "raw": "P-18B17CI473 SUM_CSE_DSL (AKJ) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH111 / 18B11PH111",
+    "batches": [
+      "SUM_PMS_PHY1"
+    ],
+    "faculty": "RRS",
+    "room": "TR5",
+    "raw": "L-25B11PH111 / 18B11PH111 SUM_PMS_PHY1 (RRS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "21B1WCE831",
+    "batches": [
+      "SUM_CE_DRAM"
+    ],
+    "faculty": "SUV, ASR",
+    "room": "CR13",
+    "raw": "L-21B1WCE831 SUM_CE_DRAM (SUV, ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11EC111",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "RKU",
+    "room": "CR8",
+    "raw": "L-25B11EC111 SUM_ECE_BELS (RKU) CR8"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WBI834",
+    "batches": [
+      "SUM_BIO_NGS"
+    ],
+    "faculty": "SML",
+    "room": "BIL",
+    "raw": "L-18B1WBI834 SUM_BIO_NGS (SML) BIL"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI513",
+    "batches": [
+      "SUM_CSE_FLA"
+    ],
+    "faculty": "MSI",
+    "room": "CABIN",
+    "raw": "L-18B11CI513 SUM_CSE_FLA (MSI) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11HS211",
+    "batches": [
+      "SUM_HSS_UHV"
+    ],
+    "faculty": "ASA,NJL",
+    "room": "TR6",
+    "raw": "L-25B11HS211 SUM_HSS_UHV (ASA,NJL) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CI315",
+    "batches": [
+      "SUM_CSE_TOC"
+    ],
+    "faculty": "RBT",
+    "room": "CR11",
+    "raw": "L-25B11CI315 SUM_CSE_TOC (RBT) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11MA211, 18B11MA211, 25B11MA211",
+    "batches": [
+      "SUM_MAT_MATH2"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CR12",
+    "raw": "L-24B11MA211, 18B11MA211, 25B11MA211 SUM_MAT_MATH2 (NKT,MDS) CR12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI112",
+    "batches": [
+      "SUM_CSE_SDF-I"
+    ],
+    "faculty": "HST",
+    "room": "TR7",
+    "raw": "L-25B11CI112 SUM_CSE_SDF-I (HST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "19B1WCI675",
+    "batches": [
+      "SUM_CSE_ADCP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "CL8_1",
+    "raw": "P-19B1WCI675 SUM_CSE_ADCP (SKP,SKP) CL8_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17PH271",
+    "batches": [
+      "SUM_PMS_PHY2LAB"
+    ],
+    "faculty": "PBB",
+    "room": "PHLAB1",
+    "raw": "P-18B17PH271 SUM_PMS_PHY2LAB (PBB) PHLAB1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCI742",
+    "batches": [
+      "SUM_CSE_AI"
+    ],
+    "faculty": "DSA",
+    "room": "CR11",
+    "raw": "L -18B1WCI742 SUM_CSE_AI (DSA) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI611",
+    "batches": [
+      "SUM_CSE_CN"
+    ],
+    "faculty": "RMS",
+    "room": "TR5",
+    "raw": "L-18B11CI611 SUM_CSE_CN (RMS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA314",
+    "batches": [
+      "SUM_MAT_MFA"
+    ],
+    "faculty": "PKP, SST",
+    "room": "TR7",
+    "raw": "L-25B11MA314 SUM_MAT_MFA (PKP, SST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS111",
+    "batches": [
+      "SUM_JBS_ENG"
+    ],
+    "faculty": "DLR,NJL",
+    "room": "TR5",
+    "raw": "L-25B11HS111 SUM_JBS_ENG (DLR,NJL) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BC1CI112",
+    "batches": [
+      "SUM_CSE_PSTC"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-24BC1CI112 SUM_CSE_PSTC (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11EC112",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "NTJ",
+    "room": "ECL3",
+    "raw": "L-25B11EC112 SUM_ECE_BELS (NTJ) ECL3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B1WCI634",
+    "batches": [
+      "SUM_CSE_ML"
+    ],
+    "faculty": "MGN,MGN",
+    "room": "TR4",
+    "raw": "L-18B1WCI634 SUM_CSE_ML (MGN,MGN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI411",
+    "batches": [
+      "SUM_CSE_OS"
+    ],
+    "faculty": "RMS",
+    "room": "CR11",
+    "raw": "L-18B11CI411 SUM_CSE_OS (RMS) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17GE173/25B17GE172",
+    "batches": [
+      "SUM_CE_EGED"
+    ],
+    "faculty": "NJP, TNM",
+    "room": "CADLAB",
+    "raw": "P-18B17GE173/25B17GE172 SUM_CE_EGED (NJP, TNM) CADLAB"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17PH171",
+    "batches": [
+      "SUM_PMS_PHY1LAB"
+    ],
+    "faculty": "RRS",
+    "room": "PHLAB2",
+    "raw": "P-18B17PH171 SUM_PMS_PHY1LAB (RRS) PHLAB2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25BC1CI111",
+    "batches": [
+      "SUM_CSE_WT"
+    ],
+    "faculty": "HST",
+    "room": "CABIN",
+    "raw": "L-25BC1CI111 SUM_CSE_WT (HST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11MA111, 18B11MA111, 25B11MA113",
+    "batches": [
+      "SUM_MAT_MATH1"
+    ],
+    "faculty": "RAD,RKB",
+    "room": "TR6",
+    "raw": "L-24B11MA111, 18B11MA111, 25B11MA113 SUM_MAT_MATH1 (RAD,RKB) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "20B1WCI531",
+    "batches": [
+      "SUM_CSE_FDV"
+    ],
+    "faculty": "PTK",
+    "room": "TR5",
+    "raw": "L-20B1WCI531 SUM_CSE_FDV (PTK) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "25B17CI379",
+    "batches": [
+      "SUM_CSE_CP1"
+    ],
+    "faculty": "RVS",
+    "room": "CL10",
+    "raw": "P-25B17CI379 SUM_CSE_CP1 (RVS) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25M1WCE131",
+    "batches": [
+      "SUM_CIV_MSCA"
+    ],
+    "faculty": "TNM",
+    "room": "CR14",
+    "raw": "L-25M1WCE131 SUM_CIV_MSCA (TNM) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI211",
+    "batches": [
+      "SUM_CSE_SDF2"
+    ],
+    "faculty": "SSA",
+    "room": "TR2",
+    "raw": "L-25B11CI211 SUM_CSE_SDF2 (SSA) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11MA112",
+    "batches": [
+      "SUM_MAT_BS1"
+    ],
+    "faculty": "RKB, SST",
+    "room": "TR2",
+    "raw": "L-18B11MA112 SUM_MAT_BS1 (RKB, SST) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS511",
+    "batches": [
+      "SUM_HSS_PME"
+    ],
+    "faculty": "TNS, ANU",
+    "room": "TR2",
+    "raw": "L-18B11HS511 SUM_HSS_PME (TNS, ANU) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CE671",
+    "batches": [
+      "SUM_CIV_CAPC"
+    ],
+    "faculty": "TNM",
+    "room": "CAD",
+    "raw": "P-18B17CE671 SUM_CIV_CAPC (TNM) CAD"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI413",
+    "batches": [
+      "SUM_CSE_AIML"
+    ],
+    "faculty": "NSA, NKR",
+    "room": "CR19",
+    "raw": "L-25B11CI413 SUM_CSE_AIML (NSA, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI374/ 18B17CI375",
+    "batches": [
+      "SUM_CSE_PPL"
+    ],
+    "faculty": "RMS",
+    "room": "CL4",
+    "raw": "P- 18B17CI374/ 18B17CI375 SUM_CSE_PPL (RMS) CL4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "20B1WCI571",
+    "batches": [
+      "SUM_CSE_DSV"
+    ],
+    "faculty": "DSA",
+    "room": "CL10",
+    "raw": "P-20B1WCI571 SUM_CSE_DSV (DSA) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11CI411",
+    "batches": [
+      "SUM_CSE_AIRTA"
+    ],
+    "faculty": "HST, NKR",
+    "room": "CR19",
+    "raw": "L-24B11CI411 SUM_CSE_AIRTA (HST, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI311",
+    "batches": [
+      "SUM_CSE_OOSP"
+    ],
+    "faculty": "AVA, MSI",
+    "room": "TR4",
+    "raw": "L-18B11CI311 SUM_CSE_OOSP (AVA, MSI) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11CI515",
+    "batches": [
+      "SUM_CSE_CG"
+    ],
+    "faculty": "AVA, RVS",
+    "room": "TR1",
+    "raw": "L-18B11CI515 SUM_CSE_CG (AVA, RVS) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCI635",
+    "batches": [
+      "SUM_CSE_DMDW"
+    ],
+    "faculty": "AKJ",
+    "room": "TR1",
+    "raw": "L-18B1WCI635 SUM_CSE_DMDW (AKJ) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI313/ 25B11CI313",
+    "batches": [
+      "SUM_CSE_DBMS"
+    ],
+    "faculty": "MGN",
+    "room": "TR1",
+    "raw": "L-18B11CI313/ 25B11CI313 SUM_CSE_DBMS (MGN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS411/25B1WHS431",
+    "batches": [
+      "SUM_HSS_FAA"
+    ],
+    "faculty": "TGM",
+    "room": "TR3",
+    "raw": "L-18B11HS411/25B1WHS431 SUM_HSS_FAA (TGM) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI374/ 18B17CI375",
+    "batches": [
+      "SUM_CSE_PPL"
+    ],
+    "faculty": "RMS",
+    "room": "CL4",
+    "raw": "P- 18B17CI374/ 18B17CI375 SUM_CSE_PPL (RMS) CL4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI211/ 18B11CI211",
+    "batches": [
+      "SUM_CSE_DSA"
+    ],
+    "faculty": "SKP, PTK",
+    "room": "TR6",
+    "raw": "L-24B11CI211/ 18B11CI211 SUM_CSE_DSA (SKP, PTK) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24BB1HS413",
+    "batches": [
+      "SUM_HSS_FM"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "TR4",
+    "raw": "L-24BB1HS413 SUM_HSS_FM (ASA, VDN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI372",
+    "batches": [
+      "SUM_CSE_ITW"
+    ],
+    "faculty": "NSA, ARV",
+    "room": "CL6",
+    "raw": "P-18B17CI372 SUM_CSE_ITW (NSA, ARV) CL6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI372",
+    "batches": [
+      "SUM_CSE_ITW"
+    ],
+    "faculty": "NSA, ARV",
+    "room": "CL6",
+    "raw": "P-18B17CI372 SUM_CSE_ITW (NSA, ARV) CL6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "TUE",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "22B1WCE733",
+    "batches": [
+      "SUM_CIV_PPS"
+    ],
+    "faculty": "NJP, ASR",
+    "room": "CR14",
+    "raw": "L-22B1WCE733 SUM_CIV_PPS (NJP, ASR) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CI315",
+    "batches": [
+      "SUM_CSE_TOC"
+    ],
+    "faculty": "RBT",
+    "room": "CR11",
+    "raw": "L-25B11CI315 SUM_CSE_TOC (RBT) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17BT371",
+    "batches": [
+      "SUM_BIO_GP"
+    ],
+    "faculty": "TYN, RST",
+    "room": "UG-1",
+    "raw": "P-18B17BT371 SUM_BIO_GP (TYN, RST) UG-1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "22B1WCE733",
+    "batches": [
+      "SUM_CIV_PPS"
+    ],
+    "faculty": "NJP, ASR",
+    "room": "CR14",
+    "raw": "L-22B1WCE733 SUM_CIV_PPS (NJP, ASR) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "20B1WHS631",
+    "batches": [
+      "SUM_HSS_SDM"
+    ],
+    "faculty": "TNS,ANU",
+    "room": "CR16",
+    "raw": "L-20B1WHS631 SUM_HSS_SDM (TNS,ANU) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B1WPH532",
+    "batches": [
+      "SUM_PMS_AMS"
+    ],
+    "faculty": "HAZ",
+    "room": "CR17",
+    "raw": "L-18B1WPH532 SUM_PMS_AMS (HAZ) CR17"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "20B1WCI732",
+    "batches": [
+      "SUM_CSE_FGKG"
+    ],
+    "faculty": "PLK,NKR",
+    "room": "CABIN",
+    "raw": "L-20B1WCI732 SUM_CSE_FGKG (PLK,NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "18B17CI473",
+    "batches": [
+      "SUM_CSE_DSL"
+    ],
+    "faculty": "AKJ",
+    "room": "CL10",
+    "raw": "P-18B17CI473 SUM_CSE_DSL (AKJ) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI411",
+    "batches": [
+      "SUM_CSE_AIRTA"
+    ],
+    "faculty": "HST, NKR",
+    "room": "CR19",
+    "raw": "L-24B11CI411 SUM_CSE_AIRTA (HST, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BC1CI112",
+    "batches": [
+      "SUM_CSE_PSTC"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-24BC1CI112 SUM_CSE_PSTC (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11MA211, 18B11MA211, 25B11MA211",
+    "batches": [
+      "SUM_MAT_MATH2"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CR12",
+    "raw": "L-24B11MA211, 18B11MA211, 25B11MA211 SUM_MAT_MATH2 (NKT,MDS) CR12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11HS612",
+    "batches": [
+      "SUM_HSS_LQT"
+    ],
+    "faculty": "RKB",
+    "room": "TR3",
+    "raw": "L-24B11HS612 SUM_HSS_LQT (RKB) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11MA111, 18B11MA111, 25B11MA113",
+    "batches": [
+      "SUM_MAT_MATH1"
+    ],
+    "faculty": "RAD,RKB",
+    "room": "TR6",
+    "raw": "L-24B11MA111, 18B11MA111, 25B11MA113 SUM_MAT_MATH1 (RAD,RKB) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "25B17CI379",
+    "batches": [
+      "SUM_CSE_CP1"
+    ],
+    "faculty": "RVS",
+    "room": "CL10",
+    "raw": "P-25B17CI379 SUM_CSE_CP1 (RVS) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25M1WCE131",
+    "batches": [
+      "SUM_CIV_MSCA"
+    ],
+    "faculty": "TNM",
+    "room": "CR14",
+    "raw": "L-25M1WCE131 SUM_CIV_MSCA (TNM) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11MA212",
+    "batches": [
+      "SUM_MAT_BS2"
+    ],
+    "faculty": "RKB, SST",
+    "room": "CR11",
+    "raw": "L-18B11MA212 SUM_MAT_BS2 (RKB, SST) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25BC1MA111",
+    "batches": [
+      "SUM_CSE_DL"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-25BC1MA111 SUM_CSE_DL (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CE313",
+    "batches": [
+      "SUM_CIV_FM"
+    ],
+    "faculty": "ASR",
+    "room": "CR15",
+    "raw": "L-25B11CE313 SUM_CIV_FM (ASR) CR15"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25BC1CI213",
+    "batches": [
+      "SUM_MAT_PY"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-25BC1CI213 SUM_MAT_PY (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI112",
+    "batches": [
+      "SUM_CSE_SDF-I"
+    ],
+    "faculty": "HST",
+    "room": "TR7",
+    "raw": "L-25B11CI112 SUM_CSE_SDF-I (HST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "21B1WBT831",
+    "batches": [
+      "SUM_BIO_FPE"
+    ],
+    "faculty": "AKT",
+    "room": "CABIN",
+    "raw": "L-21B1WBT831 SUM_BIO_FPE (AKT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS111",
+    "batches": [
+      "SUM_JBS_ENG"
+    ],
+    "faculty": "DLR,NJL",
+    "room": "GDROOM",
+    "raw": "L-25B11HS111 SUM_JBS_ENG (DLR,NJL) GDROOM"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA111",
+    "batches": [
+      "SUM_MAT_FOM"
+    ],
+    "faculty": "PKP,RKB",
+    "room": "CABIN",
+    "raw": "L-25B11MA111 SUM_MAT_FOM (PKP,RKB) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI412",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "GVN, NKR",
+    "room": "CABIN",
+    "raw": "L-18B11CI412 SUM_CSE_DAA (GVN, NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI413",
+    "batches": [
+      "SUM_CSE_MAS"
+    ],
+    "faculty": "SKP",
+    "room": "TR6",
+    "raw": "L-18B11CI413 SUM_CSE_MAS (SKP) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI513",
+    "batches": [
+      "SUM_CSE_FLA"
+    ],
+    "faculty": "MSI",
+    "room": "CABIN",
+    "raw": "L-18B11CI513 SUM_CSE_FLA (MSI) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11HS211",
+    "batches": [
+      "SUM_HSS_UHV"
+    ],
+    "faculty": "ASA,NJL",
+    "room": "TR5",
+    "raw": "L-25B11HS211 SUM_HSS_UHV (ASA,NJL) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11BT512",
+    "batches": [
+      "SUM_BIO_GE"
+    ],
+    "faculty": "AKT, RST",
+    "room": "CABIN",
+    "raw": "L-18B11BT512 SUM_BIO_GE (AKT, RST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCI742",
+    "batches": [
+      "SUM_CSE_AI"
+    ],
+    "faculty": "DSA",
+    "room": "CR11",
+    "raw": "L -18B1WCI742 SUM_CSE_AI (DSA) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CE611",
+    "batches": [
+      "SUM_CIV_CT"
+    ],
+    "faculty": "SUV,TNM",
+    "room": "CR13",
+    "raw": "L-18B11CE611 SUM_CIV_CT (SUV,TNM) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17GE171/25B17GE171",
+    "batches": [
+      "SUM_CE_WP"
+    ],
+    "faculty": "ASR",
+    "room": "WORKSHOP",
+    "raw": "P-18B17GE171/25B17GE171 SUM_CE_WP (ASR) WORKSHOP"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "21B1WCE831",
+    "batches": [
+      "SUM_CE_DRAM"
+    ],
+    "faculty": "SUV, ASR",
+    "room": "CR13",
+    "raw": "L-21B1WCE831 SUM_CE_DRAM (SUV, ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11PH112 / 18B11PH112",
+    "batches": [
+      "SUM_PMS_BEP"
+    ],
+    "faculty": "RRS",
+    "room": "TR6",
+    "raw": "L-25B11PH112 / 18B11PH112 SUM_PMS_BEP (RRS) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "25B17CI373/18B17CI373",
+    "batches": [
+      "SUM_CSE_DBMSP"
+    ],
+    "faculty": "PKR",
+    "room": "CL9_1",
+    "raw": "P-25B17CI373/18B17CI373 SUM_CSE_DBMSP (PKR) CL9_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI411",
+    "batches": [
+      "SUM_CSE_OS"
+    ],
+    "faculty": "RMS",
+    "room": "CR11",
+    "raw": "L-18B11CI411 SUM_CSE_OS (RMS) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI211",
+    "batches": [
+      "SUM_CSE_SDF2"
+    ],
+    "faculty": "SSA",
+    "room": "TR2",
+    "raw": "L-25B11CI211 SUM_CSE_SDF2 (SSA) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BB1HS411",
+    "batches": [
+      "SUM_HSS_BR"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "CR16",
+    "raw": "L-24BB1HS411 SUM_HSS_BR (ASA, VDN) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11EC112",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "NTJ",
+    "room": "ECL3",
+    "raw": "L-25B11EC112 SUM_ECE_BELS (NTJ) ECL3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B1WCI634",
+    "batches": [
+      "SUM_CSE_ML"
+    ],
+    "faculty": "MGN,MGN",
+    "room": "TR4",
+    "raw": "L-18B1WCI634 SUM_CSE_ML (MGN,MGN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11MA213",
+    "batches": [
+      "SUM_MAT_DCM"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CABIN",
+    "raw": "L-25B11MA213 SUM_MAT_DCM (NKT,MDS) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11MA112",
+    "batches": [
+      "SUM_MAT_BS1"
+    ],
+    "faculty": "RKB, SST",
+    "room": "TR2",
+    "raw": "L-18B11MA112 SUM_MAT_BS1 (RKB, SST) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI111",
+    "batches": [
+      "SUM_CSE_FOCP"
+    ],
+    "faculty": "MGN",
+    "room": "CABIN",
+    "raw": "L-25B11CI111 SUM_CSE_FOCP (MGN) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "20B1WCI571",
+    "batches": [
+      "SUM_CSE_DSV"
+    ],
+    "faculty": "DSA",
+    "room": "CL10",
+    "raw": "P-20B1WCI571 SUM_CSE_DSV (DSA) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH111 / 18B11PH111",
+    "batches": [
+      "SUM_PMS_PHY1"
+    ],
+    "faculty": "RRS",
+    "room": "TR5",
+    "raw": "L-25B11PH111 / 18B11PH111 SUM_PMS_PHY1 (RRS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS411/25B1WHS431",
+    "batches": [
+      "SUM_HSS_FAA"
+    ],
+    "faculty": "TGM",
+    "room": "TR3",
+    "raw": "L-18B11HS411/25B1WHS431 SUM_HSS_FAA (TGM) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH211 / 18B11PH211",
+    "batches": [
+      "SUM_PMS_PHY2"
+    ],
+    "faculty": "PBB",
+    "room": "TR7",
+    "raw": "L-25B11PH211 / 18B11PH211 SUM_PMS_PHY2 (PBB) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI374/ 18B17CI375",
+    "batches": [
+      "SUM_CSE_PPL"
+    ],
+    "faculty": "RMS",
+    "room": "CL4",
+    "raw": "P- 18B17CI374/ 18B17CI375 SUM_CSE_PPL (RMS) CL4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA314",
+    "batches": [
+      "SUM_MAT_MFA"
+    ],
+    "faculty": "PKP, SST",
+    "room": "TR7",
+    "raw": "L-25B11MA314 SUM_MAT_MFA (PKP, SST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24BB1HS413",
+    "batches": [
+      "SUM_HSS_FM"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "TR4",
+    "raw": "L-24BB1HS413 SUM_HSS_FM (ASA, VDN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI374/ 18B17CI375",
+    "batches": [
+      "SUM_CSE_PPL"
+    ],
+    "faculty": "RMS",
+    "room": "CL4",
+    "raw": "P- 18B17CI374/ 18B17CI375 SUM_CSE_PPL (RMS) CL4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCI635",
+    "batches": [
+      "SUM_CSE_DMDW"
+    ],
+    "faculty": "AKJ",
+    "room": "TR1",
+    "raw": "L-18B1WCI635 SUM_CSE_DMDW (AKJ) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS311",
+    "batches": [
+      "SUM_HSS_ECO"
+    ],
+    "faculty": "TGM, VDN",
+    "room": "TR1",
+    "raw": "L-25B11HS311 SUM_HSS_ECO (TGM, VDN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CE671",
+    "batches": [
+      "SUM_CIV_CAPC"
+    ],
+    "faculty": "TNM",
+    "room": "CAD",
+    "raw": "P-18B17CE671 SUM_CIV_CAPC (TNM) CAD"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI413",
+    "batches": [
+      "SUM_CSE_AIML"
+    ],
+    "faculty": "NSA, NKR",
+    "room": "CR19",
+    "raw": "L-25B11CI413 SUM_CSE_AIML (NSA, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11CI515",
+    "batches": [
+      "SUM_CSE_CG"
+    ],
+    "faculty": "AVA, RVS",
+    "room": "TR1",
+    "raw": "L-18B11CI515 SUM_CSE_CG (AVA, RVS) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI211/ 18B11CI211",
+    "batches": [
+      "SUM_CSE_DSA"
+    ],
+    "faculty": "SKP, PTK",
+    "room": "TR6",
+    "raw": "L-24B11CI211/ 18B11CI211 SUM_CSE_DSA (SKP, PTK) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI313/ 25B11CI313",
+    "batches": [
+      "SUM_CSE_DBMS"
+    ],
+    "faculty": "MGN",
+    "room": "TR1",
+    "raw": "L-18B11CI313/ 25B11CI313 SUM_CSE_DBMS (MGN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11CI111",
+    "batches": [
+      "SUM_CSE_PSP"
+    ],
+    "faculty": "SSA",
+    "room": "TR7",
+    "raw": "L-24B11CI111 SUM_CSE_PSP (SSA) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI311",
+    "batches": [
+      "SUM_CSE_OOSP"
+    ],
+    "faculty": "AVA, MSI",
+    "room": "TR4",
+    "raw": "L-18B11CI311 SUM_CSE_OOSP (AVA, MSI) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11EC111",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "RKU",
+    "room": "CR8",
+    "raw": "L-25B11EC111 SUM_ECE_BELS (RKU) CR8"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCE639",
+    "batches": [
+      "SUM_CIV_OCF"
+    ],
+    "faculty": "ASR",
+    "room": "CR13",
+    "raw": "L-18B1WCE639 SUM_CIV_OCF (ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "18B17CI371",
+    "batches": [
+      "SUM_CSE_OOSPP"
+    ],
+    "faculty": "RBT",
+    "room": "CL9_1",
+    "raw": "P-18B17CI371 SUM_CSE_OOSPP (RBT) CL9_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI371",
+    "batches": [
+      "SUM_CSE_OOSPP"
+    ],
+    "faculty": "RBT",
+    "room": "CL7_1",
+    "raw": "P-18B17CI371 SUM_CSE_OOSPP (RBT) CL7_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25BC1CI111",
+    "batches": [
+      "SUM_CSE_WT"
+    ],
+    "faculty": "HST",
+    "room": "CABIN",
+    "raw": "L-25BC1CI111 SUM_CSE_WT (HST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17GE173/25B17GE172",
+    "batches": [
+      "SUM_CE_EGED"
+    ],
+    "faculty": "NJP, TNM",
+    "room": "CADLAB",
+    "raw": "P-18B17GE173/25B17GE172 SUM_CE_EGED (NJP, TNM) CADLAB"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WBI834",
+    "batches": [
+      "SUM_BIO_NGS"
+    ],
+    "faculty": "SML",
+    "room": "BIL",
+    "raw": "L-18B1WBI834 SUM_BIO_NGS (SML) BIL"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "19B1WCI635",
+    "batches": [
+      "SUM_CSE_ADCP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "TR2",
+    "raw": "L-19B1WCI635 SUM_CSE_ADCP (SKP,SKP) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI372",
+    "batches": [
+      "SUM_CSE_ITW"
+    ],
+    "faculty": "NSA, ARV",
+    "room": "CL6",
+    "raw": "P-18B17CI372 SUM_CSE_ITW (NSA, ARV) CL6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI372",
+    "batches": [
+      "SUM_CSE_ITW"
+    ],
+    "faculty": "NSA, ARV",
+    "room": "CL6",
+    "raw": "P-18B17CI372 SUM_CSE_ITW (NSA, ARV) CL6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS511",
+    "batches": [
+      "SUM_HSS_PME"
+    ],
+    "faculty": "TNS, ANU",
+    "room": "TR2",
+    "raw": "L-18B11HS511 SUM_HSS_PME (TNS, ANU) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "WED",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI612",
+    "batches": [
+      "SUM_CSE_CD"
+    ],
+    "faculty": "PKR",
+    "room": "CR12",
+    "raw": "L-18B11CI612 SUM_CSE_CD (PKR) CR12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI472",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "AKJ",
+    "room": "CL5_1",
+    "raw": "P-18B17CI472 SUM_CSE_DAA (AKJ) CL5_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI472",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "AKJ",
+    "room": "CL5_1",
+    "raw": "P-18B17CI472 SUM_CSE_DAA (AKJ) CL5_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI411",
+    "batches": [
+      "SUM_CSE_AIRTA"
+    ],
+    "faculty": "HST, NKR",
+    "room": "CR19",
+    "raw": "L-24B11CI411 SUM_CSE_AIRTA (HST, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "20B1WHS631",
+    "batches": [
+      "SUM_HSS_SDM"
+    ],
+    "faculty": "TNS,ANU",
+    "room": "CR16",
+    "raw": "L-20B1WHS631 SUM_HSS_SDM (TNS,ANU) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11EC111",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "RKU",
+    "room": "CR8",
+    "raw": "L-25B11EC111 SUM_ECE_BELS (RKU) CR8"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25M1WCE131",
+    "batches": [
+      "SUM_CIV_MSCA"
+    ],
+    "faculty": "TNM",
+    "room": "CR14",
+    "raw": "L-25M1WCE131 SUM_CIV_MSCA (TNM) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "22B1WCE733",
+    "batches": [
+      "SUM_CIV_PPS"
+    ],
+    "faculty": "NJP, ASR",
+    "room": "CR14",
+    "raw": "L-22B1WCE733 SUM_CIV_PPS (NJP, ASR) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI612",
+    "batches": [
+      "SUM_CSE_CD"
+    ],
+    "faculty": "PKR",
+    "room": "CR12",
+    "raw": "L-18B11CI612 SUM_CSE_CD (PKR) CR12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CE313",
+    "batches": [
+      "SUM_CIV_FM"
+    ],
+    "faculty": "ASR",
+    "room": "CR15",
+    "raw": "L-25B11CE313 SUM_CIV_FM (ASR) CR15"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCI742",
+    "batches": [
+      "SUM_CSE_AI"
+    ],
+    "faculty": "DSA",
+    "room": "CR11",
+    "raw": "L -18B1WCI742 SUM_CSE_AI (DSA) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17GE171/25B17GE171",
+    "batches": [
+      "SUM_CE_WP"
+    ],
+    "faculty": "ASR",
+    "room": "WORKSHOP",
+    "raw": "P-18B17GE171/25B17GE171 SUM_CE_WP (ASR) WORKSHOP"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11CI111",
+    "batches": [
+      "SUM_CSE_PSP"
+    ],
+    "faculty": "SSA",
+    "room": "TR7",
+    "raw": "L-24B11CI111 SUM_CSE_PSP (SSA) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "25B17CI379",
+    "batches": [
+      "SUM_CSE_CP1"
+    ],
+    "faculty": "RVS",
+    "room": "CL10",
+    "raw": "P-25B17CI379 SUM_CSE_CP1 (RVS) CL10"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA111",
+    "batches": [
+      "SUM_MAT_FOM"
+    ],
+    "faculty": "PKP,RKB",
+    "room": "CABIN",
+    "raw": "L-25B11MA111 SUM_MAT_FOM (PKP,RKB) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CE611",
+    "batches": [
+      "SUM_CIV_CT"
+    ],
+    "faculty": "SUV,TNM",
+    "room": "CR13",
+    "raw": "L-18B11CE611 SUM_CIV_CT (SUV,TNM) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH211 / 18B11PH211",
+    "batches": [
+      "SUM_PMS_PHY2"
+    ],
+    "faculty": "PBB",
+    "room": "TR7",
+    "raw": "L-25B11PH211 / 18B11PH211 SUM_PMS_PHY2 (PBB) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11MA112",
+    "batches": [
+      "SUM_MAT_BS1"
+    ],
+    "faculty": "RKB, SST",
+    "room": "TR2",
+    "raw": "L-18B11MA112 SUM_MAT_BS1 (RKB, SST) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11MA212",
+    "batches": [
+      "SUM_MAT_BS2"
+    ],
+    "faculty": "RKB, SST",
+    "room": "CR11",
+    "raw": "L-18B11MA212 SUM_MAT_BS2 (RKB, SST) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH111 / 18B11PH111",
+    "batches": [
+      "SUM_PMS_PHY1"
+    ],
+    "faculty": "RRS",
+    "room": "TR5",
+    "raw": "L-25B11PH111 / 18B11PH111 SUM_PMS_PHY1 (RRS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI513",
+    "batches": [
+      "SUM_CSE_FLA"
+    ],
+    "faculty": "MSI",
+    "room": "CABIN",
+    "raw": "L-18B11CI513 SUM_CSE_FLA (MSI) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "20B1WCI531",
+    "batches": [
+      "SUM_CSE_FDV"
+    ],
+    "faculty": "PTK",
+    "room": "TR5",
+    "raw": "L-20B1WCI531 SUM_CSE_FDV (PTK) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17PH271",
+    "batches": [
+      "SUM_PMS_PHY2LAB"
+    ],
+    "faculty": "PBB",
+    "room": "PHLAB1",
+    "raw": "P-18B17PH271 SUM_PMS_PHY2LAB (PBB) PHLAB1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI111",
+    "batches": [
+      "SUM_CSE_FOCP"
+    ],
+    "faculty": "MGN",
+    "room": "CABIN",
+    "raw": "L-25B11CI111 SUM_CSE_FOCP (MGN) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI611",
+    "batches": [
+      "SUM_CSE_CN"
+    ],
+    "faculty": "RMS",
+    "room": "TR5",
+    "raw": "L-18B11CI611 SUM_CSE_CN (RMS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11MA111, 18B11MA111, 25B11MA113",
+    "batches": [
+      "SUM_MAT_MATH1"
+    ],
+    "faculty": "RAD,RKB",
+    "room": "TR6",
+    "raw": "L-24B11MA111, 18B11MA111, 25B11MA113 SUM_MAT_MATH1 (RAD,RKB) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11HS211",
+    "batches": [
+      "SUM_HSS_UHV"
+    ],
+    "faculty": "ASA,NJL",
+    "room": "TR6",
+    "raw": "L-25B11HS211 SUM_HSS_UHV (ASA,NJL) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11PH112 / 18B11PH112",
+    "batches": [
+      "SUM_PMS_BEP"
+    ],
+    "faculty": "RRS",
+    "room": "TR6",
+    "raw": "L-25B11PH112 / 18B11PH112 SUM_PMS_BEP (RRS) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11MA211, 18B11MA211, 25B11MA211",
+    "batches": [
+      "SUM_MAT_MATH2"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "cr12",
+    "raw": "L-24B11MA211, 18B11MA211, 25B11MA211 SUM_MAT_MATH2 (NKT,MDS) cr12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CE671",
+    "batches": [
+      "SUM_CIV_CAPC"
+    ],
+    "faculty": "TNM",
+    "room": "CAD",
+    "raw": "P-18B17CE671 SUM_CIV_CAPC (TNM) CAD"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "21B1WCE831",
+    "batches": [
+      "SUM_CE_DRAM"
+    ],
+    "faculty": "SUV, ASR",
+    "room": "CR13",
+    "raw": "L-21B1WCE831 SUM_CE_DRAM (SUV, ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11BT512",
+    "batches": [
+      "SUM_BIO_GE"
+    ],
+    "faculty": "AKT, RST",
+    "room": "CABIN",
+    "raw": "L-18B11BT512 SUM_BIO_GE (AKT, RST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "19B1WCI675",
+    "batches": [
+      "SUM_CSE_ADCP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "CL8_1",
+    "raw": "P-19B1WCI675 SUM_CSE_ADCP (SKP,SKP) CL8_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI411",
+    "batches": [
+      "SUM_CSE_OS"
+    ],
+    "faculty": "RMS",
+    "room": "CR11",
+    "raw": "L-18B11CI411 SUM_CSE_OS (RMS) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BC1CI112",
+    "batches": [
+      "SUM_CSE_PSTC"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-24BC1CI112 SUM_CSE_PSTC (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17PH171",
+    "batches": [
+      "SUM_PMS_PHY1LAB"
+    ],
+    "faculty": "RRS",
+    "room": "PHLAB2",
+    "raw": "P-18B17PH171 SUM_PMS_PHY1LAB (RRS) PHLAB2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI112",
+    "batches": [
+      "SUM_CSE_SDF-I"
+    ],
+    "faculty": "HST",
+    "room": "TR7",
+    "raw": "L-25B11CI112 SUM_CSE_SDF-I (HST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA314",
+    "batches": [
+      "SUM_MAT_MFA"
+    ],
+    "faculty": "PKP, SST",
+    "room": "TR7",
+    "raw": "L-25B11MA314 SUM_MAT_MFA (PKP, SST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI311",
+    "batches": [
+      "SUM_CSE_OOSP"
+    ],
+    "faculty": "AVA, MSI",
+    "room": "TR4",
+    "raw": "L-18B11CI311 SUM_CSE_OOSP (AVA, MSI) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CI315",
+    "batches": [
+      "SUM_CSE_TOC"
+    ],
+    "faculty": "RBT",
+    "room": "CR11",
+    "raw": "L-25B11CI315 SUM_CSE_TOC (RBT) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCE639",
+    "batches": [
+      "SUM_CIV_OCF"
+    ],
+    "faculty": "ASR",
+    "room": "CR13",
+    "raw": "L-18B1WCE639 SUM_CIV_OCF (ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "21B1WBT831",
+    "batches": [
+      "SUM_BIO_FPE"
+    ],
+    "faculty": "AKT",
+    "room": "CABIN",
+    "raw": "L-21B1WBT831 SUM_BIO_FPE (AKT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS111",
+    "batches": [
+      "SUM_JBS_ENG"
+    ],
+    "faculty": "DLR,NJL",
+    "room": "GDROOM",
+    "raw": "L-25B11HS111 SUM_JBS_ENG (DLR,NJL) GDROOM"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17GE173/25B17GE172",
+    "batches": [
+      "SUM_CE_EGED"
+    ],
+    "faculty": "NJP, TNM",
+    "room": "CADLAB",
+    "raw": "P-18B17GE173/25B17GE172 SUM_CE_EGED (NJP, TNM) CADLAB"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11EC112",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "NTJ",
+    "room": "ECL3",
+    "raw": "L-25B11EC112 SUM_ECE_BELS (NTJ) ECL3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11MA213",
+    "batches": [
+      "SUM_MAT_DCM"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CABIN",
+    "raw": "L-25B11MA213 SUM_MAT_DCM (NKT,MDS) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B1WPH532",
+    "batches": [
+      "SUM_PMS_AMS"
+    ],
+    "faculty": "HAZ",
+    "room": "CR17",
+    "raw": "L-18B1WPH532 SUM_PMS_AMS (HAZ) CR17"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS511",
+    "batches": [
+      "SUM_HSS_PME"
+    ],
+    "faculty": "TNS, ANU",
+    "room": "TR2",
+    "raw": "L-18B11HS511 SUM_HSS_PME (TNS, ANU) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI413",
+    "batches": [
+      "SUM_CSE_AIML"
+    ],
+    "faculty": "NSA, NKR",
+    "room": "CR19",
+    "raw": "L-25B11CI413 SUM_CSE_AIML (NSA, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI211",
+    "batches": [
+      "SUM_CSE_SDF2"
+    ],
+    "faculty": "SSA",
+    "room": "TR2",
+    "raw": "L-25B11CI211 SUM_CSE_SDF2 (SSA) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11CI515",
+    "batches": [
+      "SUM_CSE_CG"
+    ],
+    "faculty": "AVA, RVS",
+    "room": "TR1",
+    "raw": "L-18B11CI515 SUM_CSE_CG (AVA, RVS) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI211/ 18B11CI211",
+    "batches": [
+      "SUM_CSE_DSA"
+    ],
+    "faculty": "SKP, PTK",
+    "room": "TR6",
+    "raw": "L-24B11CI211/ 18B11CI211 SUM_CSE_DSA (SKP, PTK) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI313/ 25B11CI313",
+    "batches": [
+      "SUM_CSE_DBMS"
+    ],
+    "faculty": "MGN",
+    "room": "TR1",
+    "raw": "L-18B11CI313/ 25B11CI313 SUM_CSE_DBMS (MGN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BB1HS411",
+    "batches": [
+      "SUM_HSS_BR"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "CR16",
+    "raw": "L-24BB1HS411 SUM_HSS_BR (ASA, VDN) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WBI834",
+    "batches": [
+      "SUM_BIO_NGS"
+    ],
+    "faculty": "SML",
+    "room": "BIL",
+    "raw": "L-18B1WBI834 SUM_BIO_NGS (SML) BIL"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "18B17CI371",
+    "batches": [
+      "SUM_CSE_OOSPP"
+    ],
+    "faculty": "RBT",
+    "room": "CL9_1",
+    "raw": "P-18B17CI371 SUM_CSE_OOSPP (RBT) CL9_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI371",
+    "batches": [
+      "SUM_CSE_OOSPP"
+    ],
+    "faculty": "RBT",
+    "room": "CL7_1",
+    "raw": "P-18B17CI371 SUM_CSE_OOSPP (RBT) CL7_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25BC1CI111",
+    "batches": [
+      "SUM_CSE_WT"
+    ],
+    "faculty": "HST",
+    "room": "CABIN",
+    "raw": "L-25BC1CI111 SUM_CSE_WT (HST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI374/ 18B17CI375",
+    "batches": [
+      "SUM_CSE_PPL"
+    ],
+    "faculty": "RMS",
+    "room": "CL4",
+    "raw": "P- 18B17CI374/ 18B17CI375 SUM_CSE_PPL (RMS) CL4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI374/ 18B17CI375",
+    "batches": [
+      "SUM_CSE_PPL"
+    ],
+    "faculty": "RMS",
+    "room": "CL4",
+    "raw": "P- 18B17CI374/ 18B17CI375 SUM_CSE_PPL (RMS) CL4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11HS612",
+    "batches": [
+      "SUM_MAT_LQT2"
+    ],
+    "faculty": "RKB",
+    "room": "CR11",
+    "raw": "L-24B11HS612 SUM_MAT_LQT2 (RKB) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS411/25B1WHS431",
+    "batches": [
+      "SUM_HSS_FAA"
+    ],
+    "faculty": "TGM",
+    "room": "TR3",
+    "raw": "L-18B11HS411/25B1WHS431 SUM_HSS_FAA (TGM) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B1WCI674",
+    "batches": [
+      "SUM_CSE_MLP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "CL7_1",
+    "raw": "P-18B1WCI674 SUM_CSE_MLP (SKP,SKP) CL7_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS311",
+    "batches": [
+      "SUM_HSS_ECO"
+    ],
+    "faculty": "TGM, VDN",
+    "room": "TR1",
+    "raw": "L-25B11HS311 SUM_HSS_ECO (TGM, VDN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "THU",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24BB1HS413",
+    "batches": [
+      "SUM_HSS_FM"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "TR4",
+    "raw": "L-24BB1HS413 SUM_HSS_FM (ASA, VDN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI472",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "AKJ",
+    "room": "CL5_1",
+    "raw": "P-18B17CI472 SUM_CSE_DAA (AKJ) CL5_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI472",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "AKJ",
+    "room": "CL5_1",
+    "raw": "P-18B17CI472 SUM_CSE_DAA (AKJ) CL5_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CE671",
+    "batches": [
+      "SUM_CIV_CAPC"
+    ],
+    "faculty": "TNM",
+    "room": "CAD",
+    "raw": "P-18B17CE671 SUM_CIV_CAPC (TNM) CAD"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "19B1WCI635",
+    "batches": [
+      "SUM_CSE_ADCP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "TR2",
+    "raw": "L-19B1WCI635 SUM_CSE_ADCP (SKP,SKP) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA111",
+    "batches": [
+      "SUM_MAT_FOM"
+    ],
+    "faculty": "PKP,RKB",
+    "room": "CABIN",
+    "raw": "L-25B11MA111 SUM_MAT_FOM (PKP,RKB) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI112",
+    "batches": [
+      "SUM_CSE_SDF-I"
+    ],
+    "faculty": "HST",
+    "room": "TR7",
+    "raw": "L-25B11CI112 SUM_CSE_SDF-I (HST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17GE171/25B17GE171",
+    "batches": [
+      "SUM_CE_WP"
+    ],
+    "faculty": "ASR",
+    "room": "WORKSHOP",
+    "raw": "P-18B17GE171/25B17GE171 SUM_CE_WP (ASR) WORKSHOP"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "20B1WHS631",
+    "batches": [
+      "SUM_HSS_SDM"
+    ],
+    "faculty": "TNS,ANU",
+    "room": "CR16",
+    "raw": "L-20B1WHS631 SUM_HSS_SDM (TNS,ANU) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B1WPH532",
+    "batches": [
+      "SUM_PMS_AMS"
+    ],
+    "faculty": "HAZ",
+    "room": "CR17",
+    "raw": "L-18B1WPH532 SUM_PMS_AMS (HAZ) CR17"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11MA211, 18B11MA211, 25B11MA211",
+    "batches": [
+      "SUM_MAT_MATH2"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "cr12",
+    "raw": "L-24B11MA211, 18B11MA211, 25B11MA211 SUM_MAT_MATH2 (NKT,MDS) cr12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11MA212",
+    "batches": [
+      "SUM_MAT_BS2"
+    ],
+    "faculty": "RKB, SST",
+    "room": "CR11",
+    "raw": "L-18B11MA212 SUM_MAT_BS2 (RKB, SST) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS111",
+    "batches": [
+      "SUM_JBS_ENG"
+    ],
+    "faculty": "DLR,NJL",
+    "room": "LANGULAB",
+    "raw": "L-25B11HS111 SUM_JBS_ENG (DLR,NJL) LANGULAB"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11MA112",
+    "batches": [
+      "SUM_MAT_BS1"
+    ],
+    "faculty": "RKB, SST",
+    "room": "TR2",
+    "raw": "L-18B11MA112 SUM_MAT_BS1 (RKB, SST) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI111",
+    "batches": [
+      "SUM_CSE_FOCP"
+    ],
+    "faculty": "MGN",
+    "room": "CABIN",
+    "raw": "L-25B11CI111 SUM_CSE_FOCP (MGN) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "22B1WCE733",
+    "batches": [
+      "SUM_CIV_PPS"
+    ],
+    "faculty": "NJP, ASR",
+    "room": "CR14",
+    "raw": "L-22B1WCE733 SUM_CIV_PPS (NJP, ASR) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI411",
+    "batches": [
+      "SUM_CSE_OS"
+    ],
+    "faculty": "RMS",
+    "room": "CR11",
+    "raw": "L-18B11CI411 SUM_CSE_OS (RMS) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "20B1WCI732",
+    "batches": [
+      "SUM_CSE_FGKG"
+    ],
+    "faculty": "PLK, NKR",
+    "room": "CABIN",
+    "raw": "L-20B1WCI732 SUM_CSE_FGKG (PLK, NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25BC1MA111",
+    "batches": [
+      "SUM_CSE_DL"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-25BC1MA111 SUM_CSE_DL (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11HS211",
+    "batches": [
+      "SUM_HSS_UHV"
+    ],
+    "faculty": "ASA,NJL",
+    "room": "TR5",
+    "raw": "L-25B11HS211 SUM_HSS_UHV (ASA,NJL) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CI315",
+    "batches": [
+      "SUM_CSE_TOC"
+    ],
+    "faculty": "RBT",
+    "room": "CR11",
+    "raw": "L-25B11CI315 SUM_CSE_TOC (RBT) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25BC1CI213",
+    "batches": [
+      "SUM_MAT_PY"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-25BC1CI213 SUM_MAT_PY (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI611",
+    "batches": [
+      "SUM_CSE_CN"
+    ],
+    "faculty": "RMS",
+    "room": "TR5",
+    "raw": "L-18B11CI611 SUM_CSE_CN (RMS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "21B1WCE831",
+    "batches": [
+      "SUM_CE_DRAM"
+    ],
+    "faculty": "SUV, ASR",
+    "room": "CR13",
+    "raw": "L-21B1WCE831 SUM_CE_DRAM (SUV, ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B1WCI674",
+    "batches": [
+      "SUM_CSE_MLP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "CL7_1",
+    "raw": "P-18B1WCI674 SUM_CSE_MLP (SKP,SKP) CL7_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WCE639",
+    "batches": [
+      "SUM_CIV_OCF"
+    ],
+    "faculty": "ASR",
+    "room": "CR13",
+    "raw": "L-18B1WCE639 SUM_CIV_OCF (ASR) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI413",
+    "batches": [
+      "SUM_CSE_MAS"
+    ],
+    "faculty": "SKP",
+    "room": "TR6",
+    "raw": "L-18B11CI413 SUM_CSE_MAS (SKP) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI513",
+    "batches": [
+      "SUM_CSE_FLA"
+    ],
+    "faculty": "MSI",
+    "room": "CABIN",
+    "raw": "L-18B11CI513 SUM_CSE_FLA (MSI) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11CE313",
+    "batches": [
+      "SUM_CIV_FM"
+    ],
+    "faculty": "ASR",
+    "room": "CR15",
+    "raw": "L-25B11CE313 SUM_CIV_FM (ASR) CR15"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25M1WCE131",
+    "batches": [
+      "SUM_CIV_MSCA"
+    ],
+    "faculty": "TNM",
+    "room": "CR14",
+    "raw": "L-25M1WCE131 SUM_CIV_MSCA (TNM) CR14"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "21B1WBT831",
+    "batches": [
+      "SUM_BIO_FPE"
+    ],
+    "faculty": "AKT",
+    "room": "CABIN",
+    "raw": "L-21B1WBT831 SUM_BIO_FPE (AKT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI612",
+    "batches": [
+      "SUM_CSE_CD"
+    ],
+    "faculty": "PKR",
+    "room": "CR12",
+    "raw": "L-18B11CI612 SUM_CSE_CD (PKR) CR12"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI311",
+    "batches": [
+      "SUM_CSE_OOSP"
+    ],
+    "faculty": "AVA, MSI",
+    "room": "TR4",
+    "raw": "L-18B11CI311 SUM_CSE_OOSP (AVA, MSI) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BC1CI112",
+    "batches": [
+      "SUM_CSE_PSTC"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-24BC1CI112 SUM_CSE_PSTC (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI211/ 18B11CI211",
+    "batches": [
+      "SUM_CSE_DSA"
+    ],
+    "faculty": "SKP, PTK",
+    "room": "TR6",
+    "raw": "L-24B11CI211/ 18B11CI211 SUM_CSE_DSA (SKP, PTK) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25BC1CI111",
+    "batches": [
+      "SUM_CSE_WT"
+    ],
+    "faculty": "HST",
+    "room": "CABIN",
+    "raw": "L-25BC1CI111 SUM_CSE_WT (HST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11BT512",
+    "batches": [
+      "SUM_BIO_GE"
+    ],
+    "faculty": "AKT, RST",
+    "room": "CABIN",
+    "raw": "L-18B11BT512 SUM_BIO_GE (AKT, RST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17BT371",
+    "batches": [
+      "SUM_BIO_GP"
+    ],
+    "faculty": "TYN, RST",
+    "room": "UG-1",
+    "raw": "P-18B17BT371 SUM_BIO_GP (TYN, RST) UG-1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CE611",
+    "batches": [
+      "SUM_CIV_CT"
+    ],
+    "faculty": "SUV,TNM",
+    "room": "CR13",
+    "raw": "L-18B11CE611 SUM_CIV_CT (SUV,TNM) CR13"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH111 / 18B11PH111",
+    "batches": [
+      "SUM_PMS_PHY1"
+    ],
+    "faculty": "RRS",
+    "room": "TR5",
+    "raw": "L-25B11PH111 / 18B11PH111 SUM_PMS_PHY1 (RRS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11MA111, 18B11MA111, 25B11MA113",
+    "batches": [
+      "SUM_MAT_MATH1"
+    ],
+    "faculty": "RAD,RKB",
+    "room": "TR6",
+    "raw": "L-24B11MA111, 18B11MA111, 25B11MA113 SUM_MAT_MATH1 (RAD,RKB) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11PH112 / 18B11PH112",
+    "batches": [
+      "SUM_PMS_BEP"
+    ],
+    "faculty": "RRS",
+    "room": "TR6",
+    "raw": "L-25B11PH112 / 18B11PH112 SUM_PMS_BEP (RRS) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11CI411",
+    "batches": [
+      "SUM_CSE_AIRTA"
+    ],
+    "faculty": "HST, NKR",
+    "room": "CR19",
+    "raw": "L-24B11CI411 SUM_CSE_AIRTA (HST, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI211",
+    "batches": [
+      "SUM_CSE_SDF2"
+    ],
+    "faculty": "SSA",
+    "room": "TR2",
+    "raw": "L-25B11CI211 SUM_CSE_SDF2 (SSA) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11CI515",
+    "batches": [
+      "SUM_CSE_CG"
+    ],
+    "faculty": "AVA, RVS",
+    "room": "TR1",
+    "raw": "L-18B11CI515 SUM_CSE_CG (AVA, RVS) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11EC112",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "NTJ",
+    "room": "ECL3",
+    "raw": "L-25B11EC112 SUM_ECE_BELS (NTJ) ECL3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11MA213",
+    "batches": [
+      "SUM_MAT_DCM"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CABIN",
+    "raw": "L-25B11MA213 SUM_MAT_DCM (NKT,MDS) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17GE173/25B17GE172",
+    "batches": [
+      "SUM_CE_EGED"
+    ],
+    "faculty": "NJP, TNM",
+    "room": "CADLAB",
+    "raw": "P-18B17GE173/25B17GE172 SUM_CE_EGED (NJP, TNM) CADLAB"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "T",
+    "courseCode": "25B11CI112",
+    "batches": [
+      "SUM_CSE_SDF-I"
+    ],
+    "faculty": "HST",
+    "room": "TR2",
+    "raw": "T-25B11CI112 SUM_CSE_SDF-I (HST) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "T",
+    "courseCode": "25B11HS311",
+    "batches": [
+      "SUM_HSS_ECO"
+    ],
+    "faculty": "TGM, VDN",
+    "room": "TR1",
+    "raw": "T-25B11HS311 SUM_HSS_ECO (TGM, VDN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11MA314",
+    "batches": [
+      "SUM_MAT_MFA"
+    ],
+    "faculty": "PKP, SST",
+    "room": "TR7",
+    "raw": "L-25B11MA314 SUM_MAT_MFA (PKP, SST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11CI111",
+    "batches": [
+      "SUM_CSE_PSP"
+    ],
+    "faculty": "SSA",
+    "room": "TR7",
+    "raw": "L-24B11CI111 SUM_CSE_PSP (SSA) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH211 / 18B11PH211",
+    "batches": [
+      "SUM_PMS_PHY2"
+    ],
+    "faculty": "PBB",
+    "room": "TR7",
+    "raw": "L-25B11PH211 / 18B11PH211 SUM_PMS_PHY2 (PBB) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11EC111",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "RKU",
+    "room": "CR8",
+    "raw": "L-25B11EC111 SUM_ECE_BELS (RKU) CR8"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS511",
+    "batches": [
+      "SUM_HSS_PME"
+    ],
+    "faculty": "TNS, ANU",
+    "room": "TR2",
+    "raw": "L-18B11HS511 SUM_HSS_PME (TNS, ANU) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI313/ 25B11CI313",
+    "batches": [
+      "SUM_CSE_DBMS"
+    ],
+    "faculty": "MGN",
+    "room": "TR1",
+    "raw": "L-18B11CI313/ 25B11CI313 SUM_CSE_DBMS (MGN) TR1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11CI413",
+    "batches": [
+      "SUM_CSE_AIML"
+    ],
+    "faculty": "NSA, NKR",
+    "room": "CR19",
+    "raw": "L-25B11CI413 SUM_CSE_AIML (NSA, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BB1HS411",
+    "batches": [
+      "SUM_HSS_BR"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "CR16",
+    "raw": "L-24BB1HS411 SUM_HSS_BR (ASA, VDN) CR16"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WBI834",
+    "batches": [
+      "SUM_BIO_NGS"
+    ],
+    "faculty": "SML",
+    "room": "BIL",
+    "raw": "L-18B1WBI834 SUM_BIO_NGS (SML) BIL"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11HS612",
+    "batches": [
+      "SUM_MAT_LQT2"
+    ],
+    "faculty": "RKB",
+    "room": "CR11",
+    "raw": "L-24B11HS612 SUM_MAT_LQT2 (RKB) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS411/25B1WHS431",
+    "batches": [
+      "SUM_HSS_FAA"
+    ],
+    "faculty": "TGM",
+    "room": "TR3",
+    "raw": "L-18B11HS411/25B1WHS431 SUM_HSS_FAA (TGM) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "P",
+    "courseCode": "18B17CI371",
+    "batches": [
+      "SUM_CSE_OOSPP"
+    ],
+    "faculty": "RBT",
+    "room": "CL9_1",
+    "raw": "P-18B17CI371 SUM_CSE_OOSPP (RBT) CL9_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI371",
+    "batches": [
+      "SUM_CSE_OOSPP"
+    ],
+    "faculty": "RBT",
+    "room": "CL7_1",
+    "raw": "P-18B17CI371 SUM_CSE_OOSPP (RBT) CL7_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24BB1HS413",
+    "batches": [
+      "SUM_HSS_FM"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "TR4",
+    "raw": "L-24BB1HS413 SUM_HSS_FM (ASA, VDN) TR4"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "FRI",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "20B1WCI531",
+    "batches": [
+      "SUM_CSE_FDV"
+    ],
+    "faculty": "PTK",
+    "room": "TR3",
+    "raw": "L-20B1WCI531 SUM_CSE_FDV (PTK) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "T",
+    "courseCode": "25B11MA314",
+    "batches": [
+      "SUM_MAT_MFA"
+    ],
+    "faculty": "PKP, SST",
+    "room": "TR7",
+    "raw": "T-25B11MA314 SUM_MAT_MFA (PKP, SST) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11EC111",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "RKU",
+    "room": "CR8",
+    "raw": "L-25B11EC111 SUM_ECE_BELS (RKU) CR8"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "24B11MA211, 18B11MA211, 25B11MA211",
+    "batches": [
+      "SUM_MAT_MATH2"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CR11",
+    "raw": "L-24B11MA211, 18B11MA211, 25B11MA211 SUM_MAT_MATH2 (NKT,MDS) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11MA212",
+    "batches": [
+      "SUM_MAT_BS2"
+    ],
+    "faculty": "RKB, SST",
+    "room": "CR11",
+    "raw": "L-18B11MA212 SUM_MAT_BS2 (RKB, SST) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "04:30 PM - 06:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH211 / 18B11PH211",
+    "batches": [
+      "SUM_PMS_PHY2"
+    ],
+    "faculty": "PBB",
+    "room": "TR7",
+    "raw": "L-25B11PH211 / 18B11PH211 SUM_PMS_PHY2 (PBB) TR7"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B1WCI674",
+    "batches": [
+      "SUM_CSE_MLP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "CL7_1",
+    "raw": "P-18B1WCI674 SUM_CSE_MLP (SKP,SKP) CL7_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17PH171",
+    "batches": [
+      "SUM_PMS_PHY1LAB"
+    ],
+    "faculty": "RRS",
+    "room": "PHLAB2",
+    "raw": "P-18B17PH171 SUM_PMS_PHY1LAB (RRS) PHLAB2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "24B11CI411",
+    "batches": [
+      "SUM_CSE_AIRTA"
+    ],
+    "faculty": "HST, NKR",
+    "room": "CR19",
+    "raw": "L-24B11CI411 SUM_CSE_AIRTA (HST, NKR) CR19"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "25B11PH112 / 18B11PH112",
+    "batches": [
+      "SUM_PMS_BEP"
+    ],
+    "faculty": "RRS",
+    "room": "TR6",
+    "raw": "L-25B11PH112 / 18B11PH112 SUM_PMS_BEP (RRS) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11HS111",
+    "batches": [
+      "SUM_JBS_ENG"
+    ],
+    "faculty": "DLR,NJL",
+    "room": "LANGULAB",
+    "raw": "L-25B11HS111 SUM_JBS_ENG (DLR,NJL) LANGULAB"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17PH271",
+    "batches": [
+      "SUM_PMS_PHY2LAB"
+    ],
+    "faculty": "PBB",
+    "room": "PHLAB1",
+    "raw": "P-18B17PH271 SUM_PMS_PHY2LAB (PBB) PHLAB1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11CI111",
+    "batches": [
+      "SUM_CSE_FOCP"
+    ],
+    "faculty": "MGN",
+    "room": "CABIN",
+    "raw": "L-25B11CI111 SUM_CSE_FOCP (MGN) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "P",
+    "courseCode": "19B1WCI675",
+    "batches": [
+      "SUM_CSE_ADCP"
+    ],
+    "faculty": "SKP,SKP",
+    "room": "CL8_1",
+    "raw": "P-19B1WCI675 SUM_CSE_ADCP (SKP,SKP) CL8_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24BC1CI112",
+    "batches": [
+      "SUM_CSE_PSTC"
+    ],
+    "faculty": "SRT",
+    "room": "CABIN",
+    "raw": "L-24BC1CI112 SUM_CSE_PSTC (SRT) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B1WBI834",
+    "batches": [
+      "SUM_BIO_NGS"
+    ],
+    "faculty": "SML",
+    "room": "BIL",
+    "raw": "L-18B1WBI834 SUM_BIO_NGS (SML) BIL"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "L",
+    "courseCode": "25B11PH111 / 18B11PH111",
+    "batches": [
+      "SUM_PMS_PHY1"
+    ],
+    "faculty": "RRS",
+    "room": "TR5",
+    "raw": "L-25B11PH111 / 18B11PH111 SUM_PMS_PHY1 (RRS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "T",
+    "courseCode": "18B11BT512",
+    "batches": [
+      "SUM_BIO_GE"
+    ],
+    "faculty": "AKT, RST",
+    "room": "CABIN",
+    "raw": "T-18B11BT512 SUM_BIO_GE (AKT, RST) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "25B11EC112",
+    "batches": [
+      "SUM_ECE_BELS"
+    ],
+    "faculty": "NTJ",
+    "room": "ECL3",
+    "raw": "L-25B11EC112 SUM_ECE_BELS (NTJ) ECL3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "24B11MA111, 18B11MA111, 25B11MA113",
+    "batches": [
+      "SUM_MAT_MATH1"
+    ],
+    "faculty": "RAD,RKB",
+    "room": "TR6",
+    "raw": "L-24B11MA111, 18B11MA111, 25B11MA113 SUM_MAT_MATH1 (RAD,RKB) TR6"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "P",
+    "courseCode": "18B17CI472",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "AKJ",
+    "room": "CL5_1",
+    "raw": "P-18B17CI472 SUM_CSE_DAA (AKJ) CL5_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "P",
+    "courseCode": "18B17CI472",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "AKJ",
+    "room": "CL5_1",
+    "raw": "P-18B17CI472 SUM_CSE_DAA (AKJ) CL5_1"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "01:30 PM - 3:00 PM",
+    "type": "T",
+    "courseCode": "25B11CI211",
+    "batches": [
+      "SUM_CSE_SDF2"
+    ],
+    "faculty": "SSA",
+    "room": "TR2",
+    "raw": "T-25B11CI211 SUM_CSE_SDF2 (SSA) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "T",
+    "courseCode": "18B11MA112",
+    "batches": [
+      "SUM_MAT_BS1"
+    ],
+    "faculty": "RKB, SST",
+    "room": "TR2",
+    "raw": "T-18B11MA112 SUM_MAT_BS1 (RKB, SST) TR2"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "03:00 PM - 04:30 PM",
+    "type": "L",
+    "courseCode": "25B11MA213",
+    "batches": [
+      "SUM_MAT_DCM"
+    ],
+    "faculty": "NKT,MDS",
+    "room": "CABIN",
+    "raw": "L-25B11MA213 SUM_MAT_DCM (NKT,MDS) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "18B11CI412",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "GVN, NKR",
+    "room": "CABIN",
+    "raw": "L-18B11CI412 SUM_CSE_DAA (GVN, NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "T",
+    "courseCode": "25B11CE313",
+    "batches": [
+      "SUM_CIV_FM"
+    ],
+    "faculty": "ASR",
+    "room": "CR15",
+    "raw": "T-25B11CE313 SUM_CIV_FM (ASR) CR15"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11CI611",
+    "batches": [
+      "SUM_CSE_CN"
+    ],
+    "faculty": "RMS",
+    "room": "TR5",
+    "raw": "L-18B11CI611 SUM_CSE_CN (RMS) TR5"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "09:00 AM - 10:30 AM",
+    "type": "L",
+    "courseCode": "24B11HS612",
+    "batches": [
+      "SUM_MAT_LQT2"
+    ],
+    "faculty": "RKB",
+    "room": "CR11",
+    "raw": "L-24B11HS612 SUM_MAT_LQT2 (RKB) CR11"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "10:30 AM - 12:00 PM",
+    "type": "L",
+    "courseCode": "18B11CI412",
+    "batches": [
+      "SUM_CSE_DAA"
+    ],
+    "faculty": "GVN, NKR",
+    "room": "CABIN",
+    "raw": "L-18B11CI412 SUM_CSE_DAA (GVN, NKR) CABIN"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "18B11HS411/25B1WHS431",
+    "batches": [
+      "SUM_HSS_FAA"
+    ],
+    "faculty": "TGM",
+    "room": "TR3",
+    "raw": "L-18B11HS411/25B1WHS431 SUM_HSS_FAA (TGM) TR3"
+  },
+  {
+    "semester": "SUMMER SEM 2026",
+    "day": "SAT",
+    "time": "12:00 PM - 1:30 PM",
+    "type": "L",
+    "courseCode": "24BB1HS413",
+    "batches": [
+      "SUM_HSS_FM"
+    ],
+    "faculty": "ASA, VDN",
+    "room": "TR4",
+    "raw": "L-24BB1HS413 SUM_HSS_FM (ASA, VDN) TR4"
+  }
+]

@@ -1,0 +1,673 @@
+{
+  "academicYear": "2026 – 2027",
+  "notificationRef": "JUIT/WKG/REGR/2026-27/0935",
+  "notificationDate": "02 June 2026",
+  "oddSemester": [
+    {
+      "id": "odd-reg-1",
+      "title": "Online Registration",
+      "category": "academic",
+      "dateDisplay": "17 & 18 Jul 2026",
+      "startDate": "2026-07-17",
+      "endDate": "2026-07-18",
+      "responsibility": "Registrar",
+      "details": [
+        "BTech, BBA, BCA (2nd, 3rd and final year)",
+        "MSc, MTech and PhD (except 1st year)"
+      ]
+    },
+    {
+      "id": "odd-reg-2",
+      "title": "Offline Registration (1st Year)",
+      "category": "academic",
+      "dateDisplay": "20 & 21 Jul 2026",
+      "startDate": "2026-07-20",
+      "endDate": "2026-07-21",
+      "responsibility": "Registrar",
+      "details": [
+        "BTech, BBA, BCA, BSc 1st year: 20 Jul 2026",
+        "MSc, MTech, PhD 1st year: 21 Jul 2026"
+      ]
+    },
+    {
+      "id": "odd-class-start",
+      "title": "Commencement of Classes (Senior Batches)",
+      "category": "academic",
+      "dateDisplay": "20 Jul 2026",
+      "startDate": "2026-07-20",
+      "endDate": "2026-07-20",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Classes begin for 2nd, 3rd & final year students"
+      ]
+    },
+    {
+      "id": "odd-add-drop",
+      "title": "Course Add / Drop Deadline",
+      "category": "academic",
+      "dateDisplay": "Upto 25 Jul 2026",
+      "startDate": "2026-07-20",
+      "endDate": "2026-07-25",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Within one week from the notified date of registration"
+      ]
+    },
+    {
+      "id": "odd-induction",
+      "title": "Induction Program (BTech 1st Year)",
+      "category": "event",
+      "dateDisplay": "21 – 25 Jul 2026",
+      "startDate": "2026-07-21",
+      "endDate": "2026-07-25",
+      "responsibility": "Dean of Students",
+      "details": [
+        "Orientation & induction for new undergraduate entry"
+      ]
+    },
+    {
+      "id": "odd-first-year-classes",
+      "title": "Commencement of Classes (1st Year)",
+      "category": "academic",
+      "dateDisplay": "27 Jul 2026",
+      "startDate": "2026-07-27",
+      "endDate": "2026-07-27",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Classes begin for all first-year freshers"
+      ]
+    },
+    {
+      "id": "odd-late-reg-cutoff",
+      "title": "Late Registration / Deactivation Cutoff",
+      "category": "academic",
+      "dateDisplay": "03 Aug 2026",
+      "startDate": "2026-08-03",
+      "endDate": "2026-08-03",
+      "responsibility": "Registrar",
+      "details": [
+        "Late fee @ Rs. 500/- up to 25 Jul 2026",
+        "Late fee @ Rs. 1000/- between 26 Jul & 01 Aug 2026",
+        "Deactivation of un-registered students: 03 Aug 2026"
+      ]
+    },
+    {
+      "id": "odd-diksha",
+      "title": "Diksha (Orientation Event)",
+      "category": "event",
+      "dateDisplay": "05 Aug 2026",
+      "startDate": "2026-08-05",
+      "endDate": "2026-08-05",
+      "responsibility": "JYC",
+      "details": [
+        "Annual welcoming ceremony organised by Jaypee Youth Club"
+      ]
+    },
+    {
+      "id": "odd-attendance-t1",
+      "title": "Attendance Review before T1 Exam",
+      "category": "academic",
+      "dateDisplay": "29 Aug 2026",
+      "startDate": "2026-08-29",
+      "endDate": "2026-08-29",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Attendance evaluation for T1 eligibility (36 teaching days)"
+      ]
+    },
+    {
+      "id": "odd-t1-exam",
+      "title": "T1 Examination & Results",
+      "category": "exam",
+      "dateDisplay": "31 Aug – 09 Sep 2026",
+      "startDate": "2026-08-31",
+      "endDate": "2026-09-09",
+      "responsibility": "COE / Faculty",
+      "details": [
+        "T1 Exams: 31 Aug – 09 Sep 2026",
+        "Showing evaluated answer sheets to students: latest by 16 Sep 2026",
+        "Results uploading on system: latest by 19 Sep 2026"
+      ]
+    },
+    {
+      "id": "odd-murious",
+      "title": "Murious / Innovate to Excel",
+      "category": "event",
+      "dateDisplay": "24 – 26 Sep 2026",
+      "startDate": "2026-09-24",
+      "endDate": "2026-09-26",
+      "responsibility": "Asso. Dean Innovation / IIC Chairman",
+      "details": [
+        "Annual flagship technical fest and innovation hackathon"
+      ]
+    },
+    {
+      "id": "odd-internship-report",
+      "title": "Summer Industrial Training Report Submission",
+      "category": "academic",
+      "dateDisplay": "25 Sep 2026",
+      "startDate": "2026-09-25",
+      "endDate": "2026-09-25",
+      "responsibility": "HODs",
+      "details": [
+        "Submission of summer training report to registry by departments"
+      ]
+    },
+    {
+      "id": "odd-parakram",
+      "title": "Parakram 2026 (Annual Sports Meet)",
+      "category": "event",
+      "dateDisplay": "01 – 04 Oct 2026",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-04",
+      "responsibility": "JYC",
+      "details": [
+        "Inter-departmental and university sports tournament"
+      ]
+    },
+    {
+      "id": "odd-attendance-t2",
+      "title": "Attendance Review before T2 Exam",
+      "category": "academic",
+      "dateDisplay": "09 Oct 2026",
+      "startDate": "2026-10-09",
+      "endDate": "2026-10-09",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Attendance evaluation for T2 eligibility (26 teaching days)"
+      ]
+    },
+    {
+      "id": "odd-t2-exam",
+      "title": "T2 Examination & Results",
+      "category": "exam",
+      "dateDisplay": "10 – 19 Oct 2026",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-19",
+      "responsibility": "COE / Faculty",
+      "details": [
+        "T2 Exams: 10 – 19 Oct 2026",
+        "Mid-semester lab viva/tests: uploaded by 20 Oct 2026",
+        "Showing evaluated answer sheets: latest by 29 Oct 2026",
+        "Results uploading on system: latest by 31 Oct 2026"
+      ]
+    },
+    {
+      "id": "odd-makeup-exam",
+      "title": "Make-up Examination (All Batches)",
+      "category": "exam",
+      "dateDisplay": "16 – 19 Nov 2026",
+      "startDate": "2026-11-16",
+      "endDate": "2026-11-19",
+      "responsibility": "COE",
+      "details": [
+        "Make-up examination for eligible candidates",
+        "Comprehensive examination for eligible PhD scholars"
+      ]
+    },
+    {
+      "id": "odd-project-sub",
+      "title": "Project / Dissertation Submission",
+      "category": "academic",
+      "dateDisplay": "20 Nov 2026",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "responsibility": "HODs",
+      "details": [
+        "Submission of final project report (BTech, MSc & MTech)"
+      ]
+    },
+    {
+      "id": "odd-project-viva",
+      "title": "Final Project Viva / Examination",
+      "category": "academic",
+      "dateDisplay": "23 – 27 Nov 2026",
+      "startDate": "2026-11-23",
+      "endDate": "2026-11-27",
+      "responsibility": "HODs",
+      "details": [
+        "Final project presentation & viva voce"
+      ]
+    },
+    {
+      "id": "odd-attendance-t3",
+      "title": "Attendance Review before T3 Exam",
+      "category": "academic",
+      "dateDisplay": "25 Nov 2026",
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-25",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Final attendance review for semester examination (36 teaching days)"
+      ]
+    },
+    {
+      "id": "odd-classes-over",
+      "title": "Classes Over & Marks Display",
+      "category": "academic",
+      "dateDisplay": "01 Dec 2026",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "responsibility": "Dean (A) / Faculty",
+      "details": [
+        "Classes over with effect from 01 Dec 2026",
+        "Students feedback collection deadline",
+        "Display of TA marks individually to students",
+        "End-semester lab viva/test results uploaded"
+      ]
+    },
+    {
+      "id": "odd-t3-exam",
+      "title": "T3 Examination (End-Semester Exam)",
+      "category": "exam",
+      "dateDisplay": "02 – 15 Dec 2026",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-15",
+      "responsibility": "COE / Faculty",
+      "details": [
+        "End-Semester Examinations: 02 – 15 Dec 2026",
+        "End-semester PhD seminars: 15 – 21 Dec 2026",
+        "Showing evaluated answer sheets: latest by 19 Dec 2026",
+        "Results uploading on system: latest by 21 Dec 2026"
+      ]
+    },
+    {
+      "id": "odd-results",
+      "title": "Semester Result Declaration",
+      "category": "exam",
+      "dateDisplay": "22 – 24 Dec 2026",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-24",
+      "responsibility": "Dean (A) / Registrar",
+      "details": [
+        "Department Board of Examiners Meeting: 22 Dec 2026 (FN)",
+        "Meeting of University Result Committee: 22 Dec 2026 (AN)",
+        "Freezing grades / submission to Registrar: 23 Dec 2026",
+        "Declaration of results by Registrar: 24 Dec 2026"
+      ]
+    }
+  ],
+  "evenSemester": [
+    {
+      "id": "even-reg",
+      "title": "Online Registration (All Batches)",
+      "category": "academic",
+      "dateDisplay": "06 & 07 Jan 2027",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-07",
+      "responsibility": "Registrar",
+      "details": [
+        "Registration for Even Semester 2027 (Online mode for all batches)",
+        "Late fee @ Rs. 500/- up to 14 Jan 2027",
+        "Late fee @ Rs. 1000/- between 15 Jan & 21 Jan 2027",
+        "Deactivation of un-registered students: 22 Jan 2027"
+      ]
+    },
+    {
+      "id": "even-class-start",
+      "title": "Commencement of Classes",
+      "category": "academic",
+      "dateDisplay": "07 Jan 2027",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Commencement of classes for all years (including 1st year)",
+        "Course add/drop deadline: upto 14 Jan 2027"
+      ]
+    },
+    {
+      "id": "even-attendance-t1",
+      "title": "Attendance Review before T1 Exam",
+      "category": "academic",
+      "dateDisplay": "06 Feb 2027",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Attendance evaluation for T1 eligibility (27 teaching days)"
+      ]
+    },
+    {
+      "id": "even-t1-exam",
+      "title": "T1 Examination & Results",
+      "category": "exam",
+      "dateDisplay": "08 – 15 Feb 2027",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-15",
+      "responsibility": "COE / Faculty",
+      "details": [
+        "T1 Examinations: 08 – 15 Feb 2027",
+        "Showing evaluated answer sheets: latest by 01 Mar 2027",
+        "Results uploading on system: latest by 03 Mar 2027"
+      ]
+    },
+    {
+      "id": "even-sports",
+      "title": "Parakram (Sports Meet)",
+      "category": "event",
+      "dateDisplay": "04 – 06 Mar 2027",
+      "startDate": "2027-03-04",
+      "endDate": "2027-03-06",
+      "responsibility": "JYC",
+      "details": [
+        "Even semester university athletic and sports meet"
+      ]
+    },
+    {
+      "id": "even-murious",
+      "title": "Innovate to Excel / Technical Meet",
+      "category": "event",
+      "dateDisplay": "11 – 13 Mar 2027",
+      "startDate": "2027-03-11",
+      "endDate": "2027-03-13",
+      "responsibility": "Asso. Dean Innovation / IIC Chairman",
+      "details": [
+        "Spring innovation events, hackathons, and exhibitions"
+      ]
+    },
+    {
+      "id": "even-attendance-t2",
+      "title": "Attendance Review before T2 Exam",
+      "category": "academic",
+      "dateDisplay": "27 Mar 2027",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Attendance evaluation for T2 eligibility (35 teaching days)"
+      ]
+    },
+    {
+      "id": "even-t2-exam",
+      "title": "T2 Examination & Results",
+      "category": "exam",
+      "dateDisplay": "29 Mar – 07 Apr 2027",
+      "startDate": "2027-03-29",
+      "endDate": "2027-04-07",
+      "responsibility": "COE / Faculty",
+      "details": [
+        "T2 Examinations: 29 Mar – 07 Apr 2027",
+        "Mid-semester lab viva/test results uploaded: by 27 Mar 2027",
+        "Showing evaluated answer sheets: latest by 22 Apr 2027",
+        "Results uploading on system: latest by 24 Apr 2027"
+      ]
+    },
+    {
+      "id": "even-makeup-exam",
+      "title": "Make-up Examination (All Batches)",
+      "category": "exam",
+      "dateDisplay": "26 – 28 Apr 2027",
+      "startDate": "2027-04-26",
+      "endDate": "2027-04-28",
+      "responsibility": "COE",
+      "details": [
+        "Make-up examinations for eligible candidates",
+        "Comprehensive examination for eligible PhD scholars"
+      ]
+    },
+    {
+      "id": "even-le-fiestus",
+      "title": "Le-Fiestus 2027 (Annual Cultural Fest)",
+      "category": "event",
+      "dateDisplay": "30 Apr – 02 May 2027",
+      "startDate": "2027-04-30",
+      "endDate": "2027-05-02",
+      "responsibility": "JYC",
+      "details": [
+        "JUIT flagship annual cultural extravaganza, pro nights & competitions"
+      ]
+    },
+    {
+      "id": "even-project-sub",
+      "title": "Project / Dissertation Submission",
+      "category": "academic",
+      "dateDisplay": "15 May 2027",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "responsibility": "HODs",
+      "details": [
+        "Final project report submission (BTech, MSc, MTech)"
+      ]
+    },
+    {
+      "id": "even-project-viva",
+      "title": "Final Project Viva / Evaluation",
+      "category": "academic",
+      "dateDisplay": "10 – 15 May 2027",
+      "startDate": "2027-05-10",
+      "endDate": "2027-05-15",
+      "responsibility": "HODs",
+      "details": [
+        "Project demonstrations, defense, and external evaluation"
+      ]
+    },
+    {
+      "id": "even-attendance-t3",
+      "title": "Attendance Review before T3 Exam",
+      "category": "academic",
+      "dateDisplay": "15 May 2027",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Final attendance review for semester examination (34 teaching days)"
+      ]
+    },
+    {
+      "id": "even-classes-over",
+      "title": "Classes Over & Marks Display",
+      "category": "academic",
+      "dateDisplay": "18 May 2027",
+      "startDate": "2027-05-18",
+      "endDate": "2027-05-18",
+      "responsibility": "Dean (A) / Faculty",
+      "details": [
+        "Classes over with effect from 18 May 2027",
+        "Student feedback collection deadline: 17 May 2027",
+        "Display of TA marks individually to students: 18 May 2027",
+        "End-semester lab viva/test results uploaded: by 17 May 2027"
+      ]
+    },
+    {
+      "id": "even-t3-exam",
+      "title": "T3 Examination (End-Semester Exam)",
+      "category": "exam",
+      "dateDisplay": "19 – 29 May 2027",
+      "startDate": "2027-05-19",
+      "endDate": "2027-05-29",
+      "responsibility": "COE / Faculty",
+      "details": [
+        "End-Semester Examinations: 19 – 29 May 2027",
+        "End-semester PhD seminars: 31 May – 05 June 2027",
+        "Showing evaluated answer sheets: latest by 03 June 2027",
+        "Results uploading on system: latest by 05 June 2027"
+      ]
+    },
+    {
+      "id": "even-results",
+      "title": "Semester Result Declaration",
+      "category": "exam",
+      "dateDisplay": "05 – 07 Jun 2027",
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-07",
+      "responsibility": "Dean (A) / Registrar",
+      "details": [
+        "Department Board of Examiners Meeting: 05 June 2027 (FN)",
+        "Meeting of University Result Committee: 05 June 2027 (AN)",
+        "Freezing grades / submission to Registrar: 05 June 2027",
+        "Declaration of results by Registrar: 07 June 2027"
+      ]
+    },
+    {
+      "id": "next-session",
+      "title": "Next Academic Session (2027-2028) Registration",
+      "category": "academic",
+      "dateDisplay": "19 Jul 2027 Onwards",
+      "startDate": "2027-07-19",
+      "endDate": "2027-07-19",
+      "responsibility": "Dean (A)",
+      "details": [
+        "Commencement of registration for academic year 2027 – 2028"
+      ]
+    }
+  ],
+  "studentVacations": [
+    {
+      "name": "Diwali Mid-Semester Break",
+      "tag": "Festive Break",
+      "dateDisplay": "02 Nov – 09 Nov 2026",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-09",
+      "durationDays": 8
+    },
+    {
+      "name": "Winter Vacation",
+      "tag": "Semester Break",
+      "dateDisplay": "19 Dec 2026 – 05 Jan 2027",
+      "startDate": "2026-12-19",
+      "endDate": "2027-01-05",
+      "durationDays": 18
+    },
+    {
+      "name": "Holi Mid-Semester Break",
+      "tag": "Festive Break",
+      "dateDisplay": "20 Mar – 25 Mar 2027",
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-25",
+      "durationDays": 6
+    },
+    {
+      "name": "Summer Vacation",
+      "tag": "Annual Break",
+      "dateDisplay": "03 Jun – 18 Jul 2027",
+      "startDate": "2027-06-03",
+      "endDate": "2027-07-18",
+      "durationDays": 46
+    }
+  ],
+  "holidays": {
+    "oddSemester": [
+      {
+        "name": "Independence Day",
+        "date": "15 Aug 2026",
+        "day": "Saturday"
+      },
+      {
+        "name": "Raksha-Bandhan",
+        "date": "28 Aug 2026",
+        "day": "Friday"
+      },
+      {
+        "name": "Janmashtami",
+        "date": "04 Sep 2026",
+        "day": "Friday"
+      },
+      {
+        "name": "Gandhi Jayanti",
+        "date": "02 Oct 2026",
+        "day": "Friday"
+      },
+      {
+        "name": "Dussehra",
+        "date": "20 Oct 2026",
+        "day": "Tuesday"
+      },
+      {
+        "name": "Diwali",
+        "date": "06 – 07 Nov 2026",
+        "day": "Friday & Saturday"
+      },
+      {
+        "name": "Govardhan Puja",
+        "date": "09 Nov 2026",
+        "day": "Monday"
+      },
+      {
+        "name": "Guru Nanak Jayanti",
+        "date": "24 Nov 2026",
+        "day": "Tuesday"
+      },
+      {
+        "name": "Christmas",
+        "date": "25 Dec 2026",
+        "day": "Friday"
+      }
+    ],
+    "evenSemester": [
+      {
+        "name": "HP Statehood Day",
+        "date": "25 Jan 2027",
+        "day": "Monday"
+      },
+      {
+        "name": "Republic Day",
+        "date": "26 Jan 2027",
+        "day": "Tuesday"
+      },
+      {
+        "name": "Mahashivratri",
+        "date": "06 Mar 2027",
+        "day": "Saturday"
+      },
+      {
+        "name": "Id-ul-Fitr *",
+        "date": "09 Mar 2027",
+        "day": "Tuesday"
+      },
+      {
+        "name": "Holi",
+        "date": "22 – 23 Mar 2027",
+        "day": "Monday & Tuesday"
+      },
+      {
+        "name": "Ambedkar Jayanti",
+        "date": "14 Apr 2027",
+        "day": "Wednesday"
+      },
+      {
+        "name": "Himachal Day",
+        "date": "15 Apr 2027",
+        "day": "Thursday"
+      },
+      {
+        "name": "Ram Navami",
+        "date": "16 Apr 2027",
+        "day": "Friday"
+      },
+      {
+        "name": "Mahavir Jayanti",
+        "date": "19 Apr 2027",
+        "day": "Monday"
+      },
+      {
+        "name": "Buddha Purnima",
+        "date": "20 May 2027",
+        "day": "Thursday"
+      }
+    ]
+  },
+  "acceleratedAndSupplementary": {
+    "acceleratedOddSem": {
+      "registration": "27 Jul 2026",
+      "commencement": "28 Jul 2026",
+      "midTermExam": "27 – 29 Aug 2026",
+      "endTermExam": "24 – 26 Sep 2026",
+      "resultDeclaration": "30 Sept 2026"
+    },
+    "supplementaryExam": {
+      "oddSemReg": "29 – 31 Dec 2026",
+      "oddSemExams": "04 – 06 Jan 2027",
+      "oddSemResults": "11 Jan 2027",
+      "evenSemReg": "10 June – 12 Jul 2027",
+      "evenSemExams": "15 – 17 Jul 2027",
+      "evenSemResults": "21 July 2027"
+    },
+    "summerSemester": {
+      "oddReg": "26 Dec 2026",
+      "oddExams": "14 – 16 Jan 2027 (Mid) & 27 – 29 Jan 2027 (End)",
+      "evenReg": "09 June 2027",
+      "evenExams": "30 Jun – 03 Jul 2027 (Mid) & 15 – 17 Jul 2027 (End)"
+    }
+  }
+}
