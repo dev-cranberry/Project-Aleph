@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import BentoGrid from './components/BentoGrid.jsx'
 import AcademicCalendar from './components/AcademicCalendar.jsx'
 import MessSchedule from './components/MessSchedule.jsx'
@@ -155,6 +156,7 @@ export default function App() {
         <p>© 2026 JUIT Student Hub ~ Project Aleph · Built by Dev.B</p>
       </footer>
 
+      <Analytics />
     </div>
   )
 }
