@@ -13,7 +13,8 @@ import {
   GraduationCap,
   AlertCircle,
   Pencil,
-  ArrowRight
+  ArrowRight,
+  Coffee
 } from 'lucide-react'
 import oddSemData from '../timetable/odd_sem.json'
 import evenSemData from '../timetable/even_sem.json'
@@ -114,30 +115,200 @@ const QUICK_SUGGESTION_BATCHES = [
 ]
 
 /**
- * Parses time string like "09:00 AM - 09:55 AM" or "09:00 AM" into minutes from midnight.
+ * Parses time string like "09:00 AM", "09:00 AM - 09:55 AM", or "09:00–10:00" into minutes from midnight.
  */
+function parseTimeMinutes(str) {
+  if (!str) return 9999
+  const clean = str.trim()
+  const match12 = clean.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i)
+  if (match12) {
+    let hours = parseInt(match12[1], 10)
+    const minutes = parseInt(match12[2], 10)
+    const meridian = match12[3].toUpperCase()
+    if (meridian === 'PM' && hours !== 12) hours += 12
+    if (meridian === 'AM' && hours === 12) hours = 0
+    return hours * 60 + minutes
+  }
+  const match24 = clean.match(/(\d{1,2}):(\d{2})/)
+  if (match24) {
+    const hours = parseInt(match24[1], 10)
+    const minutes = parseInt(match24[2], 10)
+    return hours * 60 + minutes
+  }
+  return 9999
+}
+
 function getTimeSlotMinutes(timeStr) {
   if (!timeStr) return 9999
-  const m = timeStr.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i)
-  if (!m) return 9999
-  let hours = parseInt(m[1], 10)
-  const minutes = parseInt(m[2], 10)
-  const meridian = m[3].toUpperCase()
-  if (meridian === 'PM' && hours !== 12) hours += 12
-  if (meridian === 'AM' && hours === 12) hours = 0
-  return hours * 60 + minutes
+  const parts = timeStr.split(/[-–—]/)
+  return parseTimeMinutes(parts[0])
+}
+
+function getTimeSlotEndMinutes(timeStr) {
+  if (!timeStr) return 9999
+  const parts = timeStr.split(/[-–—]/)
+  if (parts.length > 1) {
+    return parseTimeMinutes(parts[parts.length - 1])
+  }
+  return parseTimeMinutes(timeStr) + 55
 }
 
 /**
- * Parses ending minutes from "09:00 AM - 09:55 AM".
+ * Checks if two timetable period times are consecutive.
+ * Matches if the end time of timeA exactly matches start time of timeB (0-min gap),
+ * or standard JUIT 55-minute period transition (5-min gap ending at :55 and starting at :00).
  */
-function getTimeSlotEndMinutes(timeStr) {
-  if (!timeStr) return 9999
-  const parts = timeStr.split('-')
-  if (parts.length > 1) {
-    return getTimeSlotMinutes(parts[1].trim())
+function areConsecutivePeriods(timeA, timeB) {
+  if (!timeA || !timeB) return false
+  const endA = getTimeSlotEndMinutes(timeA)
+  const startB = getTimeSlotMinutes(timeB)
+  if (endA === 9999 || startB === 9999) return false
+  const gap = startB - endA
+  return gap === 0 || (gap === 5 && endA % 60 === 55 && startB % 60 === 0)
+}
+
+/**
+ * Merges two consecutive time strings into one continuous block:
+ * e.g. "09:00 AM - 09:55 AM" + "10:00 AM - 10:55 AM" -> "09:00 AM - 10:55 AM"
+ */
+function mergeTimeStrings(timeA, timeB) {
+  const startA = timeA.split(/[-–—]/)[0].trim()
+  const partsB = timeB.split(/[-–—]/)
+  const endB = (partsB[partsB.length - 1] || timeB).trim()
+  return `${startA} - ${endB}`
+}
+
+/**
+ * Formats minutes from midnight into 12-hour time string "11:00 AM"
+ */
+function formatMinutesTo12Hour(minutes) {
+  let h = Math.floor(minutes / 60) % 24
+  const m = minutes % 60
+  const meridian = h >= 12 ? 'PM' : 'AM'
+  let displayH = h % 12
+  if (displayH === 0) displayH = 12
+  const strH = String(displayH).padStart(2, '0')
+  const strM = String(m).padStart(2, '0')
+  return `${strH}:${strM} ${meridian}`
+}
+
+/**
+ * Computes break details between two class time slots if a gap exists.
+ * Returns null if slots directly follow each other (0-gap or standard 5-minute transition).
+ */
+function getBreakBetween(prevTimeStr, nextTimeStr) {
+  if (!prevTimeStr || !nextTimeStr) return null
+  const endA = getTimeSlotEndMinutes(prevTimeStr)
+  const startB = getTimeSlotMinutes(nextTimeStr)
+  if (endA === 9999 || startB === 9999) return null
+
+  // If startB <= endA, no break (overlapping or contiguous)
+  if (startB <= endA) return null
+
+  const rawGap = startB - endA
+  // If rawGap is standard 5-minute transition between periods (:55 to :00), no break
+  if (rawGap === 5 && endA % 60 === 55 && startB % 60 === 0) {
+    return null
   }
-  return getTimeSlotMinutes(timeStr) + 55
+  if (rawGap <= 0) return null
+
+  // Determine normalized start of break: if previous class ended at :55, the gap slot begins at :00
+  const breakStartMin = endA % 60 === 55 ? endA + 5 : endA
+  const breakEndMin = startB
+
+  if (breakEndMin <= breakStartMin) return null
+
+  const durationMin = breakEndMin - breakStartMin
+  const timeRange = `${formatMinutesTo12Hour(breakStartMin)} - ${formatMinutesTo12Hour(breakEndMin)}`
+
+  let durationText = ''
+  if (durationMin >= 60) {
+    const hrs = Math.floor(durationMin / 60)
+    const mins = durationMin % 60
+    if (mins === 0) {
+      durationText = `${hrs} hr${hrs === 1 ? '' : 's'}`
+    } else {
+      durationText = `${hrs}h ${mins}m`
+    }
+  } else {
+    durationText = `${durationMin} min`
+  }
+
+  return {
+    timeRange,
+    durationText,
+    durationMin,
+  }
+}
+
+/**
+ * Merges consecutive periods in a schedule when:
+ * - same day
+ * - same batch (already filtered)
+ * - same courseCode
+ * - same type (L/T/P)
+ * - same faculty
+ * - same room
+ * - consecutive time slots
+ */
+function mergeConsecutiveSchedule(schedule) {
+  if (!schedule || schedule.length === 0) return []
+
+  const byDay = {}
+  for (const item of schedule) {
+    if (!byDay[item.day]) byDay[item.day] = []
+    byDay[item.day].push(item)
+  }
+
+  const result = []
+
+  for (const dayItems of Object.values(byDay)) {
+    const byKey = {}
+    for (const item of dayItems) {
+      const k = [
+        (item.courseCode || '').trim().toUpperCase(),
+        (item.type || '').trim().toUpperCase(),
+        (item.faculty || '').trim().toUpperCase(),
+        (item.room || '').trim().toUpperCase(),
+      ].join('___')
+
+      if (!byKey[k]) byKey[k] = []
+      byKey[k].push(item)
+    }
+
+    const dayMerged = []
+
+    for (const group of Object.values(byKey)) {
+      group.sort((a, b) => getTimeSlotMinutes(a.time) - getTimeSlotMinutes(b.time))
+
+      let current = null
+      for (const item of group) {
+        if (!current) {
+          current = { ...item }
+          continue
+        }
+
+        if (areConsecutivePeriods(current.time, item.time)) {
+          current.time = mergeTimeStrings(current.time, item.time)
+          if (item.batches && current.batches) {
+            current.batches = Array.from(new Set([...current.batches, ...item.batches]))
+          }
+        } else {
+          dayMerged.push(current)
+          current = { ...item }
+        }
+      }
+
+      if (current) {
+        dayMerged.push(current)
+      }
+    }
+
+    dayMerged.sort((a, b) => getTimeSlotMinutes(a.time) - getTimeSlotMinutes(b.time))
+    result.push(...dayMerged)
+  }
+
+  return result
 }
 
 const ORDERED_WEEKDAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT']
@@ -212,13 +383,14 @@ export default function Timetable({ onBack }) {
     return oddSemData
   }, [activeSemester])
 
-  // Filter dataset to ONLY include records containing the selected batch
+  // Filter dataset to ONLY include records containing the selected batch, and merge consecutive periods
   const batchSchedule = useMemo(() => {
     if (!selectedBatch) return []
     const q = selectedBatch.trim().toUpperCase()
-    return semesterData.filter(
+    const filtered = semesterData.filter(
       (r) => r.batches && r.batches.some((b) => b.toUpperCase() === q)
     )
+    return mergeConsecutiveSchedule(filtered)
   }, [semesterData, selectedBatch])
 
   // Classes for the active day, sorted chronologically
@@ -665,6 +837,8 @@ export default function Timetable({ onBack }) {
               const cfg = TYPE_CONFIG[item.type] || TYPE_CONFIG.L
               const Icon = cfg.icon
 
+              const breakInfo = idx > 0 ? getBreakBetween(dayClasses[idx - 1].time, item.time) : null
+
               // Identify if this period is active right now
               const isOngoing =
                 Boolean(ongoingClass) &&
@@ -695,11 +869,30 @@ export default function Timetable({ onBack }) {
               }
 
               return (
-                <div
-                  key={idx}
-                  className={`group relative overflow-hidden rounded-2xl p-4 sm:p-5 transition-all duration-150 ${cardHighlightClass}`}
-                  style={{ background: cardBg }}
-                >
+                <div key={idx} className="space-y-2.5">
+                  {breakInfo && (
+                    <div className="relative flex items-center justify-center py-1">
+                      <div className="absolute inset-0 flex items-center" aria-hidden="true">
+                        <div className="w-full border-t border-[#40ff4d]/15" />
+                      </div>
+                      <div className="relative inline-flex items-center gap-2 rounded-full border border-[#40ff4d]/30 bg-[#07170a] px-3.5 py-1 text-xs font-semibold text-[#40ff4d] shadow-sm backdrop-blur-sm">
+                        <Coffee size={13} className="text-[#40ff4d] shrink-0" />
+                        <span className="tracking-wide uppercase font-bold text-[11px]">BREAK</span>
+                        <span className="text-[#40ff4d]/40">·</span>
+                        <span className="font-medium text-[#e4fbe6]">{breakInfo.timeRange}</span>
+                        {breakInfo.durationText && (
+                          <span className="text-[#40ff4d]/70 text-[11px] font-normal">
+                            ({breakInfo.durationText})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  )}
+
+                  <div
+                    className={`group relative overflow-hidden rounded-2xl p-4 sm:p-5 transition-all duration-150 ${cardHighlightClass}`}
+                    style={{ background: cardBg }}
+                  >
                   {/* Accent stripe on the right */}
                   <div
                     className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 h-8 w-1.5 rounded-full"
@@ -806,8 +999,9 @@ export default function Timetable({ onBack }) {
                     </div>
                   )}
                 </div>
-              )
-            })}
+              </div>
+            )
+          })}
           </div>
         ) : batchSchedule.length === 0 ? (
           /* Entire batch has 0 classes in this semester */
@@ -854,27 +1048,5 @@ export default function Timetable({ onBack }) {
         )}
       </div>
     </div>
-  )
-}
-
-function Coffee(props) {
-  return (
-    <svg
-      {...props}
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="M10 2v2" />
-      <path d="M14 2v2" />
-      <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h12Z" />
-      <path d="M6 2v2" />
-    </svg>
   )
 }
