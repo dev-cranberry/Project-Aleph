@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect } from 'react'
+import { useState, useMemo, useEffect, useRef } from 'react'
 import {
   ArrowLeft,
   Clock,
@@ -14,13 +14,39 @@ import {
   AlertCircle,
   Pencil,
   ArrowRight,
-  Coffee
+  Coffee,
+  X
 } from 'lucide-react'
 import oddSemData from '../timetable/odd_sem.json'
 import evenSemData from '../timetable/even_sem.json'
 import summerSemData from '../timetable/summer_sem.json'
 import courseMappings from '../timetable/course_mappings.json'
 import { getRoomFloor } from '../timetable/roomFloorMap'
+
+const batchCollator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' })
+
+/**
+ * Highlights the matching portion of a batch code matching the search query.
+ */
+function highlightMatch(text, query) {
+  if (!query) return text
+  const cleanQ = query.trim()
+  if (!cleanQ) return text
+  const idx = text.toUpperCase().indexOf(cleanQ.toUpperCase())
+  if (idx === -1) return text
+  const before = text.slice(0, idx)
+  const match = text.slice(idx, idx + cleanQ.length)
+  const after = text.slice(idx + cleanQ.length)
+  return (
+    <span>
+      {before}
+      <span className="text-[#3e83fa] font-bold underline decoration-[#3e83fa]/50 underline-offset-2">
+        {match}
+      </span>
+      {after}
+    </span>
+  )
+}
 
 /**
  * Resolves human-readable subject name from course code using the official JUIT mapping.
@@ -358,6 +384,86 @@ export default function Timetable({ onBack }) {
   const [inputError, setInputError] = useState('')
   const [isChangingBatch, setIsChangingBatch] = useState(false)
 
+  // Intelligent Autocomplete / Live Search state
+  const [showSuggestions, setShowSuggestions] = useState(false)
+  const [highlightedIndex, setHighlightedIndex] = useState(-1)
+  const inputContainerRef = useRef(null)
+  const suggestionItemRefs = useRef([])
+
+  // Close suggestions when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (inputContainerRef.current && !inputContainerRef.current.contains(e.target)) {
+        setShowSuggestions(false)
+      }
+    }
+    document.addEventListener('mousedown', handleClickOutside)
+    return () => document.removeEventListener('mousedown', handleClickOutside)
+  }, [])
+
+  // Auto-scroll highlighted suggestion into view
+  useEffect(() => {
+    if (highlightedIndex >= 0 && suggestionItemRefs.current[highlightedIndex]) {
+      suggestionItemRefs.current[highlightedIndex].scrollIntoView({
+        block: 'nearest',
+      })
+    }
+  }, [highlightedIndex])
+
+  // Reset highlighted index on input change
+  useEffect(() => {
+    setHighlightedIndex(-1)
+  }, [inputBatch])
+
+  // Extract unique batch codes across all timetable datasets (odd, even, summer) dynamically
+  const allAvailableBatches = useMemo(() => {
+    const set = new Set()
+    const extract = (data) => {
+      if (!Array.isArray(data)) return
+      for (let i = 0; i < data.length; i++) {
+        const bList = data[i]?.batches
+        if (Array.isArray(bList)) {
+          for (let j = 0; j < bList.length; j++) {
+            const b = bList[j]
+            if (typeof b === 'string' && b.trim()) {
+              set.add(b.trim().toUpperCase())
+            }
+          }
+        }
+      }
+    }
+    extract(oddSemData)
+    extract(evenSemData)
+    extract(summerSemData)
+    return Array.from(set).sort(batchCollator.compare)
+  }, [])
+
+  // Intelligent live matching: Exact match -> Prefix matches -> Substring/partial matches
+  const batchSuggestions = useMemo(() => {
+    const q = inputBatch.trim().toUpperCase()
+    if (!q) return []
+
+    const exact = []
+    const prefix = []
+    const partial = []
+
+    for (const b of allAvailableBatches) {
+      if (b === q) {
+        exact.push(b)
+      } else if (b.startsWith(q)) {
+        prefix.push(b)
+      } else if (b.includes(q)) {
+        partial.push(b)
+      }
+    }
+
+    exact.sort(batchCollator.compare)
+    prefix.sort(batchCollator.compare)
+    partial.sort(batchCollator.compare)
+
+    return [...exact, ...prefix, ...partial]
+  }, [inputBatch, allAvailableBatches])
+
   // Semester switcher: 'odd' | 'even' | 'summer'
   const [activeSemester, setActiveSemester] = useState('odd')
 
@@ -485,6 +591,10 @@ export default function Timetable({ onBack }) {
   // Handler for batch submission
   const handleBatchSubmit = (e) => {
     if (e) e.preventDefault()
+    if (showSuggestions && highlightedIndex >= 0 && highlightedIndex < batchSuggestions.length) {
+      handleQuickSelect(batchSuggestions[highlightedIndex])
+      return
+    }
     const trimmed = inputBatch.trim().toUpperCase()
     if (!trimmed) {
       setInputError('Please enter your batch number (e.g. 26BT16).')
@@ -494,6 +604,7 @@ export default function Timetable({ onBack }) {
     setSelectedBatch(trimmed)
     setIsChangingBatch(false)
     setInputError('')
+    setShowSuggestions(false)
   }
 
   const handleQuickSelect = (batchCode) => {
@@ -503,6 +614,7 @@ export default function Timetable({ onBack }) {
     setInputBatch(trimmed)
     setIsChangingBatch(false)
     setInputError('')
+    setShowSuggestions(false)
   }
 
   // ── FIRST VISIT / BATCH INPUT SCREEN ─────────────────────────────────────
@@ -530,7 +642,7 @@ export default function Timetable({ onBack }) {
 
         {/* Batch Input Card */}
         <div
-          className="relative overflow-hidden rounded-3xl p-7 sm:p-9 shadow-xl"
+          className="relative overflow-visible rounded-3xl p-7 sm:p-9 shadow-xl"
           style={{
             background: `linear-gradient(to right, ${hexToRgba('#3e83fa', 0.18)} 0%, rgba(255, 255, 255, 0.05) 40%, rgba(0, 0, 0, 0) 100%), #000000`,
           }}
@@ -555,7 +667,7 @@ export default function Timetable({ onBack }) {
             </div>
 
             <form onSubmit={handleBatchSubmit} className="space-y-4 pt-2">
-              <div className="space-y-1.5">
+              <div className="space-y-1.5" ref={inputContainerRef}>
                 <label htmlFor="batch-input" className="block text-xs font-semibold uppercase tracking-wider text-white/60">
                   Enter your batch number
                 </label>
@@ -566,12 +678,63 @@ export default function Timetable({ onBack }) {
                     value={inputBatch}
                     onChange={(e) => {
                       setInputBatch(e.target.value)
+                      setShowSuggestions(true)
                       if (inputError) setInputError('')
+                    }}
+                    onFocus={() => {
+                      if (inputBatch.trim()) setShowSuggestions(true)
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'ArrowDown') {
+                        e.preventDefault()
+                        if (!showSuggestions) {
+                          setShowSuggestions(true)
+                        } else if (batchSuggestions.length > 0) {
+                          setHighlightedIndex((prev) => (prev < batchSuggestions.length - 1 ? prev + 1 : 0))
+                        }
+                      } else if (e.key === 'ArrowUp') {
+                        e.preventDefault()
+                        if (!showSuggestions) {
+                          setShowSuggestions(true)
+                        } else if (batchSuggestions.length > 0) {
+                          setHighlightedIndex((prev) => (prev > 0 ? prev - 1 : batchSuggestions.length - 1))
+                        }
+                      } else if (e.key === 'Escape') {
+                        setShowSuggestions(false)
+                        setHighlightedIndex(-1)
+                      } else if (e.key === 'Enter') {
+                        if (showSuggestions && highlightedIndex >= 0 && highlightedIndex < batchSuggestions.length) {
+                          e.preventDefault()
+                          handleQuickSelect(batchSuggestions[highlightedIndex])
+                        }
+                      }
                     }}
                     placeholder="e.g. 26BT16"
                     autoFocus
-                    className="w-full rounded-full border border-white/[0.15] bg-black/60 pl-5 pr-14 py-3.5 text-base font-semibold tracking-wider text-white placeholder-white/25 shadow-inner transition-all focus:border-[#3e83fa] focus:outline-none focus:ring-1 focus:ring-[#3e83fa]"
+                    autoComplete="off"
+                    role="combobox"
+                    aria-expanded={showSuggestions && batchSuggestions.length > 0}
+                    aria-autocomplete="list"
+                    aria-controls="batch-suggestions-list"
+                    className={`w-full rounded-full border border-white/[0.15] bg-black/60 pl-5 ${inputBatch ? 'pr-20' : 'pr-14'} py-3.5 text-base font-semibold tracking-wider text-white placeholder-white/25 shadow-inner transition-all focus:border-[#3e83fa] focus:outline-none focus:ring-1 focus:ring-[#3e83fa]`}
                   />
+
+                  {/* Clear button if input has text */}
+                  {inputBatch && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setInputBatch('')
+                        setHighlightedIndex(-1)
+                        setShowSuggestions(false)
+                      }}
+                      aria-label="Clear batch input"
+                      className="absolute right-12 top-1/2 -translate-y-1/2 flex h-7 w-7 items-center justify-center rounded-full text-white/40 hover:text-white hover:bg-white/10 transition-colors"
+                    >
+                      <X size={15} />
+                    </button>
+                  )}
+
                   <button
                     type="submit"
                     aria-label="Continue"
@@ -579,6 +742,89 @@ export default function Timetable({ onBack }) {
                   >
                     <ArrowRight size={18} strokeWidth={2.5} className="text-black transition-transform duration-150 group-hover:translate-x-0.5" />
                   </button>
+
+                  {/* Autocomplete Suggestions Floating Dropdown */}
+                  {showSuggestions && inputBatch.trim() && (
+                    <div
+                      id="batch-suggestions-list"
+                      role="listbox"
+                      className="absolute left-0 right-0 top-full mt-2 z-50 overflow-hidden rounded-2xl border border-white/15 bg-[#0a0a0f]/95 shadow-2xl backdrop-blur-xl"
+                    >
+                      <div className="flex items-center justify-between border-b border-white/[0.08] px-4 py-2 text-[11px] font-medium text-white/50 bg-white/[0.02]">
+                        <span>
+                          {batchSuggestions.length > 0
+                            ? `Found ${batchSuggestions.length} matching batch${batchSuggestions.length === 1 ? '' : 'es'}`
+                            : 'No matching batches'}
+                        </span>
+                        {batchSuggestions.length > 0 && (
+                          <span className="text-[10px] text-white/35 hidden sm:inline">Use ↑↓ keys & Enter</span>
+                        )}
+                      </div>
+
+                      {batchSuggestions.length > 0 ? (
+                        <div className="max-h-60 overflow-y-auto divide-y divide-white/[0.04]">
+                          {batchSuggestions.map((batchCode, idx) => {
+                            const q = inputBatch.trim().toUpperCase()
+                            const isExact = batchCode === q
+                            const isPrefix = !isExact && batchCode.startsWith(q)
+                            const isHighlighted = highlightedIndex === idx
+
+                            return (
+                              <div
+                                key={batchCode}
+                                id={`batch-opt-${idx}`}
+                                role="option"
+                                aria-selected={isHighlighted}
+                                ref={(el) => {
+                                  suggestionItemRefs.current[idx] = el
+                                }}
+                                onMouseDown={(e) => {
+                                  e.preventDefault()
+                                  handleQuickSelect(batchCode)
+                                }}
+                                onMouseEnter={() => setHighlightedIndex(idx)}
+                                className={`group flex items-center justify-between px-4 py-2.5 text-sm transition-colors cursor-pointer ${
+                                  isHighlighted ? 'bg-[#3e83fa]/25 text-white' : 'text-white/80 hover:bg-white/[0.06] hover:text-white'
+                                }`}
+                              >
+                                <div className="flex items-center gap-2.5">
+                                  <span className="font-semibold tracking-wider font-mono text-[13px] sm:text-sm">
+                                    {highlightMatch(batchCode, inputBatch)}
+                                  </span>
+                                  {isExact && (
+                                    <span className="rounded bg-emerald-500/20 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-400 border border-emerald-500/30">
+                                      Exact
+                                    </span>
+                                  )}
+                                  {isPrefix && (
+                                    <span className="rounded bg-[#3e83fa]/20 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#3e83fa] border border-[#3e83fa]/30">
+                                      Prefix
+                                    </span>
+                                  )}
+                                  {!isExact && !isPrefix && (
+                                    <span className="rounded bg-white/10 px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wider text-white/50 border border-white/10">
+                                      Contains
+                                    </span>
+                                  )}
+                                </div>
+                                <div className="flex items-center gap-1 text-xs text-white/40 group-hover:text-white transition-colors">
+                                  <span className="hidden sm:inline text-[11px]">Select</span>
+                                  <ChevronRight size={13} className="transition-transform group-hover:translate-x-0.5" />
+                                </div>
+                              </div>
+                            )
+                          })}
+                        </div>
+                      ) : (
+                        <div className="px-4 py-3 text-xs text-white/50">
+                          No batches found starting with or containing <span className="font-semibold text-white">"{inputBatch.trim()}"</span>.
+                          <p className="mt-1 text-[11px] text-white/35">
+                            You can still press Enter or click the arrow button to search anyway.
+                          </p>
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </div>
                 {inputError && (
                   <p className="flex items-center gap-1 text-xs text-rose-400 pt-1">
@@ -589,20 +835,30 @@ export default function Timetable({ onBack }) {
               </div>
             </form>
 
-            {/* Quick Suggestion Pills */}
+            {/* Quick Suggestion / Matching Pills */}
             <div className="space-y-2 pt-3 border-t border-white/[0.08]">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-white/40">
-                Quick Select Samples:
-              </p>
+              <div className="flex items-center justify-between">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-white/40">
+                  {inputBatch.trim() && batchSuggestions.length > 0
+                    ? `Matching Batches (${batchSuggestions.length}):`
+                    : 'Quick Select Samples:'}
+                </p>
+                {inputBatch.trim() && batchSuggestions.length > 12 && (
+                  <span className="text-[10px] text-white/30">Showing top 12</span>
+                )}
+              </div>
               <div className="flex flex-wrap gap-2">
-                {QUICK_SUGGESTION_BATCHES.map((batchCode) => (
+                {(inputBatch.trim() && batchSuggestions.length > 0
+                  ? batchSuggestions.slice(0, 12)
+                  : QUICK_SUGGESTION_BATCHES
+                ).map((batchCode) => (
                   <button
                     key={batchCode}
                     type="button"
                     onClick={() => handleQuickSelect(batchCode)}
-                    className="group inline-flex items-center gap-1 rounded-full border border-white/[0.12] bg-[#000000] px-3 py-1 text-xs font-semibold text-white/70 transition-all hover:-translate-y-px hover:border-[#3e83fa]/50 hover:text-white hover:bg-[#3e83fa]/10"
+                    className="group inline-flex items-center gap-1 rounded-full border border-white/[0.12] bg-[#000000] px-3 py-1 text-xs font-semibold text-white/70 transition-all hover:-translate-y-px hover:border-[#3e83fa]/50 hover:text-white hover:bg-[#3e83fa]/10 active:scale-95"
                   >
-                    <span>{batchCode}</span>
+                    <span>{highlightMatch(batchCode, inputBatch)}</span>
                     <ChevronRight size={11} className="opacity-40 transition-transform group-hover:translate-x-0.5" />
                   </button>
                 ))}
