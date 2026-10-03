@@ -19,6 +19,7 @@ import oddSemData from '../timetable/odd_sem.json'
 import evenSemData from '../timetable/even_sem.json'
 import summerSemData from '../timetable/summer_sem.json'
 import courseMappings from '../timetable/course_mappings.json'
+import { getRoomFloor } from '../timetable/roomFloorMap'
 
 /**
  * Resolves human-readable subject name from course code using the official JUIT mapping.
@@ -571,6 +572,12 @@ export default function Timetable({ onBack }) {
                     <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.12] bg-black/60 px-3.5 py-1 text-xs font-semibold text-white shadow-sm">
                       <MapPin size={13} style={{ color: heroStatus.cfg.color }} />
                       <span>Venue: {heroStatus.classData.room || 'TBA'}</span>
+                      {heroStatus.classData.room && getRoomFloor(heroStatus.classData.room) && (
+                        <>
+                          <span className="text-white/30">•</span>
+                          <span className="text-white/80 font-medium">{getRoomFloor(heroStatus.classData.room)}</span>
+                        </>
+                      )}
                     </span>
                     {heroStatus.classData.faculty && (
                       <span className="flex items-center gap-1.5 text-white/60">
@@ -778,6 +785,12 @@ export default function Timetable({ onBack }) {
                       <div className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.12] bg-black/60 px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm">
                         <MapPin size={13} style={{ color: cfg.color }} />
                         <span>Venue: {item.room || 'TBA'}</span>
+                        {item.room && getRoomFloor(item.room) && (
+                          <>
+                            <span className="text-white/30">•</span>
+                            <span className="text-white/80 font-medium">{getRoomFloor(item.room)}</span>
+                          </>
+                        )}
                       </div>
                     </div>
                   </div>
