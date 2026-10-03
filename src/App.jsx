@@ -1,9 +1,12 @@
 import { useState, useEffect } from 'react'
 import { Analytics } from '@vercel/analytics/react'
+import { Star } from 'lucide-react'
 import BentoGrid from './components/BentoGrid.jsx'
 import AcademicCalendar from './components/AcademicCalendar.jsx'
 import MessSchedule from './components/MessSchedule.jsx'
 import Timetable from './components/Timetable.jsx'
+import DeveloperNotesModal from './components/DeveloperNotesModal.jsx'
+import devNotesData from './dev_notes/developer_notes.json'
 
 // ── Helpers ────────────────────────────────────────────────────────────────
 
@@ -39,6 +42,7 @@ function formatDate(date) {
 export default function App() {
   const [now, setNow] = useState(new Date())
   const [currentView, setCurrentView] = useState('hub') // 'hub' | 'academic-calendar' | 'mess-schedule' | 'timetable'
+  const [showDevNotes, setShowDevNotes] = useState(false)
 
   // Update clock every second
   useEffect(() => {
@@ -131,7 +135,18 @@ export default function App() {
         {currentView === 'hub' ? (
           <>
             <section className="welcome-section">
-              <p className="welcome-text font-bold">Welcome</p>
+              <div className="flex flex-wrap items-center gap-3 sm:gap-3.5">
+                <p className="welcome-text font-bold">Welcome</p>
+                <button
+                  type="button"
+                  onClick={() => setShowDevNotes(true)}
+                  className="dev-notes-pill inline-flex items-center gap-1.5 px-3 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#242427] hover:bg-[#323238] active:scale-95 text-zinc-300 border border-zinc-700/80 transition-all cursor-pointer shadow-sm focus:outline-none focus:ring-2 focus:ring-zinc-500/50"
+                  aria-label="View Developer's Notes"
+                >
+                  <Star size={14} className="text-yellow-400 fill-yellow-400 shrink-0" />
+                  <span>Developer's Notes</span>
+                </button>
+              </div>
             </section>
 
             <section aria-label="University platforms">
@@ -155,6 +170,12 @@ export default function App() {
       <footer className="hub-footer">
         <p>© 2026 JUIT Student Hub ~ Project Aleph · Built by Dev.B</p>
       </footer>
+
+      <DeveloperNotesModal
+        isOpen={showDevNotes}
+        onClose={() => setShowDevNotes(false)}
+        data={devNotesData}
+      />
 
       <Analytics />
     </div>

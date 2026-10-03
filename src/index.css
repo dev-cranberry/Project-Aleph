@@ -153,10 +153,11 @@
 
   .welcome-text {
     font-size: 2.625rem;
-    line-height: 1.2;
+    line-height: 1;
     letter-spacing: -0.02em;
     color: var(--color-text-secondary);
     font-weight: 700;
+    margin: 0;
   }
 
   /* Footer */
@@ -185,6 +186,7 @@
 
   .welcome-text {
     font-size: 2rem;
+    line-height: 1;
   }
 
   .hub-main {

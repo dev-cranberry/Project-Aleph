@@ -1,0 +1,34 @@
+{
+  "title": "Developer's Notes",
+  "lastUpdated": "October 2026",
+  "notes": [
+    {
+      "id": "developer-notes",
+      "date": "October 2026",
+      "tag": "New Feature",
+      "title": "Added Developer's Notes!",
+      "content": "You can now view the Developer's Notes by clicking on the star icon in the header!"
+    },
+    {
+      "id": "floor-plan-integration",
+      "date": "October 2026",
+      "tag": "New Feature",
+      "title": "Floor Plans & Room Venues Integrated",
+      "content": "Classes in the timetable now automatically display their floor location (Ground Floor, 1st Floor, 2nd Floor, 3rd Floor, etc.) mapped directly from the official Academic Block layout."
+    },
+    {
+      "id": "mess-oct-update",
+      "date": "October 2026",
+      "tag": "Update",
+      "title": "October Mess Schedule Active",
+      "content": "The dining hall menu is updated with the official October meal rotation across all weekdays and weekends."
+    },
+    {
+      "id": "timetable-streamlined",
+      "date": "September 2026",
+      "tag": "Improvements",
+      "title": "Streamlined Timetable & Fast Batch Switching",
+      "content": "Clean single-line schedule headings, quick batch switching, live period countdowns, and offline caching."
+    }
+  ]
+}
