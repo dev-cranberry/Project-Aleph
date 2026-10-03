@@ -1026,7 +1026,7 @@ export default function Timetable({ onBack }) {
                 key={day.id}
                 type="button"
                 onClick={() => setActiveDay(day.id)}
-                className={`group relative flex flex-col items-center justify-center rounded-full border py-2.5 px-2 sm:px-3 text-center transition-all ${
+                className={`group relative flex flex-col items-center justify-center rounded-full border py-2.5 px-2 sm:px-3 text-center transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
                   day.id === 'SUN' ? 'col-span-3 sm:col-span-1' : ''
                 } ${pillClass}`}
               >
@@ -1044,7 +1044,7 @@ export default function Timetable({ onBack }) {
       </div>
 
       {/* ── Day's Class Schedule List ──────────────────────────── */}
-      <div className="space-y-3 pt-1">
+      <div key={activeDay} className="animate-tab-pane space-y-3 pt-1">
         <div>
           <h2 className="text-lg font-bold text-white">
             {WEEKDAYS.find((d) => d.id === activeDay)?.label || activeDay} Schedule

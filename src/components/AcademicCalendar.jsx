@@ -247,7 +247,7 @@ export default function AcademicCalendar({ onBack }) {
             setActiveCategory('all')
           }}
           type="button"
-          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all ${
+          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
             activeSemester === 'odd'
               ? 'border-white/35 bg-[#000000] text-white shadow-md'
               : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
@@ -262,7 +262,7 @@ export default function AcademicCalendar({ onBack }) {
             setActiveCategory('all')
           }}
           type="button"
-          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all ${
+          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
             activeSemester === 'even'
               ? 'border-white/35 bg-[#000000] text-white shadow-md'
               : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
@@ -274,7 +274,7 @@ export default function AcademicCalendar({ onBack }) {
         <button
           onClick={() => setActiveSemester('vacations')}
           type="button"
-          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all ${
+          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
             activeSemester === 'vacations'
               ? 'border-white/35 bg-[#000000] text-white shadow-md'
               : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
@@ -286,7 +286,7 @@ export default function AcademicCalendar({ onBack }) {
         <button
           onClick={() => setActiveSemester('supplementary')}
           type="button"
-          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all ${
+          className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
             activeSemester === 'supplementary'
               ? 'border-white/35 bg-[#000000] text-white shadow-md'
               : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
@@ -297,65 +297,66 @@ export default function AcademicCalendar({ onBack }) {
       </div>
 
       {/* ── Semester / Event View ───────────────────────────────── */}
-      {(activeSemester === 'odd' || activeSemester === 'even') && (
-        <div className="space-y-4">
-          {/* Controls: Category Filters */}
-          <div className="flex flex-wrap items-center gap-2.5">
-            <button
-              onClick={() => setActiveCategory('all')}
-              type="button"
-              className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all ${
-                activeCategory === 'all'
-                  ? 'border-white/40 bg-[#000000] text-white shadow-sm'
-                  : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
-              }`}
-            >
-              All Events
-            </button>
-
-            {Object.entries(CATEGORY_CONFIG).map(([key, cfg]) => {
-              if (key === 'vacation') return null
-              const isActive = activeCategory === key
-              return (
-                <button
-                  key={key}
-                  onClick={() => setActiveCategory(key)}
-                  type="button"
-                  className={`inline-flex items-center gap-2 rounded-full border bg-[#000000] px-5 py-2.5 text-sm font-medium transition-all ${
-                    isActive
-                      ? 'text-white shadow-sm'
-                      : 'border-white/[0.08] text-white/50 hover:border-white/[0.2] hover:text-white/80'
-                  }`}
-                  style={
-                    isActive
-                      ? {
-                          borderColor: cfg.borderBadge,
-                          color: cfg.textBadge,
-                        }
-                      : {}
-                  }
-                >
-                  <cfg.icon size={15} />
-                  {cfg.label}
-                </button>
-              )
-            })}
-          </div>
-
-          {/* Clear Search Action if active */}
-          {searchQuery && (
-            <div className="flex items-center justify-end px-1 text-xs">
+      <div key={activeSemester} className="animate-tab-pane">
+        {(activeSemester === 'odd' || activeSemester === 'even') && (
+          <div className="space-y-4">
+            {/* Controls: Category Filters */}
+            <div className="flex flex-wrap items-center gap-2.5">
               <button
-                onClick={() => setSearchQuery('')}
-                className="text-xs text-[#3e83fa] hover:underline"
+                onClick={() => setActiveCategory('all')}
+                type="button"
+                className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
+                  activeCategory === 'all'
+                    ? 'border-white/40 bg-[#000000] text-white shadow-sm'
+                    : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
+                }`}
               >
-                Clear search
+                All Events
               </button>
-            </div>
-          )}
 
-          {/* Event Cards List (Solid Black) */}
-          <div className="space-y-3">
+              {Object.entries(CATEGORY_CONFIG).map(([key, cfg]) => {
+                if (key === 'vacation') return null
+                const isActive = activeCategory === key
+                return (
+                  <button
+                    key={key}
+                    onClick={() => setActiveCategory(key)}
+                    type="button"
+                    className={`inline-flex items-center gap-2 rounded-full border bg-[#000000] px-5 py-2.5 text-sm font-medium transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
+                      isActive
+                        ? 'text-white shadow-sm'
+                        : 'border-white/[0.08] text-white/50 hover:border-white/[0.2] hover:text-white/80'
+                    }`}
+                    style={
+                      isActive
+                        ? {
+                            borderColor: cfg.borderBadge,
+                            color: cfg.textBadge,
+                          }
+                        : {}
+                    }
+                  >
+                    <cfg.icon size={15} />
+                    {cfg.label}
+                  </button>
+                )
+              })}
+            </div>
+
+            {/* Clear Search Action if active */}
+            {searchQuery && (
+              <div className="flex items-center justify-end px-1 text-xs">
+                <button
+                  onClick={() => setSearchQuery('')}
+                  className="text-xs text-[#3e83fa] hover:underline"
+                >
+                  Clear search
+                </button>
+              </div>
+            )}
+
+            {/* Event Cards List (Solid Black) */}
+            <div key={activeCategory} className="animate-tab-pane space-y-3">
             {filteredEvents.map((event) => {
               const cfg = CATEGORY_CONFIG[event.category] || CATEGORY_CONFIG.academic
               const IconComponent = cfg.icon
@@ -699,6 +700,7 @@ export default function AcademicCalendar({ onBack }) {
           </div>
         </div>
       )}
+      </div>
     </div>
   )
 }

@@ -247,7 +247,7 @@ export default function MessSchedule({ onBack }) {
               key={day.id}
               onClick={() => setActiveDay(day.id)}
               type="button"
-              className={`rounded-full border px-5 py-2.5 text-sm font-semibold sm:px-6 sm:py-3.5 sm:text-base transition-all ${pillClass}`}
+              className={`rounded-full border px-5 py-2.5 text-sm font-semibold sm:px-6 sm:py-3.5 sm:text-base transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${pillClass}`}
             >
               <span>{day.day}</span>
             </button>
@@ -257,7 +257,7 @@ export default function MessSchedule({ onBack }) {
         <button
           onClick={() => setActiveDay('all')}
           type="button"
-          className={`rounded-full border px-5 py-2.5 text-sm font-semibold sm:px-6 sm:py-3.5 sm:text-base transition-all ${
+          className={`rounded-full border px-5 py-2.5 text-sm font-semibold sm:px-6 sm:py-3.5 sm:text-base transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
             activeDay === 'all'
               ? 'border-white/35 bg-[#000000] text-white shadow-md'
               : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
@@ -269,7 +269,7 @@ export default function MessSchedule({ onBack }) {
         <button
           onClick={() => setActiveDay('milk')}
           type="button"
-          className={`rounded-full border px-5 py-2.5 text-sm font-semibold sm:px-6 sm:py-3.5 sm:text-base transition-all ${
+          className={`rounded-full border px-5 py-2.5 text-sm font-semibold sm:px-6 sm:py-3.5 sm:text-base transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.96] ${
             activeDay === 'milk'
               ? 'border-cyan-400/40 bg-[#000000] text-cyan-300 shadow-md'
               : 'border-white/[0.08] bg-[#000000] text-white/50 hover:border-white/[0.2] hover:text-white/80'
@@ -280,9 +280,10 @@ export default function MessSchedule({ onBack }) {
       </div>
 
       {/* ── Content View ──────────────────────────────────────── */}
-      {activeDay === 'milk' ? (
-        /* ── Milk Distribution & Guidelines View ─────────────── */
-        <div className="space-y-6">
+      <div key={activeDay} className="animate-tab-pane">
+        {activeDay === 'milk' ? (
+          /* ── Milk Distribution & Guidelines View ─────────────── */
+          <div className="space-y-6">
           <div className="space-y-1">
             <h2 className="text-xl font-bold text-white">Milk Distribution Timings</h2>
             <p className="text-xs text-white/45 sm:text-sm">
@@ -534,6 +535,7 @@ export default function MessSchedule({ onBack }) {
           })}
         </div>
       )}
+      </div>
     </div>
   )
 }
