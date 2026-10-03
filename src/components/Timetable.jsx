@@ -112,6 +112,7 @@ function hexToRgba(hex, alpha) {
 
 // Map JavaScript Date.getDay() (0=Sun, 1=Mon, ..., 6=Sat) to day code
 const DAY_INDEX_MAP = {
+  0: 'SUN',
   1: 'MON',
   2: 'TUE',
   3: 'WED',
@@ -127,6 +128,7 @@ const WEEKDAYS = [
   { id: 'THU', label: 'Thursday', short: 'Thu' },
   { id: 'FRI', label: 'Friday', short: 'Fri' },
   { id: 'SAT', label: 'Saturday', short: 'Sat' },
+  { id: 'SUN', label: 'Sunday', short: 'Sun' },
 ]
 
 // Common batches for quick 1-click selection on the first visit screen
@@ -332,7 +334,7 @@ function mergeConsecutiveSchedule(schedule) {
   return result
 }
 
-const ORDERED_WEEKDAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT']
+const ORDERED_WEEKDAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN']
 
 /**
  * Finds the chronologically next upcoming class across the timetable.
@@ -1001,7 +1003,7 @@ export default function Timetable({ onBack }) {
           </p>
         </div>
 
-        <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
+        <div className="grid grid-cols-3 gap-2 sm:grid-cols-7">
           {WEEKDAYS.map((day) => {
             const isSelected = activeDay === day.id
             const isToday = todayDayCode === day.id
@@ -1024,7 +1026,9 @@ export default function Timetable({ onBack }) {
                 key={day.id}
                 type="button"
                 onClick={() => setActiveDay(day.id)}
-                className={`group relative flex flex-col items-center justify-center rounded-full border py-2.5 px-3 sm:px-4 text-center transition-all ${pillClass}`}
+                className={`group relative flex flex-col items-center justify-center rounded-full border py-2.5 px-2 sm:px-3 text-center transition-all ${
+                  day.id === 'SUN' ? 'col-span-3 sm:col-span-1' : ''
+                } ${pillClass}`}
               >
                 {/* Day name */}
                 <span className="text-sm font-bold tracking-tight">{day.short}</span>
