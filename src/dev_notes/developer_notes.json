@@ -3,11 +3,18 @@
   "lastUpdated": "October 2026",
   "notes": [
     {
-      "id": "developer-notes",
+      "id": "timetable-consecutive-merge",
       "date": "October 2026",
       "tag": "New Feature",
-      "title": "Added Developer's Notes!",
-      "content": "You can now view the Developer's Notes by clicking on the star icon in the header!"
+      "title": "Consecutive Periods Merged & Scaled Heights",
+      "content": "Back-to-back periods of the same subject are now merged into a single continuous block (e.g. 09:00 AM - 10:55 AM). Classes longer than 1 hour (2-hour and 3-hour labs/workshops) now feature taller card heights and elongated accent bars."
+    },
+    {
+      "id": "timetable-breaks",
+      "date": "October 2026",
+      "tag": "New Feature",
+      "title": "Class Break & Free Slot Indicators",
+      "content": "Whenever there is a free period or lunch break between classes, the timetable now highlights it with a green coffee break pill displaying the exact time window and duration."
     },
     {
       "id": "floor-plan-integration",
@@ -15,6 +22,13 @@
       "tag": "New Feature",
       "title": "Floor Plans & Room Venues Integrated",
       "content": "Classes in the timetable now automatically display their floor location (Ground Floor, 1st Floor, 2nd Floor, 3rd Floor, etc.) mapped directly from the official Academic Block layout."
+    },
+    {
+      "id": "developer-notes",
+      "date": "October 2026",
+      "tag": "New Feature",
+      "title": "Added Developer's Notes!",
+      "content": "You can now view the latest releases, announcements, and developer updates by clicking on the yellow star pill beside Welcome on the homepage."
     },
     {
       "id": "mess-oct-update",
