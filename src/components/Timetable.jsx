@@ -868,6 +868,21 @@ export default function Timetable({ onBack }) {
                 stripeColor = '#3e83fa'
               }
 
+              // Duration-based height scaling for classes longer than 1 hour
+              const durationMin = getTimeSlotEndMinutes(item.time) - getTimeSlotMinutes(item.time)
+              let cardHeightClass = 'p-4 sm:p-5'
+              let stripeHeightClass = 'h-8'
+
+              if (durationMin > 135) {
+                // 3 or more periods (e.g. 3-hour workshop or practical)
+                cardHeightClass = 'p-5 sm:p-7 min-h-[160px] sm:min-h-[175px] flex flex-col justify-center'
+                stripeHeightClass = 'h-20 sm:h-24'
+              } else if (durationMin > 60) {
+                // More than 1 hour (e.g. 2-period lab/lecture or 1.5-hour class)
+                cardHeightClass = 'p-5 sm:p-6 min-h-[120px] sm:min-h-[135px] flex flex-col justify-center'
+                stripeHeightClass = 'h-14 sm:h-16'
+              }
+
               return (
                 <div key={idx} className="space-y-2.5">
                   {breakInfo && (
@@ -890,16 +905,16 @@ export default function Timetable({ onBack }) {
                   )}
 
                   <div
-                    className={`group relative overflow-hidden rounded-2xl p-4 sm:p-5 transition-all duration-150 ${cardHighlightClass}`}
+                    className={`group relative overflow-hidden rounded-2xl ${cardHeightClass} transition-all duration-150 ${cardHighlightClass}`}
                     style={{ background: cardBg }}
                   >
                   {/* Accent stripe on the right */}
                   <div
-                    className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 h-8 w-1.5 rounded-full"
+                    className={`pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 ${stripeHeightClass} w-1.5 rounded-full transition-all`}
                     style={{ background: stripeColor }}
                   />
 
-                  <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between w-full">
                     {/* Left: Time & Type & Course Code */}
                     <div className="flex items-start sm:items-center gap-3.5">
                       <div
