@@ -750,23 +750,9 @@ export default function Timetable({ onBack }) {
                       role="listbox"
                       className="absolute left-0 right-0 top-full mt-2 z-50 overflow-hidden rounded-2xl border border-white/15 bg-[#0a0a0f]/95 shadow-2xl backdrop-blur-xl"
                     >
-                      <div className="flex items-center justify-between border-b border-white/[0.08] px-4 py-2 text-[11px] font-medium text-white/50 bg-white/[0.02]">
-                        <span>
-                          {batchSuggestions.length > 0
-                            ? `Found ${batchSuggestions.length} matching batch${batchSuggestions.length === 1 ? '' : 'es'}`
-                            : 'No matching batches'}
-                        </span>
-                        {batchSuggestions.length > 0 && (
-                          <span className="text-[10px] text-white/35 hidden sm:inline">Use ↑↓ keys & Enter</span>
-                        )}
-                      </div>
-
                       {batchSuggestions.length > 0 ? (
                         <div className="max-h-60 overflow-y-auto divide-y divide-white/[0.04]">
                           {batchSuggestions.map((batchCode, idx) => {
-                            const q = inputBatch.trim().toUpperCase()
-                            const isExact = batchCode === q
-                            const isPrefix = !isExact && batchCode.startsWith(q)
                             const isHighlighted = highlightedIndex === idx
 
                             return (
@@ -787,30 +773,10 @@ export default function Timetable({ onBack }) {
                                   isHighlighted ? 'bg-[#3e83fa]/25 text-white' : 'text-white/80 hover:bg-white/[0.06] hover:text-white'
                                 }`}
                               >
-                                <div className="flex items-center gap-2.5">
-                                  <span className="font-semibold tracking-wider font-mono text-[13px] sm:text-sm">
-                                    {highlightMatch(batchCode, inputBatch)}
-                                  </span>
-                                  {isExact && (
-                                    <span className="rounded bg-emerald-500/20 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-400 border border-emerald-500/30">
-                                      Exact
-                                    </span>
-                                  )}
-                                  {isPrefix && (
-                                    <span className="rounded bg-[#3e83fa]/20 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#3e83fa] border border-[#3e83fa]/30">
-                                      Prefix
-                                    </span>
-                                  )}
-                                  {!isExact && !isPrefix && (
-                                    <span className="rounded bg-white/10 px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wider text-white/50 border border-white/10">
-                                      Contains
-                                    </span>
-                                  )}
-                                </div>
-                                <div className="flex items-center gap-1 text-xs text-white/40 group-hover:text-white transition-colors">
-                                  <span className="hidden sm:inline text-[11px]">Select</span>
-                                  <ChevronRight size={13} className="transition-transform group-hover:translate-x-0.5" />
-                                </div>
+                                <span className="font-semibold tracking-wider font-mono text-[13px] sm:text-sm">
+                                  {highlightMatch(batchCode, inputBatch)}
+                                </span>
+                                <ChevronRight size={13} className="text-white/35 transition-transform group-hover:translate-x-0.5 group-hover:text-white" />
                               </div>
                             )
                           })}
