@@ -1,6 +1,6 @@
 {
-  "title": "Annapurna - (A) Weekly Menu",
-  "month": "September 2026",
+  "title": "Annapurna - A Weekly Menu",
+  "month": "October 2026",
   "diningHall": "Annapurna Dining Hall",
   "timings": {
     "breakfast": "07:30 AM – 09:30 AM",
@@ -19,9 +19,9 @@
       "place": "Dinning hall no. 1 & First Year Dining Hall"
     },
     {
-      "group": "Boys (First Year)",
-      "timing": "Along With Dinner",
-      "place": "Peach Tree & Meet & Treet"
+      "group": "Boys",
+      "timing": "07:30 PM to 08:30 PM",
+      "place": "Azad & Shashtri Extention"
     }
   ],
   "guidelines": [
@@ -36,9 +36,54 @@
       "meals": {
         "breakfast": {
           "items": [
-            "Stuffed Parantha",
+            "Aaloo Sandwich",
+            "Poha",
+            "Dalia",
+            "Boiled Egg",
+            "Kala Chana Chaat",
+            "Bread",
+            "Butter",
+            "Jam",
+            "Cold Coffee",
+            "Apple"
+          ]
+        },
+        "lunch": {
+          "items": [
+            "Dal Rajmah",
+            "Mix Veg.",
             "Plain Curd",
-            "Daliya",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
+            "Salad"
+          ]
+        },
+        "dinner": {
+          "items": [
+            "Dal Arhar",
+            "Matar Mushroom",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
+            "Corn Salad",
+            "Green Chutney",
+            "Veg. Soup"
+          ],
+          "sweetDish": "Moong Dal Halwa",
+          "extras": [
+            "Hot Milk"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tue",
+      "day": "Tuesday",
+      "meals": {
+        "breakfast": {
+          "items": [
+            "Stuffed Parantha",
+            "Curd",
+            "Macaroni",
             "Sprouts (Chat Masala)",
             "Bread",
             "Butter",
@@ -49,68 +94,25 @@
         },
         "lunch": {
           "items": [
-            "Aaloo Methi",
-            "Kadhi Pakoda",
-            "Multigrain Tandoori Roti & Plain Chapati",
+            "Choley Bhature",
+            "Pakodi with Saunth Chutney / Dahi Vada",
             "Rice",
-            "Salad",
-            "Papad",
-            "Pear"
+            "Lemon Onion Salad",
+            "Apple Golden"
           ]
         },
         "dinner": {
           "items": [
-            "Dal Panchranga",
-            "Egg Curry / Egg Bhurji",
-            "Aaloo Beans",
-            "Multigrain Tandoori & Plain Chapati",
-            "Rice",
-            "Salad",
-            "Corn Salad"
-          ],
-          "sweetDish": "Semiya",
-          "extras": ["Hot & Cold Milk"]
-        }
-      }
-    },
-    {
-      "id": "tue",
-      "day": "Tuesday",
-      "meals": {
-        "breakfast": {
-          "items": [
-            "Veg. Sandwich",
-            "Macaroni (Zero Maida)",
-            "Cornflakes",
-            "Kala Chana Chat",
-            "Bread",
-            "Butter",
-            "Jam",
-            "Milk",
-            "Tea"
-          ]
-        },
-        "lunch": {
-          "items": [
-            "Dal Rajmah",
-            "Aaloo Shimla Mirch",
-            "Plain Curd",
-            "Tandoori Roti & Plain Chapati",
-            "Rice",
-            "Salad",
-            "Apple Royal"
-          ]
-        },
-        "dinner": {
-          "items": [
-            "Dal Moong Sabut",
-            "Shahi Paneer",
-            "Tandoori Roti & Plain Chapati",
+            "Dal Chana Urad",
+            "Malai Kofta",
+            "Tandoori & Multi Grain Chapati",
             "Rice",
             "Salad"
           ],
-          "sweetDish": "Besan Ladoo",
-          "extras": ["Hot & Cold Milk"]
+          "sweetDish": "Fruit Custard",
+          "extras": [
+            "Hot Milk"
+          ]
         }
       }
     },
@@ -120,37 +122,40 @@
       "meals": {
         "breakfast": {
           "items": [
-            "Poha",
-            "Veg Cutlet",
-            "Daliya",
-            "Boiled Egg",
-            "Sprouts (Chat Masala)",
+            "Bread Pakora / Bread Roll",
+            "Veg Semiya",
+            "Dalia",
+            "Kala Chana Chaat",
             "Bread",
             "Butter",
             "Jam",
-            "Tea"
+            "Tea",
+            "Banana"
           ]
         },
         "lunch": {
           "items": [
-            "Choley Bhature",
-            "Biryani",
-            "Dahi Vada/ Pakodi With Sounth Chutney",
-            "Onion Salad & Lemon",
-            "Banana"
+            "Aaloo Methi",
+            "Kadhi Pakora",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
+            "Salad",
+            "Papad"
           ]
         },
         "dinner": {
           "items": [
-            "Dal Chana Urad",
-            "Mix Veg.",
+            "Dal Moong Malka",
+            "Egg Bhurji / Egg Curry",
+            "Soya Chap",
             "Tandoori Roti & Plain Chapati",
-            "Matar Pulao",
-            "Salad",
-            "Green Chutney"
+            "Veg. Pulao",
+            "Salad"
           ],
-          "sweetDish": "Amul Butter Scotch / Mango Cup",
-          "extras": ["Hot & Cold Milk"]
+          "sweetDish": "Semiya",
+          "extras": [
+            "Hot Milk"
+          ]
         }
       }
     },
@@ -162,132 +167,9 @@
           "items": [
             "Poori",
             "Aaloo Tomato Sabji",
-            "Veg Semiya",
-            "Kala Chana Chaat",
-            "Bread",
-            "Butter",
-            "Jam",
-            "Cold Coffee",
-            "Apple Golden"
-          ]
-        },
-        "lunch": {
-          "items": [
-            "Dal Moong Malka",
-            "Matar Paneer",
-            "Boondi Raita",
-            "Tandoori Roti & Plain Chapati",
-            "Salad"
-          ]
-        },
-        "dinner": {
-          "items": [
-            "Dal Arhar",
-            "Soya Chaap Curry",
-            "Tandoori Roti & Plain Chapati",
-            "Rice",
-            "Salad"
-          ],
-          "sweetDish": "Sooji Halwa",
-          "extras": ["Hot & Cold Milk"]
-        }
-      }
-    },
-    {
-      "id": "fri",
-      "day": "Friday",
-      "meals": {
-        "breakfast": {
-          "items": [
-            "Kachori Dal / Matar",
-            "Aaloo Sabji",
-            "Maggi (Zero Maida)",
-            "Boiled Egg",
-            "Daliya",
-            "Sprouts (Chat Masala)",
-            "Bread",
-            "Butter",
-            "Jam",
-            "Tea"
-          ]
-        },
-        "lunch": {
-          "items": [
-            "Dal Masoor Sabut",
-            "Mix Veg.",
-            "Boondi Raita",
-            "Tandoori Roti & Plain Chapati",
-            "Rice",
-            "Corn Salad",
-            "Banana"
-          ]
-        },
-        "dinner": {
-          "items": [
-            "Dal Maharani",
-            "Kadhai Paneer / Paneer Bhurji",
-            "Tandoori Roti & Plain Chapati",
-            "Rice",
-            "Salad"
-          ],
-          "sweetDish": "Gulab Jamun",
-          "extras": ["Hot & Cold Milk"]
-        }
-      }
-    },
-    {
-      "id": "sat",
-      "day": "Saturday",
-      "meals": {
-        "breakfast": {
-          "items": [
-            "Idli",
-            "Sambhar",
-            "Vada",
-            "Upma",
-            "Coconut Chutney",
-            "Kala Chana Chat",
-            "Bread",
-            "Butter",
-            "Jam",
-            "Cold Coffee"
-          ]
-        },
-        "lunch": {
-          "items": [
-            "Dal Rajmah",
-            "Lauki Tomato",
-            "Lassi",
-            "Tandoori Roti & Plain Chapati",
-            "Rice",
-            "Salad",
-            "Guava"
-          ]
-        },
-        "dinner": {
-          "items": [
-            "Dal Chana Masala",
-            "Dry Aaloo Matar",
-            "Multigrain Tandoori Roti & Plain Chapati",
-            "Matar Pulao",
-            "Salad",
-            "Green Chutney"
-          ],
-          "sweetDish": "Fruit Custard",
-          "extras": ["Hot & Cold Milk"]
-        }
-      }
-    },
-    {
-      "id": "sun",
-      "day": "Sunday",
-      "meals": {
-        "breakfast": {
-          "items": [
-            "Bread Pakora / Pav Bhaji",
-            "White Sauce Pasta (Zero Maida)",
             "Cornflakes",
-            "Omlette",
+            "Boiled Egg",
+            "Sprouts (Chat Masala)",
             "Bread",
             "Butter",
             "Jam",
@@ -297,26 +179,157 @@
         },
         "lunch": {
           "items": [
-            "Paneer Onion Parantha",
-            "Veg Biryani",
-            "Curd",
-            "Butter",
+            "Dal Lobia (Rongi)",
+            "Matar Paneer",
+            "Boondi Raita",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
             "Salad",
-            "Papad",
-            "Pickle",
-            "Amul Kulfi - Kashmiri"
+            "Apple Golden"
           ]
         },
         "dinner": {
           "items": [
             "Dal Makhani",
-            "Masala Bhindi / Baingan Bharta",
+            "Aaloo Gobhi",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
+            "Salad",
+            "Green Chutney"
+          ],
+          "sweetDish": "Gulab Jamun",
+          "extras": [
+            "Hot Milk"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fri",
+      "day": "Friday",
+      "meals": {
+        "breakfast": {
+          "items": [
+            "Idli",
+            "Sambhar",
+            "Vada",
+            "Coconut Chutney",
+            "Upma",
+            "Kala Chana Chaat (Onion + Tomato)",
+            "Bread",
+            "Butter",
+            "Jam",
+            "Tea",
+            "Banana"
+          ]
+        },
+        "lunch": {
+          "items": [
+            "Dal Kala Chana",
+            "Aloo Shimla Mirch",
+            "Veg Raita",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
+            "Salad"
+          ]
+        },
+        "dinner": {
+          "items": [
+            "Dal Green Moong Sabut",
+            "Chilli Paneer",
             "Tandoori Roti & Plain Chapati",
             "Rice",
             "Salad"
           ],
           "sweetDish": "Rice Kheer",
-          "extras": ["Hot & Cold Milk"]
+          "extras": [
+            "Hot Milk"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sat",
+      "day": "Saturday",
+      "meals": {
+        "breakfast": {
+          "items": [
+            "Ajwain Methi Parantha",
+            "Aaloo Tomato Sabji",
+            "Poha",
+            "Sprouts (Chat Masala)",
+            "Bread",
+            "Butter",
+            "Jam",
+            "Cold Coffee"
+          ]
+        },
+        "lunch": {
+          "items": [
+            "Dal Sabut Masoor",
+            "Mix Veg.",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
+            "Corn Salad",
+            "Lassi",
+            "Fruit Chaat"
+          ]
+        },
+        "dinner": {
+          "items": [
+            "Dal Maharani",
+            "Aloo Beans",
+            "Tandoori Roti & Plain Chapati",
+            "Veg Pulao",
+            "Salad",
+            "Tomato/Mushroom Soup"
+          ],
+          "sweetDish": "Besan Ladoo",
+          "extras": [
+            "Hot Milk"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sun",
+      "day": "Sunday",
+      "meals": {
+        "breakfast": {
+          "items": [
+            "Aaloo Bonda / Burger",
+            "Red Sauce Pasta",
+            "Cornflakes",
+            "Omlette",
+            "Bread",
+            "Butter",
+            "Jam",
+            "Milk",
+            "Tea",
+            "Banana"
+          ]
+        },
+        "lunch": {
+          "items": [
+            "Paneer Onion Paratha / Dal / Matar Kachori",
+            "Aaloo Tomato Sabji",
+            "Plain Curd",
+            "Veg Biryani"
+          ]
+        },
+        "dinner": {
+          "items": [
+            "Dal Chana Masala",
+            "Chilli Nutri / Sarson Saag",
+            "Tandoori Roti & Plain Chapati",
+            "Rice",
+            "Green Chutney",
+            "Salad"
+          ],
+          "sweetDish": "Amul Kulfi - Rajasthani / Kashmiri",
+          "extras": [
+            "Hot Milk"
+          ]
         }
       }
     }
