@@ -131,13 +131,8 @@ const WEEKDAYS = [
 
 // Common batches for quick 1-click selection on the first visit screen
 const QUICK_SUGGESTION_BATCHES = [
-  '26BT16',
-  '26BT01',
-  '26BT22',
-  '25A11',
-  '25I12',
-  '24A15',
-  '23I11',
+  '26BT12',
+  '26Q11',
 ]
 
 /**
@@ -597,7 +592,7 @@ export default function Timetable({ onBack }) {
     }
     const trimmed = inputBatch.trim().toUpperCase()
     if (!trimmed) {
-      setInputError('Please enter your batch number (e.g. 26BT16).')
+      setInputError('Please enter your batch number (e.g. 26BT12).')
       return
     }
     localStorage.setItem('student_hub_batch', trimmed)
@@ -709,7 +704,7 @@ export default function Timetable({ onBack }) {
                         }
                       }
                     }}
-                    placeholder="e.g. 26BT16"
+                    placeholder="e.g. 26BT12"
                     autoFocus
                     autoComplete="off"
                     role="combobox"

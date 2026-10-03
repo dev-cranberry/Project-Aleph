@@ -3,6 +3,13 @@
   "lastUpdated": "October 2026",
   "notes": [
     {
+      "id": "timetable-smart-search",
+      "date": "October 2026",
+      "tag": "New Feature",
+      "title": "Intelligent Batch Autocomplete & Smart Search",
+      "content": "Finding your timetable is now faster with live search suggestions as you type. Features prefix prioritisation, natural alphanumeric sorting, matched text highlights, and quick-select pills for instant 1-tap selection."
+    },
+    {
       "id": "timetable-consecutive-merge",
       "date": "October 2026",
       "tag": "New Feature",
