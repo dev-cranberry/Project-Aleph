@@ -71,12 +71,37 @@ export const ACADEMIC_BLOCK_FLOORS = {
   'MATERIAL SCIENCE LAB': '3rd Floor',
   'PROBIOTICS LAB': '3rd Floor',
   'SERVER ROOM': '3rd Floor',
+  'ECL-8': '3rd Floor',
 
   // Fourth Floor
+  'CR-13': '4th Floor',
+  'CR-14': '4th Floor',
+  'CR-15': '4th Floor',
   'CR-16': '4th Floor',
   'CR-17': '4th Floor',
   'CR-18': '4th Floor',
   'CR-19': '4th Floor',
+  'TR-8': '4th Floor',
+  'TR-9': '4th Floor',
+
+  // Department & Engineering Labs
+  'CADLAB': '1st Floor',
+  'CAD': '1st Floor',
+  'DRAWR': '1st Floor',
+  'BIOCHEMLAB': '2nd Floor',
+  'MICROLAB': '2nd Floor',
+  'PTCLAB': '2nd Floor',
+  'ALAB-1': '2nd Floor',
+  'ALAB-2': '2nd Floor',
+  'CONCLAB': 'Ground Floor (Civil)',
+  'SURVLAB': 'Ground Floor (Civil)',
+  'GEOLAB': 'Ground Floor (Civil)',
+  'ENVLAB': 'Ground Floor (Civil)',
+  'FMLAB': 'Ground Floor (Civil)',
+  'WORKLAB': 'Ground Floor (Workshop)',
+  'WORKSHOP': 'Ground Floor (Workshop)',
+  'UG-1': 'Ground Floor',
+  'UG-2': 'Ground Floor',
 }
 
 /**
@@ -140,12 +165,27 @@ function normalizeSingleRoom(raw) {
     return `PHLAB-${num}`
   }
 
-  // Exact names
+  // Exact names & Specialized Labs
   if (s === 'DLC' || s === 'LRC') return 'DLC'
   if (s === 'GENOMELAB') return 'GENOMELAB'
   if (s === 'LANGULAB' || s === 'LANGUAGE LAB') return 'LANGULAB'
   if (s === 'EMLAB') return 'EMLAB'
   if (s === 'GDROOM') return 'GDROOM'
+  if (s.startsWith('WORKLAB') || s === 'WORKSHOP') return 'WORKLAB'
+  if (s === 'CADLAB' || s === 'CAD') return 'CADLAB'
+  if (s === 'DRAWR') return 'DRAWR'
+  if (s === 'BIOCHEM' || s === 'BIOCHEMLAB') return 'BIOCHEMLAB'
+  if (s === 'MICROLAB') return 'MICROLAB'
+  if (s === 'PTC' || s === 'PTCLAB') return 'PTCLAB'
+  if (s === 'CONCLAB') return 'CONCLAB'
+  if (s === 'SURVLAB') return 'SURVLAB'
+  if (s === 'GEOLAB') return 'GEOLAB'
+  if (s === 'ENV' || s === 'ENVLAB') return 'ENVLAB'
+  if (s === 'FMLAB') return 'FMLAB'
+  if (s === 'UG1' || s === 'UG-1') return 'UG-1'
+  if (s === 'UG2' || s === 'UG-2') return 'UG-2'
+  if (s === 'ALAB1' || s === 'ALAB-1') return 'ALAB-1'
+  if (s === 'ALAB2' || s === 'ALAB-2') return 'ALAB-2'
 
   return s
 }

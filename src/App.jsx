@@ -1,11 +1,12 @@
 import { useState, useEffect } from 'react'
 import { Analytics } from '@vercel/analytics/react'
-import { Star } from 'lucide-react'
+import { Star, MapPin } from 'lucide-react'
 import BentoGrid from './components/BentoGrid.jsx'
 import AcademicCalendar from './components/AcademicCalendar.jsx'
 import MessSchedule from './components/MessSchedule.jsx'
 import Timetable from './components/Timetable.jsx'
 import DeveloperNotesModal from './components/DeveloperNotesModal.jsx'
+import ClassFinderModal from './components/ClassFinderModal.jsx'
 import devNotesData from './dev_notes/developer_notes.json'
 
 // ── Helpers ────────────────────────────────────────────────────────────────
@@ -43,6 +44,7 @@ export default function App() {
   const [now, setNow] = useState(new Date())
   const [currentView, setCurrentView] = useState('hub') // 'hub' | 'academic-calendar' | 'mess-schedule' | 'timetable'
   const [showDevNotes, setShowDevNotes] = useState(false)
+  const [showClassFinder, setShowClassFinder] = useState(false)
 
   // Update clock every second
   useEffect(() => {
@@ -57,6 +59,7 @@ export default function App() {
       if (hash === '#academic-calendar') setCurrentView('academic-calendar')
       else if (hash === '#mess-schedule' || hash === '#card-mess' || hash === '#mess') setCurrentView('mess-schedule')
       else if (hash === '#timetable' || hash === '#card-timetable') setCurrentView('timetable')
+      else if (hash === '#class-finder' || hash === '#card-class-finder') setShowClassFinder(true)
       else if (hash === '' || hash === '#hub') setCurrentView('hub')
     }
 
@@ -140,11 +143,20 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => setShowDevNotes(true)}
-                  className="dev-notes-pill inline-flex items-center gap-1.5 px-3 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#242427] hover:bg-[#323238] active:scale-95 text-zinc-300 border border-zinc-700/80 transition-all cursor-pointer shadow-sm focus:outline-none focus:ring-2 focus:ring-zinc-500/50"
-                  aria-label="View Developer's Notes"
+                  className="dev-notes-pill inline-flex h-7 w-7 sm:h-8 sm:w-8 items-center justify-center rounded-full bg-[#242427] hover:bg-[#323238] active:scale-95 border border-zinc-700/80 transition-all cursor-pointer shadow-sm focus:outline-none focus:ring-2 focus:ring-zinc-500/50"
+                  aria-label="Developer's Notes"
+                  title="Developer's Notes"
                 >
-                  <Star size={14} className="text-yellow-400 fill-yellow-400 shrink-0" />
-                  <span>Developer's Notes</span>
+                  <Star size={15} className="text-yellow-400 fill-yellow-400 shrink-0" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowClassFinder(true)}
+                  className="class-finder-pill inline-flex items-center gap-1.5 px-3 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#1e293b] hover:bg-[#2563eb]/20 active:scale-95 text-blue-400 border border-blue-500/40 hover:border-blue-400 transition-all cursor-pointer shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500/50"
+                  aria-label="Open Class Finder"
+                >
+                  <MapPin size={14} className="text-blue-400 shrink-0" />
+                  <span>Class Finder</span>
                 </button>
               </div>
             </section>
@@ -175,6 +187,11 @@ export default function App() {
         isOpen={showDevNotes}
         onClose={() => setShowDevNotes(false)}
         data={devNotesData}
+      />
+
+      <ClassFinderModal
+        isOpen={showClassFinder}
+        onClose={() => setShowClassFinder(false)}
       />
 
       <Analytics />

@@ -3,6 +3,27 @@
   "lastUpdated": "October 2026",
   "notes": [
     {
+      "id": "class-finder-release",
+      "date": "October 2026",
+      "tag": "New Feature",
+      "title": "Class Finder & Smart Room Directory",
+      "content": "Quickly look up classrooms (CR), computer labs (CL), tutorial rooms (TR), lecture theatres (LT), and specialized labs across the Academic Block. Supports fast no-hyphen search (e.g. typing 'cl4' finds 'CL-4'), large prominent floor badges, quick category filter pills, pill-shaped venue badges, and multi-line titles for long room names."
+    },
+    {
+      "id": "fluid-tab-transitions",
+      "date": "October 2026",
+      "tag": "Improvement",
+      "title": "Fluid Tab & View Switch Animations",
+      "content": "Added smooth, fluid animations when changing between any tabs or views across Timetable, Mess Schedule, and Academic Calendar pages for a seamless interactive feel."
+    },
+    {
+      "id": "homepage-star-button",
+      "date": "October 2026",
+      "tag": "UI Polish",
+      "title": "Minimalist Developer's Notes Star Button",
+      "content": "Streamlined the Developer's Notes trigger beside 'Welcome' into a compact rounded circular star button to keep the header uncluttered and fast to access."
+    },
+    {
       "id": "timetable-smart-search",
       "date": "October 2026",
       "tag": "New Feature",
@@ -29,13 +50,6 @@
       "tag": "New Feature",
       "title": "Floor Plans & Room Venues Integrated",
       "content": "Classes in the timetable now automatically display their floor location (Ground Floor, 1st Floor, 2nd Floor, 3rd Floor, etc.) mapped directly from the official Academic Block layout."
-    },
-    {
-      "id": "developer-notes",
-      "date": "October 2026",
-      "tag": "New Feature",
-      "title": "Added Developer's Notes!",
-      "content": "You can now view the latest releases, announcements, and developer updates by clicking on the yellow star pill beside Welcome on the homepage."
     },
     {
       "id": "mess-oct-update",
