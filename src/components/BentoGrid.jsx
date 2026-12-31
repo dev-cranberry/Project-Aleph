@@ -19,7 +19,7 @@
  * Replace href="#" with the real platform URL when available.
  */
 
-import { ArrowUpRight, UserSearch } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import { cn } from '../lib/utils'
 
 // ── Shared primitives ──────────────────────────────────────────────────────
@@ -171,15 +171,7 @@ function FacultyCard({ onOpenFaculty }) {
     >
       <Stripe color={accent} />
       <div className="flex items-center gap-4 px-5 py-6 sm:px-6 sm:py-7">
-        <div
-          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full transition-all duration-150"
-          style={{
-            background: `${accent}1c`,
-            border: `1px solid ${hexToRgba(accent, 0.5)}`,
-          }}
-        >
-          <UserSearch size={24} style={{ color: accent }} />
-        </div>
+        <IconBadge src="/icons/faculty.png" alt="Faculty" accent={accent} />
         <div className="min-w-0 flex-1">
           <p className="text-lg font-semibold text-white/90">Faculty</p>
           <p className="mt-1 text-[13px] text-white/30">

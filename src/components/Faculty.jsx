@@ -16,7 +16,6 @@ import {
   List,
   Building2,
   Sparkles,
-  UserSearch,
 } from 'lucide-react'
 import facultyDataset from '../timetable/faculty_even_sem.json'
 import courseMappings from '../timetable/course_mappings.json'
@@ -561,7 +560,7 @@ export default function Faculty({ onBack }) {
                 border: `1px solid ${hexToRgba(ACCENT, 0.5)}`,
               }}
             >
-              <UserSearch size={24} style={{ color: ACCENT }} />
+              <img src="/icons/faculty.png" alt="Faculty" className="h-9 w-9 object-contain" />
             </div>
             <div>
               <h2 className="text-2xl font-bold tracking-tight text-white">Faculty Availability</h2>
