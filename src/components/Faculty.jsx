@@ -554,13 +554,13 @@ export default function Faculty({ onBack }) {
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="flex items-start gap-3.5">
             <div
-              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl"
+              className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full"
               style={{
                 background: hexToRgba(ACCENT, 0.18),
                 border: `1px solid ${hexToRgba(ACCENT, 0.5)}`,
               }}
             >
-              <img src="/icons/faculty.png" alt="Faculty" className="h-9 w-9 object-contain" />
+              <img src="/icons/faculty.png" alt="Faculty" className="h-9 w-9 rounded-full object-contain" />
             </div>
             <div>
               <h2 className="text-2xl font-bold tracking-tight text-white">Faculty Availability</h2>
@@ -581,11 +581,11 @@ export default function Faculty({ onBack }) {
         </div>
 
         {/* Mode Switcher */}
-        <div className="mt-5 inline-flex rounded-2xl border border-white/10 bg-black/70 p-1">
+        <div className="mt-5 inline-flex rounded-full border border-white/10 bg-black/70 p-1">
           <button
             type="button"
             onClick={() => setMode('directory')}
-            className={`inline-flex items-center gap-2 rounded-xl px-3.5 py-1.5 text-xs sm:text-sm font-medium transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium transition-all cursor-pointer ${
               mode === 'directory'
                 ? 'bg-[#a855f7]/25 text-white shadow-sm border border-[#a855f7]/50'
                 : 'text-white/55 hover:text-white border border-transparent'
@@ -600,7 +600,7 @@ export default function Faculty({ onBack }) {
               setMode('availability')
               setIsDropdownOpen(false)
             }}
-            className={`inline-flex items-center gap-2 rounded-xl px-3.5 py-1.5 text-xs sm:text-sm font-medium transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium transition-all cursor-pointer ${
               mode === 'availability'
                 ? 'bg-[#a855f7]/25 text-white shadow-sm border border-[#a855f7]/50'
                 : 'text-white/55 hover:text-white border border-transparent'
@@ -615,7 +615,7 @@ export default function Faculty({ onBack }) {
       {/* ── Auto-Search Box with Instant Suggestions ─────── */}
       <div ref={dropdownContainerRef} className="relative z-30">
         <div
-          className="flex items-center gap-2.5 rounded-2xl border bg-[#0b0b0d] px-4 py-3 transition-colors"
+          className="flex items-center gap-2.5 rounded-full border bg-[#0b0b0d] px-5 py-3 transition-colors"
           style={{
             borderColor: isDropdownOpen ? hexToRgba(ACCENT, 0.7) : 'rgba(255,255,255,0.12)',
             boxShadow: isDropdownOpen ? `0 0 0 3px ${hexToRgba(ACCENT, 0.14)}` : 'none',
@@ -1318,7 +1318,7 @@ export default function Faculty({ onBack }) {
 
             {/* Status toggle + live counts */}
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-3">
-              <div className="inline-flex rounded-xl border border-white/10 bg-black p-0.5 text-xs">
+              <div className="inline-flex rounded-full border border-white/10 bg-black p-0.5 text-xs">
                 {[
                   { id: 'free', label: `Free (${availabilityData.freeCount})` },
                   { id: 'busy', label: `In Class (${availabilityData.busyCount})` },
@@ -1328,7 +1328,7 @@ export default function Faculty({ onBack }) {
                     key={opt.id}
                     type="button"
                     onClick={() => setAvailFilter(opt.id)}
-                    className={`rounded-lg px-3 py-1 font-medium transition-colors cursor-pointer ${
+                    className={`rounded-full px-3 py-1 font-medium transition-colors cursor-pointer ${
                       availFilter === opt.id
                         ? 'bg-white/15 text-white'
                         : 'text-white/50 hover:text-white'
