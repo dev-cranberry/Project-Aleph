@@ -5,6 +5,7 @@ import BentoGrid from './components/BentoGrid.jsx'
 import AcademicCalendar from './components/AcademicCalendar.jsx'
 import MessSchedule from './components/MessSchedule.jsx'
 import Timetable from './components/Timetable.jsx'
+import Faculty from './components/Faculty.jsx'
 import DeveloperNotesModal from './components/DeveloperNotesModal.jsx'
 import ClassFinderModal from './components/ClassFinderModal.jsx'
 import devNotesData from './dev_notes/developer_notes.json'
@@ -42,7 +43,7 @@ function formatDate(date) {
 
 export default function App() {
   const [now, setNow] = useState(new Date())
-  const [currentView, setCurrentView] = useState('hub') // 'hub' | 'academic-calendar' | 'mess-schedule' | 'timetable'
+  const [currentView, setCurrentView] = useState('hub') // 'hub' | 'academic-calendar' | 'mess-schedule' | 'timetable' | 'faculty'
   const [showDevNotes, setShowDevNotes] = useState(false)
   const [showClassFinder, setShowClassFinder] = useState(false)
 
@@ -59,6 +60,7 @@ export default function App() {
       if (hash === '#academic-calendar') setCurrentView('academic-calendar')
       else if (hash === '#mess-schedule' || hash === '#card-mess' || hash === '#mess') setCurrentView('mess-schedule')
       else if (hash === '#timetable' || hash === '#card-timetable') setCurrentView('timetable')
+      else if (hash === '#faculty' || hash === '#card-faculty') setCurrentView('faculty')
       else if (hash === '#class-finder' || hash === '#card-class-finder') setShowClassFinder(true)
       else if (hash === '' || hash === '#hub') setCurrentView('hub')
     }
@@ -80,6 +82,13 @@ export default function App() {
       if (timetableCard) {
         e.preventDefault()
         setCurrentView('timetable')
+        return
+      }
+
+      const facultyCard = e.target.closest('#card-faculty')
+      if (facultyCard) {
+        e.preventDefault()
+        setCurrentView('faculty')
         return
       }
     }
@@ -166,6 +175,7 @@ export default function App() {
                 onOpenCalendar={() => setCurrentView('academic-calendar')}
                 onOpenMess={() => setCurrentView('mess-schedule')}
                 onOpenTimetable={() => setCurrentView('timetable')}
+                onOpenFaculty={() => setCurrentView('faculty')}
               />
             </section>
           </>
@@ -173,6 +183,8 @@ export default function App() {
           <AcademicCalendar onBack={handleBackToHub} />
         ) : currentView === 'mess-schedule' ? (
           <MessSchedule onBack={handleBackToHub} />
+        ) : currentView === 'faculty' ? (
+          <Faculty onBack={handleBackToHub} />
         ) : (
           <Timetable onBack={handleBackToHub} />
         )}

@@ -21,6 +21,7 @@
 
     /* Accent colours per platform */
     --color-timetable: #9ca3af;
+    --color-faculty: #a855f7;
     --color-lynx: #ff4050;
     --color-mess: #40ff4d;
     --color-moodle: #fabb3e;
@@ -29,6 +30,7 @@
 
     /* Glow helpers */
     --glow-timetable: 0 0 40px rgba(156, 163, 175, 0.15);
+    --glow-faculty: 0 0 40px rgba(168, 85, 247, 0.15);
     --glow-lynx: 0 0 40px rgba(62, 207, 207, 0.15);
     --glow-mess: 0 0 40px rgba(245, 166, 35, 0.15);
     --glow-moodle: 0 0 40px rgba(250, 187, 62, 0.15);

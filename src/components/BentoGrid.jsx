@@ -19,7 +19,7 @@
  * Replace href="#" with the real platform URL when available.
  */
 
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, UserSearch } from 'lucide-react'
 import { cn } from '../lib/utils'
 
 // ── Shared primitives ──────────────────────────────────────────────────────
@@ -145,6 +145,50 @@ function TimetableCard({ onOpenTimetable }) {
         <ArrowUpRight
           size={17}
           className="ml-auto shrink-0 opacity-25 transition-all duration-200 group-hover:opacity-100 group-hover:drop-shadow-[0_0_8px_rgba(156,163,175,0.85)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+          style={{ color: accent }}
+        />
+      </div>
+    </Card>
+  )
+}
+
+/**
+ * Faculty — faculty availability and free-slot lookup card.
+ * Horizontal layout matching Timetable, Mess, and Academic Calendar.
+ */
+function FacultyCard({ onOpenFaculty }) {
+  const accent = '#a855f7'
+  return (
+    <Card
+      href="#faculty"
+      id="card-faculty"
+      className="sm:col-span-2 cursor-pointer"
+      accent={accent}
+      onClick={(e) => {
+        e.preventDefault()
+        if (onOpenFaculty) onOpenFaculty()
+      }}
+    >
+      <Stripe color={accent} />
+      <div className="flex items-center gap-4 px-5 py-6 sm:px-6 sm:py-7">
+        <div
+          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full transition-all duration-150"
+          style={{
+            background: `${accent}1c`,
+            border: `1px solid ${hexToRgba(accent, 0.5)}`,
+          }}
+        >
+          <UserSearch size={24} style={{ color: accent }} />
+        </div>
+        <div className="min-w-0 flex-1">
+          <p className="text-lg font-semibold text-white/90">Faculty</p>
+          <p className="mt-1 text-[13px] text-white/30">
+            See which faculty is free and when
+          </p>
+        </div>
+        <ArrowUpRight
+          size={17}
+          className="ml-auto shrink-0 opacity-20 transition-opacity duration-150 group-hover:opacity-55"
           style={{ color: accent }}
         />
       </div>
@@ -311,10 +355,11 @@ function AcademicCalendarCard({ onOpenCalendar }) {
 /**
  * The bento grid is scaled up proportionally to max-w-4xl.
  */
-export default function BentoGrid({ onOpenCalendar, onOpenMess, onOpenTimetable }) {
+export default function BentoGrid({ onOpenCalendar, onOpenMess, onOpenTimetable, onOpenFaculty }) {
   return (
     <div className="mx-auto grid w-full max-w-4xl grid-cols-1 gap-3 sm:grid-cols-2">
       <TimetableCard onOpenTimetable={onOpenTimetable} />
+      <FacultyCard onOpenFaculty={onOpenFaculty} />
       <MessCard onOpenMess={onOpenMess} />
       <AcademicCalendarCard onOpenCalendar={onOpenCalendar} />
       <CampusLynxCard />
