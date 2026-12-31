@@ -37,7 +37,7 @@ export const ACADEMIC_BLOCK_FLOORS = {
   'CL-10': '1st Floor',
   'CL-11': '1st Floor',
   'LT-3': '1st Floor',
-  'ECL-6': '1st Floor',
+  'ECL-6': '3rd Floor',
   'PHLAB-1': '1st Floor',
 
   // Second Floor
@@ -51,7 +51,7 @@ export const ACADEMIC_BLOCK_FLOORS = {
   'GENOMELAB': '2nd Floor',
   'ECL-3': '2nd Floor',
   'ECL-4': '2nd Floor',
-  'ECL-5': '2nd Floor',
+  'ECL-5': '3rd Floor',
   'CHARACTERIZATION LAB': '2nd Floor',
 
   // Third Floor
@@ -60,12 +60,12 @@ export const ACADEMIC_BLOCK_FLOORS = {
   'CL-5': '3rd Floor',
   'CL-6': '3rd Floor',
   'CL-12': '3rd Floor',
-  'ECL-1': '3rd Floor',
-  'ECL-2': '3rd Floor',
+  'ECL-1': '1st Floor',
+  'ECL-2': '2nd Floor',
   'ECL-7': '3rd Floor',
   'PHLAB-2': '3rd Floor',
   'LANGULAB': '3rd Floor',
-  'EMLAB': '3rd Floor',
+  'EMLAB': 'Ground Floor (Civil)',
   'GDROOM': '3rd Floor',
   'CVD LAB': '3rd Floor',
   'MATERIAL SCIENCE LAB': '3rd Floor',
@@ -74,34 +74,37 @@ export const ACADEMIC_BLOCK_FLOORS = {
   'ECL-8': '3rd Floor',
 
   // Fourth Floor
-  'CR-13': '4th Floor',
-  'CR-14': '4th Floor',
-  'CR-15': '4th Floor',
+  'CR-13': 'Ground Floor (Civil)',
+  'CR-14': 'Ground Floor (Civil)',
+  'CR-15': 'Ground Floor (Civil)',
   'CR-16': '4th Floor',
   'CR-17': '4th Floor',
   'CR-18': '4th Floor',
   'CR-19': '4th Floor',
-  'TR-8': '4th Floor',
-  'TR-9': '4th Floor',
+  'TR-8': 'Ground Floor (Civil)',
+  'TR-9': 'Ground Floor (Civil)',
 
   // Department & Engineering Labs
-  'CADLAB': '1st Floor',
-  'CAD': '1st Floor',
-  'DRAWR': '1st Floor',
+  'CADLAB': 'Ground Floor (Civil)',
+  'CAD': 'Ground Floor (Civil)',
+  'DRAWR': 'Ground Floor (Civil)',
   'BIOCHEMLAB': '2nd Floor',
-  'MICROLAB': '2nd Floor',
-  'PTCLAB': '2nd Floor',
-  'ALAB-1': '2nd Floor',
-  'ALAB-2': '2nd Floor',
+  'BIL': '2nd Floor',
+  'BPL': '3rd Floor',
+  'MICROLAB': '4th Floor',
+  'PTCLAB': '4th Floor',
+  'ALAB-1': '3rd Floor',
+  'ALAB-2': '3rd Floor',
+  'HILAB': 'Ground Floor (Civil)',
   'CONCLAB': 'Ground Floor (Civil)',
   'SURVLAB': 'Ground Floor (Civil)',
   'GEOLAB': 'Ground Floor (Civil)',
   'ENVLAB': 'Ground Floor (Civil)',
   'FMLAB': 'Ground Floor (Civil)',
-  'WORKLAB': 'Ground Floor (Workshop)',
-  'WORKSHOP': 'Ground Floor (Workshop)',
-  'UG-1': 'Ground Floor',
-  'UG-2': 'Ground Floor',
+  'WORKLAB': 'Ground Floor (Civil)',
+  'WORKSHOP': 'Ground Floor (Civil)',
+  'UG-1': '4th Floor',
+  'UG-2': '4th Floor',
 }
 
 /**
@@ -174,7 +177,10 @@ function normalizeSingleRoom(raw) {
   if (s.startsWith('WORKLAB') || s === 'WORKSHOP') return 'WORKLAB'
   if (s === 'CADLAB' || s === 'CAD') return 'CADLAB'
   if (s === 'DRAWR') return 'DRAWR'
-  if (s === 'BIOCHEM' || s === 'BIOCHEMLAB') return 'BIOCHEMLAB'
+  if (s === 'BIOCHEM' || s === 'BIOCHEML' || s === 'BIOCHEMLAB') return 'BIOCHEMLAB'
+  if (s === 'BIL') return 'BIL'
+  if (s === 'BPL') return 'BPL'
+  if (s === 'HILAB') return 'HILAB'
   if (s === 'MICROLAB') return 'MICROLAB'
   if (s === 'PTC' || s === 'PTCLAB') return 'PTCLAB'
   if (s === 'CONCLAB') return 'CONCLAB'
@@ -197,8 +203,8 @@ function normalizeSingleRoom(raw) {
 export function getRoomFloor(rawRoom) {
   if (!rawRoom || typeof rawRoom !== 'string') return undefined
 
-  // Split on delimiters like / or ,
-  const parts = rawRoom.split(/[\/,]/).map((p) => p.trim()).filter(Boolean)
+  // Split on delimiters like /, , or +
+  const parts = rawRoom.split(/[\/,+]/).map((p) => p.trim()).filter(Boolean)
   if (parts.length === 0) return undefined
 
   const floors = []

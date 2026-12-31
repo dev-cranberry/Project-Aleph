@@ -412,7 +412,15 @@ export default function Timetable({ onBack }) {
     setHighlightedIndex(-1)
   }, [inputBatch])
 
-  // Extract unique batch codes across all timetable datasets (odd, even, summer) dynamically
+  // Extract unique batch codes from the active semester dataset dynamically
+  const [activeSemester, setActiveSemester] = useState('even')
+
+  const semesterData = useMemo(() => {
+    if (activeSemester === 'even') return evenSemData
+    if (activeSemester === 'summer') return summerSemData
+    return oddSemData
+  }, [activeSemester])
+
   const allAvailableBatches = useMemo(() => {
     const set = new Set()
     const extract = (data) => {
@@ -429,11 +437,9 @@ export default function Timetable({ onBack }) {
         }
       }
     }
-    extract(oddSemData)
-    extract(evenSemData)
-    extract(summerSemData)
+    extract(semesterData)
     return Array.from(set).sort(batchCollator.compare)
-  }, [])
+  }, [semesterData])
 
   // Intelligent live matching: Exact match -> Prefix matches -> Substring/partial matches
   const batchSuggestions = useMemo(() => {
@@ -461,9 +467,6 @@ export default function Timetable({ onBack }) {
     return [...exact, ...prefix, ...partial]
   }, [inputBatch, allAvailableBatches])
 
-  // Semester switcher: 'odd' | 'even' | 'summer'
-  const [activeSemester, setActiveSemester] = useState('odd')
-
   // Real-time clock updated every 30 seconds
   const [currentTime, setCurrentTime] = useState(new Date())
   useEffect(() => {
@@ -478,13 +481,6 @@ export default function Timetable({ onBack }) {
   }, [currentTime])
 
   const [activeDay, setActiveDay] = useState(todayDayCode)
-
-  // Select dataset based on active semester
-  const semesterData = useMemo(() => {
-    if (activeSemester === 'even') return evenSemData
-    if (activeSemester === 'summer') return summerSemData
-    return oddSemData
-  }, [activeSemester])
 
   // Filter dataset to ONLY include records containing the selected batch, and merge consecutive periods
   const batchSchedule = useMemo(() => {
