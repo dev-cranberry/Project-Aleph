@@ -374,20 +374,23 @@ export default function Faculty({ onBack }) {
     [selectedCode]
   )
 
-  // Live auto-search matches (for dropdown + directory grid)
+  // Live auto-search matches (directory mode: only populated when searching)
   const searchResults = useMemo(() => {
     const q = searchQuery.trim()
+    if (!q) return []
     return ALL_FACULTY
       .map((fac) => ({ fac, ...matchFaculty(fac, q) }))
-      .filter((item) => item.matched && (activeDept === 'ALL' || item.fac.dept === activeDept))
+      .filter((item) => item.matched)
       .sort((a, b) => b.score - a.score || a.fac.name.localeCompare(b.fac.name))
       .map((item) => item.fac)
-  }, [searchQuery, activeDept])
+  }, [searchQuery])
+
+  const hasSearch = searchQuery.trim().length > 0
 
   // Dropdown suggestions ignore activeDept so typing any name/code always finds them immediately
   const dropdownSuggestions = useMemo(() => {
     const q = searchQuery.trim()
-    if (!q) return ALL_FACULTY.slice(0, 8)
+    if (!q) return []
     return ALL_FACULTY
       .map((fac) => ({ fac, ...matchFaculty(fac, q) }))
       .filter((item) => item.matched)
@@ -415,7 +418,7 @@ export default function Faculty({ onBack }) {
   const handleClearSearch = () => {
     setSearchQuery('')
     setSelectedCode(null)
-    setIsDropdownOpen(true)
+    setIsDropdownOpen(false)
     searchInputRef.current?.focus()
   }
 
@@ -665,7 +668,7 @@ export default function Faculty({ onBack }) {
         </div>
 
         {/* Instant Auto-Search Dropdown (Directory mode) */}
-        {mode === 'directory' && isDropdownOpen && (
+        {mode === 'directory' && isDropdownOpen && hasSearch && (
           <ul
             id={listboxId}
             role="listbox"
@@ -796,7 +799,7 @@ export default function Faculty({ onBack }) {
                     }}
                     className="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-medium text-white/75 transition-colors hover:bg-white/10 hover:text-white cursor-pointer"
                   >
-                    Browse All Faculty
+                    New Search
                   </button>
                 </div>
 
@@ -1155,81 +1158,74 @@ export default function Faculty({ onBack }) {
               )}
             </div>
           ) : (
-            /* Directory Grid when no specific faculty is selected */
+            /* Search-only state: no cards shown automatically until user types */
             <section className="space-y-4">
-              {/* Department Filter Chips */}
-              <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
-                {departments.map((dept) => {
-                  const active = activeDept === dept
-                  return (
-                    <button
-                      key={dept}
-                      type="button"
-                      onClick={() => setActiveDept(dept)}
-                      className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition-all cursor-pointer border ${
-                        active
-                          ? 'bg-[#a855f7] text-white border-[#a855f7]'
-                          : 'bg-white/[0.04] text-white/60 border-white/10 hover:border-white/25 hover:text-white'
-                      }`}
-                    >
-                      {dept === 'ALL' ? 'All Depts' : dept}
-                    </button>
-                  )
-                })}
-              </div>
-
-              <div className="flex items-center justify-between text-xs text-white/45 px-1">
-                <span>
-                  Showing {searchResults.length} of {ALL_FACULTY.length} faculty
-                </span>
-                <span>Tap any card to view full schedule</span>
-              </div>
-
-              {searchResults.length === 0 ? (
-                <div className="rounded-3xl border border-white/10 bg-[#050507] p-10 text-center text-sm text-white/45">
-                  No faculty match &ldquo;{searchQuery}&rdquo; in {activeDept === 'ALL' ? 'any department' : activeDept}.
+              {!hasSearch ? (
+                <div className="rounded-3xl border border-dashed border-white/12 bg-[#050507] px-6 py-12 text-center">
+                  <Search size={28} className="mx-auto mb-3 text-white/25" />
+                  <p className="text-sm font-medium text-white/65">
+                    Start typing to search faculty
+                  </p>
+                  <p className="mt-1 text-xs text-white/35">
+                    Search by name, code (e.g. AKA), department, or cabin to see when they&apos;re free.
+                  </p>
                 </div>
               ) : (
-                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-                  {searchResults.map((fac) => {
-                    const status = getFacultyLiveStatus(fac, live)
-                    return (
-                      <button
-                        key={fac.code}
-                        type="button"
-                        onClick={() => handleSelectFaculty(fac)}
-                        className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-[#070709] p-4 text-left transition-all hover:-translate-y-px hover:border-[#a855f7]/50 hover:bg-[#0d0a14] cursor-pointer"
-                      >
-                        <div>
-                          <div className="flex items-start justify-between gap-2">
-                            <p className="font-semibold text-sm text-white/95 group-hover:text-white leading-snug">
-                              {highlightMatch(fac.name, searchQuery)}
-                            </p>
-                            <span className="shrink-0 rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-mono text-white/65">
-                              {highlightMatch(fac.code, searchQuery)}
-                            </span>
-                          </div>
-                          <div className="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11px] text-white/45">
-                            {fac.dept && <span>{fac.dept}</span>}
-                            {fac.cabin && (
-                              <span className="inline-flex items-center gap-1">
-                                <MapPin size={10} />
-                                {fac.cabin}
-                              </span>
-                            )}
-                          </div>
-                        </div>
+                <>
+                  <div className="flex items-center justify-between text-xs text-white/45 px-1">
+                    <span>
+                      {searchResults.length} match{searchResults.length === 1 ? '' : 'es'} for &ldquo;{searchQuery.trim()}&rdquo;
+                    </span>
+                    <span>Tap a result to view full schedule</span>
+                  </div>
 
-                        <div className="mt-3 flex items-center justify-between gap-2 border-t border-white/5 pt-2.5">
-                          <StatusPill status={status} compact />
-                          <span className="truncate text-[11px] text-white/40">
-                            {status.detail || `${fac.load}h/wk`}
-                          </span>
-                        </div>
-                      </button>
-                    )
-                  })}
-                </div>
+                  {searchResults.length === 0 ? (
+                    <div className="rounded-3xl border border-white/10 bg-[#050507] p-10 text-center text-sm text-white/45">
+                      No faculty match &ldquo;{searchQuery}&rdquo;.
+                    </div>
+                  ) : (
+                    <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                      {searchResults.map((fac) => {
+                        const status = getFacultyLiveStatus(fac, live)
+                        return (
+                          <button
+                            key={fac.code}
+                            type="button"
+                            onClick={() => handleSelectFaculty(fac)}
+                            className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-[#070709] p-4 text-left transition-all hover:-translate-y-px hover:border-[#a855f7]/50 hover:bg-[#0d0a14] cursor-pointer"
+                          >
+                            <div>
+                              <div className="flex items-start justify-between gap-2">
+                                <p className="font-semibold text-sm text-white/95 group-hover:text-white leading-snug">
+                                  {highlightMatch(fac.name, searchQuery)}
+                                </p>
+                                <span className="shrink-0 rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-mono text-white/65">
+                                  {highlightMatch(fac.code, searchQuery)}
+                                </span>
+                              </div>
+                              <div className="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11px] text-white/45">
+                                {fac.dept && <span>{fac.dept}</span>}
+                                {fac.cabin && (
+                                  <span className="inline-flex items-center gap-1">
+                                    <MapPin size={10} />
+                                    {fac.cabin}
+                                  </span>
+                                )}
+                              </div>
+                            </div>
+
+                            <div className="mt-3 flex items-center justify-between gap-2 border-t border-white/5 pt-2.5">
+                              <StatusPill status={status} compact />
+                              <span className="truncate text-[11px] text-white/40">
+                                {status.detail || `${fac.load}h/wk`}
+                              </span>
+                            </div>
+                          </button>
+                        )
+                      })}
+                    </div>
+                  )}
+                </>
               )}
             </section>
           )}
@@ -1350,7 +1346,17 @@ export default function Faculty({ onBack }) {
             </div>
           </div>
 
-          {availabilityData.items.length === 0 ? (
+          {!hasSearch ? (
+            <div className="rounded-3xl border border-dashed border-white/12 bg-[#050507] px-6 py-12 text-center">
+              <Search size={28} className="mx-auto mb-3 text-white/25" />
+              <p className="text-sm font-medium text-white/65">
+                Search above to check who&apos;s free
+              </p>
+              <p className="mt-1 text-xs text-white/35">
+                {availabilityData.freeCount} free and {availabilityData.busyCount} in class on {DAY_FULL[availDay]} at {TIME_SLOTS[availSlotIdx].label}. Type a name, code, or cabin to display results.
+              </p>
+            </div>
+          ) : availabilityData.items.length === 0 ? (
             <div className="rounded-3xl border border-white/10 bg-[#050507] p-10 text-center text-sm text-white/45">
               No matching faculty for this filter.
             </div>
